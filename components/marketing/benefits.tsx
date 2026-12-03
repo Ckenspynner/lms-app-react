@@ -21,7 +21,7 @@ const benefits = [
 
 export function BenefitsSection() {
   return (
-    <section className="py-20">
+    <section className="pt-20 pb-0">
       <div className="container-page grid items-center gap-10 lg:grid-cols-2">
         <div>
           <div data-aos="fade-up">
@@ -32,7 +32,7 @@ export function BenefitsSection() {
             </p>
           </div>
 
-          <div className="mt-7 grid gap-4 sm:grid-cols-2">
+          <div className="mt-7 grid gap-4 md:grid-cols-2">
             {benefits.map((benefit, index) => (
               <div
                 key={benefit.text}
@@ -67,7 +67,7 @@ export function BenefitsSection() {
             alt="Platform"
             width={427}
             height={585}
-            className="relative z-10 h-auto w-full max-w-[420px]"
+            className="relative z-10 h-auto w-full max-w-[427px]"
           />
         </div>
       </div>

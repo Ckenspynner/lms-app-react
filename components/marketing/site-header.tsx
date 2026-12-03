@@ -25,6 +25,7 @@ export function SiteHeader() {
     (route) => pathname === route || pathname.startsWith(`${route}/`),
   );
   const isTransparent =
+    pathname === "/" ||
     pathname === "/quote-request" ||
     pathname === "/about" ||
     pathname === "/contact" ||
@@ -54,7 +55,7 @@ export function SiteHeader() {
             : "border-black/5 bg-white/95 shadow-[0_2px_10px_rgba(0,0,0,0.06)] backdrop-blur",
       )}
     >
-      <div className="container-page flex h-[84px] items-center justify-between gap-4">
+      <div className="container-page flex h-[54px] items-center justify-between gap-4 lg:h-[84px]">
         <Link href="/" className="shrink-0" aria-label="TvetSchooLms home">
           <Image
             src={isDark ? "/brand/logo-white.png" : "/brand/logo.png"}
@@ -62,26 +63,37 @@ export function SiteHeader() {
             width={1000}
             height={249}
             priority
-            className="h-[37px] w-auto"
-            sizes="150px"
+            className="h-10 w-auto"
+            sizes="161px"
           />
         </Link>
 
-        <nav aria-label="Main" className="hidden items-center gap-8 lg:flex">
-          {marketingNav.map((link) => (
-            <Link
-              key={link.label}
-              href={link.href}
-              className={cn(
-                "after:bg-brand-pink relative text-[15px] font-medium transition-colors after:absolute after:-bottom-1.5 after:left-0 after:h-[2px] after:w-0 after:transition-[width] after:duration-300 hover:after:w-full",
-                isDark
-                  ? "text-white/90 hover:text-white"
-                  : "hover:text-brand-pink text-[#5d5d5d]",
-              )}
-            >
-              {link.label}
-            </Link>
-          ))}
+        <nav aria-label="Main" className="hidden items-center gap-[30px] lg:flex">
+          {marketingNav.map((link) => {
+            const isActive =
+              link.href === "/"
+                ? pathname === "/"
+                : pathname === link.href || pathname.startsWith(`${link.href}/`);
+
+            return (
+              <Link
+                key={link.label}
+                href={link.href}
+                className={cn(
+                  "after:bg-brand-pink relative text-[15px] font-medium transition-colors after:absolute after:-bottom-1.5 after:left-0 after:h-[2px] after:w-0 after:transition-[width] after:duration-300 hover:after:w-full",
+                  isDark
+                    ? isActive
+                      ? "text-brand-pink"
+                      : "text-white/90 hover:text-white"
+                    : isActive
+                      ? "text-brand-pink"
+                      : "hover:text-brand-pink text-[#5d5d5d]",
+                )}
+              >
+                {link.label}
+              </Link>
+            );
+          })}
         </nav>
 
         <div className="hidden items-center lg:flex">

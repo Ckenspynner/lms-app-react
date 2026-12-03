@@ -37,9 +37,15 @@ export function ScrollReveal() {
           node.classList.add("is-visible");
           observeCounters(node);
           observer.unobserve(node);
+          window.setTimeout(
+            () => {
+              node.style.transitionDelay = "0ms";
+            },
+            900 + parseTransitionDelay(node.style.transitionDelay),
+          );
         }
       },
-      { threshold: 0.12, rootMargin: "0px 0px -40px 0px" },
+      { threshold: 0.01, rootMargin: "0px 0px -120px 0px" },
     );
 
     for (const node of nodes) {
@@ -50,6 +56,12 @@ export function ScrollReveal() {
   }, [pathname]);
 
   return null;
+}
+
+function parseTransitionDelay(value: string) {
+  if (!value) return 0;
+  const parsed = Number.parseFloat(value);
+  return Number.isFinite(parsed) ? parsed : 0;
 }
 
 function observeCounters(node: HTMLElement) {

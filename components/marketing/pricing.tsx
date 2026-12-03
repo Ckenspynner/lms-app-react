@@ -1,4 +1,5 @@
 import { Check } from "lucide-react";
+import Image from "next/image";
 import Link from "next/link";
 
 function Feature({ children }: { children: React.ReactNode }) {
@@ -13,7 +14,23 @@ function Feature({ children }: { children: React.ReactNode }) {
 export function PricingSection() {
   return (
     <section id="pricing" className="relative overflow-hidden py-20">
-      <div className="container-page">
+      <Image
+        src="/brand/bg/bg-3.png"
+        alt=""
+        width={1187}
+        height={1843}
+        aria-hidden
+        className="pointer-events-none absolute top-0 right-0 z-0 w-[1187px] max-w-none"
+      />
+      <Image
+        src="/brand/bg/bg-4.png"
+        alt=""
+        width={1109}
+        height={1310}
+        aria-hidden
+        className="pointer-events-none absolute top-0 left-0 z-0 w-[1109px] max-w-none"
+      />
+      <div className="container-page relative z-10">
         <div className="mx-auto max-w-[600px] text-center" data-aos="fade-up">
           <span className="eyebrow text-brand-pink">Pricing Plans</span>
           <h2 className="section-title">Simple, Transparent Pricing</h2>

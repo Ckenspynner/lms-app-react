@@ -2,16 +2,9 @@ import { Monitor, Zap } from "lucide-react";
 import Image from "next/image";
 import Link from "next/link";
 
-const stats = [
-  { icon: "/brand/icons/icon-24.svg", value: 1000, label: "Active Courses" },
-  { icon: "/brand/icons/icon-25.svg", value: 250, label: "Tvet Trainers" },
-  { icon: "/brand/icons/icon-26.svg", value: 20, label: "Organizations" },
-  { icon: "/brand/icons/icon-27.svg", value: 10000, label: "Happy Learners" },
-];
-
 export function Hero() {
   return (
-    <section className="relative overflow-hidden bg-[linear-gradient(110deg,#fdf2f4_0%,#f7f3fb_45%,#eef7fb_100%)] pt-[120px] pb-[60px]">
+    <section className="relative overflow-hidden pt-[115px] pb-[128px] lg:pt-[120px] lg:pb-[100px]">
       <Image
         src="/brand/bg/bg-3.png"
         alt=""
@@ -19,7 +12,7 @@ export function Hero() {
         height={1843}
         aria-hidden
         loading="eager"
-        className="float-slow pointer-events-none absolute -top-52 -left-40 w-[620px] max-w-none opacity-50"
+        className="pointer-events-none absolute top-0 left-0 w-[1187px] max-w-none"
       />
       <Image
         src="/brand/bg/bg-4.png"
@@ -27,23 +20,26 @@ export function Hero() {
         width={1109}
         height={1310}
         aria-hidden
-        className="float-slower pointer-events-none absolute -top-24 -right-32 w-[520px] max-w-none opacity-40"
+        className="pointer-events-none absolute top-0 right-0 w-[1109px] max-w-none"
       />
 
       <div className="container-page relative">
-        <div className="grid items-center gap-10 lg:grid-cols-2">
+        <div className="grid items-center gap-6 lg:grid-cols-2">
           <div data-aos="fade-up">
-            <h1 className="text-brand-ink mt-3 text-[42px] leading-[1.12] font-bold tracking-[-0.02em] sm:text-[54px]">
+            <h1 className="mt-4 text-[26px] leading-[1.3] font-bold tracking-[-0.02em] text-[#191919] sm:text-[36px] md:text-[42px] lg:text-[50px] lg:leading-[65px]">
               Launch Your <span className="text-brand-pink">Learning Platform</span> in
               Minutes
             </h1>
-            <p className="mt-5 max-w-[560px] text-[18px] leading-[1.65] text-[#5d5d5d]">
+            <p className="mt-6 mb-[24px] text-[14px] leading-[21px] text-[#6d6d6d] sm:text-[18px] sm:leading-[27px] lg:mb-[30px]">
               Create a fully branded learning experience for your school, university, or
               training center.
             </p>
 
-            <div className="mt-7 flex flex-wrap gap-3">
-              <Link href="/signup" className="btn-pink h-[50px] px-7 text-[15px]">
+            <div className="flex flex-wrap gap-3">
+              <Link
+                href="/signup"
+                className="btn-pink h-[39px] rounded-[24px] px-3 text-[14px] lg:h-[44px] lg:px-4 lg:text-[16px]"
+              >
                 <Zap className="h-4 w-4" />
                 Start LMS Free Trial
               </Link>
@@ -51,22 +47,22 @@ export function Hero() {
                 href="https://demo.tvetschoolms.co.ke/"
                 target="_blank"
                 rel="noreferrer"
-                className="btn-outline-purple h-[50px] px-7 text-[15px]"
+                className="btn-outline-purple h-[39px] rounded-[24px] px-3 text-[14px] lg:h-[44px] lg:px-4 lg:text-[16px]"
               >
                 <Monitor className="h-4 w-4" />
                 LMS Demo
               </a>
             </div>
 
-            <div className="mt-10">
-              <h5 className="text-brand-ink text-[16px] font-bold">
+            <div className="mt-10 lg:mt-12">
+              <h5 className="mb-2 text-[18px] leading-[23.4px] font-bold text-[#6d6d6d] lg:text-[20px] lg:leading-[26px]">
                 Trusted by educators
               </h5>
-              <div className="mt-1 flex items-end gap-2">
-                <h2 className="text-brand-ink text-[30px] leading-none font-bold">
+              <div className="flex items-end gap-5">
+                <h2 className="text-[36px] leading-[32px] font-bold text-[#191919] lg:text-[48px] lg:leading-[62.4px]">
                   <span data-counter="20">20</span>+
                 </h2>
-                <span className="text-brand-ink pb-0.5 text-[18px] font-semibold">
+                <span className="pb-0.5 text-[36px] leading-[32px] font-bold text-[#191919] lg:pb-1 lg:text-[48px] lg:leading-[62.4px]">
                   Organizations
                 </span>
               </div>
@@ -74,7 +70,7 @@ export function Hero() {
           </div>
 
           <div
-            className="flex items-center justify-center"
+            className="hidden items-center justify-start lg:flex"
             data-aos="fade-up"
             style={{ transitionDelay: "120ms" }}
           >
@@ -84,38 +80,9 @@ export function Hero() {
               width={484}
               height={515}
               priority
-              className="h-auto w-full max-w-[560px]"
+              sizes="484px"
+              className="h-auto w-full max-w-[484px]"
             />
-          </div>
-        </div>
-
-        <div className="relative z-10 mt-14 rounded-[20px] bg-white p-6 shadow-[0_10px_40px_rgba(0,0,0,0.07)] sm:p-8">
-          <div className="grid grid-cols-2 gap-6 lg:grid-cols-4">
-            {stats.map((stat, index) => (
-              <div
-                key={stat.label}
-                className="flex items-center gap-4"
-                data-aos="fade-up"
-                style={{ transitionDelay: `${index * 90}ms` }}
-              >
-                <Image
-                  src={stat.icon}
-                  alt=""
-                  width={48}
-                  height={48}
-                  className="h-12 w-12"
-                />
-                <div>
-                  <p className="text-brand-ink text-[26px] leading-none font-bold">
-                    <span data-counter={stat.value}>
-                      {stat.value.toLocaleString("en-US")}
-                    </span>
-                    +
-                  </p>
-                  <p className="mt-1 text-[14px] text-[#5d5d5d]">{stat.label}</p>
-                </div>
-              </div>
-            ))}
           </div>
         </div>
       </div>

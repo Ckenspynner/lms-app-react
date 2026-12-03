@@ -10,6 +10,7 @@ import {
 import { Hero } from "@/components/marketing/hero";
 import { PricingSection } from "@/components/marketing/pricing";
 import { SiteJsonLd } from "@/components/marketing/site-json-ld";
+import { StatsSection } from "@/components/marketing/stats";
 import { TestimonialsSection } from "@/components/marketing/testimonials";
 
 export default function HomePage() {
@@ -17,6 +18,7 @@ export default function HomePage() {
     <>
       <SiteJsonLd />
       <Hero />
+      <StatsSection />
       <LmsFeatureCta />
       <PortfolioCta />
       <PlannerCta />

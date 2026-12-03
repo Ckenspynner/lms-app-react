@@ -78,7 +78,7 @@ export function FeatureGrid() {
           <h2 className="section-title">Everything You Need</h2>
         </div>
 
-        <div className="mt-8 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+        <div className="mt-[64px] grid gap-6 md:grid-cols-2 lg:grid-cols-3">
           {features.map((feature, index) => (
             <Link
               key={feature.title}

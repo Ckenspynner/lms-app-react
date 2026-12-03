@@ -43,7 +43,7 @@ export function FaqSection() {
   const [open, setOpen] = useState(0);
 
   return (
-    <section id="faq" className="py-16">
+    <section id="faq" className="py-[60px]">
       <div className="container-page">
         <div className="text-center" data-aos="fade-up">
           <h2 className="section-title">Frequently Asked Questions</h2>
@@ -52,7 +52,7 @@ export function FaqSection() {
           </p>
         </div>
 
-        <div className="mt-8 grid gap-4 lg:grid-cols-2">
+        <div className="mt-12 grid gap-5 lg:grid-cols-2">
           {faqs.map((faq, index) => {
             const isOpen = open === index;
             return (

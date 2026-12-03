@@ -59,14 +59,14 @@ const testimonials = [
 
 export function TestimonialsSection() {
   return (
-    <section id="testimonials" className="py-20">
+    <section id="testimonials" className="pt-[60px] pb-[60px]">
       <div className="container-page">
         <div className="text-center" data-aos="fade-up">
           <span className="eyebrow text-brand-pink">Testimonials</span>
           <h2 className="section-title">What TVET Educators Say About Us</h2>
         </div>
 
-        <div className="mt-8 grid gap-6 md:grid-cols-2 xl:grid-cols-3">
+        <div className="mt-[40px] grid gap-6 md:grid-cols-2 xl:grid-cols-3">
           {testimonials.map((testimonial, index) => (
             <article
               key={testimonial.name}
@@ -80,10 +80,10 @@ export function TestimonialsSection() {
                 </h6>
                 <Quote className="text-brand-pink/40 h-6 w-6 shrink-0" />
               </div>
-              <p className="mt-4 text-[15px] leading-[1.7] text-[#6b7280]">
+              <p className="mt-3 text-[15px] leading-[22.5px] text-[#6b7280]">
                 {testimonial.quote}
               </p>
-              <div className="mt-5 flex items-center justify-between gap-3">
+              <div className="mt-4 flex items-center justify-between gap-3">
                 <div className="flex items-center gap-2.5">
                   <span
                     className="inline-flex h-11 w-11 items-center justify-center rounded-full text-[13px] font-bold text-white"

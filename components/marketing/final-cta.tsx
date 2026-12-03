@@ -3,7 +3,7 @@ import Link from "next/link";
 
 export function FinalCta() {
   return (
-    <section className="relative overflow-hidden py-16">
+    <section className="relative overflow-hidden py-20">
       <Image
         src="/brand/bg/bg-5.png"
         alt=""
@@ -23,7 +23,7 @@ export function FinalCta() {
 
       <div className="container-page relative grid gap-5 md:grid-cols-2">
         <div
-          className="relative overflow-hidden rounded-[20px] bg-[linear-gradient(120deg,#fdf2f4,#f3e8ff)] p-7"
+          className="relative min-h-[255px] overflow-hidden rounded-[20px] bg-[linear-gradient(120deg,#fdf2f4,#f3e8ff)] px-10 pt-10"
           data-aos="fade-right"
         >
           <div className="relative z-10 max-w-[70%]">
@@ -47,7 +47,7 @@ export function FinalCta() {
         </div>
 
         <div
-          className="bg-brand-ink relative overflow-hidden rounded-[20px] p-7"
+          className="bg-brand-ink relative min-h-[255px] overflow-hidden rounded-[20px] px-10 pt-10"
           data-aos="fade-left"
           style={{ transitionDelay: "100ms" }}
         >
