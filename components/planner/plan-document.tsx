@@ -21,9 +21,11 @@ const documentStyles = `
       background: #f8f9fa;
       color: #191919;
       font-size: 14px;
+      font-weight: 600;
       line-height: 21px;
       vertical-align: middle;
       padding: 20px 15px;
+      white-space: nowrap;
     }
     .table td {
       font-size: 14px;
