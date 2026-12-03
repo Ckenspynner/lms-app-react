@@ -43,6 +43,8 @@ function buildDocument(html: string, origin: string) {
   ${html}
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
   <script>
+    var actionBar = document.querySelector('body > div.d-flex');
+    if (actionBar && actionBar.querySelector('h6')) actionBar.remove();
     document.querySelectorAll('a[href]').forEach(function (link) {
       link.setAttribute('target', '_blank');
       link.setAttribute('rel', 'noreferrer');

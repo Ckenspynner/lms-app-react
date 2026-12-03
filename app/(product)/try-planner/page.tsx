@@ -23,7 +23,7 @@ export default function PlannerPage() {
         transparent
         nav={[
           { label: "Home", href: "/" },
-          { label: "My Plans", href: "/planner/myplans" },
+          { label: "Plan History", href: "/planner/myplans" },
         ]}
         actions={[
           {
