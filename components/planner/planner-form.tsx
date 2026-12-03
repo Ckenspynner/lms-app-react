@@ -16,8 +16,9 @@ import {
   Upload,
   WandSparkles,
 } from "lucide-react";
-import { useState, type FormEvent } from "react";
+import { useEffect, useState, type FormEvent } from "react";
 
+import { GenerationLoader } from "@/components/planner/generation-loader";
 import { PlanDocument } from "@/components/planner/plan-document";
 import { cn } from "@/lib/utils";
 
@@ -75,9 +76,31 @@ export function PlannerForm() {
   const [mode, setMode] = useState<"generate" | "import">("generate");
   const [busy, setBusy] = useState(false);
   const [status, setStatus] = useState<string | null>(null);
+  const [progress, setProgress] = useState(0);
   const [error, setError] = useState<string | null>(null);
   const [planHtml, setPlanHtml] = useState<string | null>(null);
   const [planId, setPlanId] = useState<number | null>(null);
+
+  useEffect(() => {
+    if (!busy) return;
+    const timer = window.setInterval(() => {
+      setProgress((current) =>
+        Math.min(92, current + Math.max(1, (92 - current) * 0.08)),
+      );
+    }, 1200);
+    return () => window.clearInterval(timer);
+  }, [busy]);
+
+  useEffect(() => {
+    if (!busy) return;
+    const timer = window.setTimeout(() => {
+      document.getElementById("planner-loading")?.scrollIntoView({
+        behavior: "smooth",
+        block: "center",
+      });
+    }, 200);
+    return () => window.clearTimeout(timer);
+  }, [busy]);
 
   async function pollStatus(taskId: string): Promise<void> {
     for (let attempt = 0; attempt < 180; attempt += 1) {
@@ -99,6 +122,7 @@ export function PlannerForm() {
       }
 
       if (payload.status === "success" && payload.html) {
+        setProgress(100);
         setPlanHtml(payload.html);
         setPlanId(payload.plan_id ?? null);
         setStatus(null);
@@ -115,6 +139,7 @@ export function PlannerForm() {
     event.preventDefault();
     setBusy(true);
     setError(null);
+    setProgress(6);
     setPlanHtml(null);
     setPlanId(null);
     setStatus("Uploading your curriculum…");
@@ -141,6 +166,7 @@ export function PlannerForm() {
       }
 
       if (payload.status === "success" && payload.html) {
+        setProgress(100);
         setPlanHtml(payload.html);
         setPlanId(payload.plan_id ?? null);
         setStatus(null);
@@ -151,9 +177,10 @@ export function PlannerForm() {
         throw new Error("The planner did not return a task id.");
       }
 
-      setStatus("Generating your learning plan…");
+      setStatus("Building your learning plan…");
       await pollStatus(payload.task_id);
     } catch (caught) {
+      setProgress(0);
       setError(caught instanceof Error ? caught.message : "Plan generation failed.");
       setStatus(null);
     } finally {
@@ -406,16 +433,6 @@ export function PlannerForm() {
             </div>
           ) : null}
 
-          {status ? (
-            <div
-              role="status"
-              className="text-brand-purple bg-brand-purple/5 mt-4 flex items-center gap-2 rounded-lg px-4 py-3 text-[14px] font-medium"
-            >
-              <Loader2 className="h-4 w-4 animate-spin" />
-              {status}
-            </div>
-          ) : null}
-
           <div className="mt-[60px] flex justify-end">
             <button
               type="submit"
@@ -436,6 +453,20 @@ export function PlannerForm() {
           </div>
         </form>
       </div>
+
+      {busy ? (
+        <div id="planner-loading">
+          <GenerationLoader
+            progress={progress}
+            title={
+              mode === "generate"
+                ? "Generating Learning Plan..."
+                : "Importing Learning Plan..."
+            }
+            status={status ?? "Initializing generation..."}
+          />
+        </div>
+      ) : null}
 
       {planHtml ? (
         <div className="rounded-[16px] border border-[rgba(57,44,125,0.08)] bg-white p-6 shadow-[0_4px_24px_rgba(0,0,0,0.06)]">

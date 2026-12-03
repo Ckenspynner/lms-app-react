@@ -182,3 +182,16 @@ export async function getPublicPlanStatus(taskId: string) {
 export function plannerConfigured() {
   return Boolean(DEMO_SESSION_COOKIE || (EMAIL && PASSWORD));
 }
+
+export async function fetchPlannerDashboard() {
+  const jar = await getSession();
+  const response = await fetch(`${BASE_URL}/planner/myplans/`, {
+    headers: {
+      Cookie: cookieHeader(jar),
+      "User-Agent": "TvetSchooLms-React-BFF/1.0",
+    },
+    cache: "no-store",
+  });
+  const html = await response.text();
+  return { status: response.status, html };
+}

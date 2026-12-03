@@ -3,6 +3,7 @@ import type { Metadata } from "next";
 import { ProductHeader } from "@/components/layout/product-header";
 import { MarketplaceBrowser } from "@/components/marketplace/marketplace-browser";
 import { TypedMarketplaceHeading } from "@/components/marketplace/typed-heading";
+import { SiteFooter } from "@/components/marketing/site-footer";
 import { buildMetadata } from "@/lib/metadata";
 
 export const metadata: Metadata = buildMetadata({
@@ -41,6 +42,7 @@ export default function MarketplacePage() {
           <MarketplaceBrowser />
         </div>
       </section>
+      <SiteFooter />
     </>
   );
 }

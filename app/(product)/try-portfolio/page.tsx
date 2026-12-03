@@ -12,6 +12,7 @@ import Image from "next/image";
 import Link from "next/link";
 
 import { ProductHeader } from "@/components/layout/product-header";
+import { SiteFooter } from "@/components/marketing/site-footer";
 import { buildMetadata } from "@/lib/metadata";
 
 export const metadata: Metadata = buildMetadata({
@@ -223,6 +224,7 @@ export default function PortfolioIntroPage() {
           </div>
         </div>
       </section>
+      <SiteFooter />
     </>
   );
 }

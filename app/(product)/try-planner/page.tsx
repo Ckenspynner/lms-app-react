@@ -2,6 +2,7 @@ import { Sparkles } from "lucide-react";
 import type { Metadata } from "next";
 
 import { ProductHeader } from "@/components/layout/product-header";
+import { SiteFooter } from "@/components/marketing/site-footer";
 import { PlannerForm } from "@/components/planner/planner-form";
 import { buildMetadata } from "@/lib/metadata";
 
@@ -22,7 +23,7 @@ export default function PlannerPage() {
         transparent
         nav={[
           { label: "Home", href: "/" },
-          { label: "Plan History", href: plannerLogin, external: true },
+          { label: "My Plans", href: "/planner/myplans" },
         ]}
         actions={[
           {
@@ -62,6 +63,7 @@ export default function PlannerPage() {
           </div>
         </div>
       </div>
+      <SiteFooter />
     </>
   );
 }

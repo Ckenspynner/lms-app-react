@@ -17,6 +17,7 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 
 import { ProductHeader } from "@/components/layout/product-header";
+import { WorkspaceFooter } from "@/components/layout/workspace-footer";
 import { parsePortfolioSummary } from "@/lib/public-site/portfolio-summary";
 import {
   fetchPortfolioDashboard,
@@ -388,6 +389,7 @@ export default async function PortfolioDashboardPage() {
           </div>
         </div>
       </div>
+      <WorkspaceFooter variant="portfolio" />
     </>
   );
 }
