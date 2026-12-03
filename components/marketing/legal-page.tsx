@@ -18,7 +18,10 @@ export function LegalPage({
   return (
     <section className="bg-[linear-gradient(90deg,#FEE0DE_0%,#E4F5FD_51.39%,#DDEDFF_100%)] pt-[140px] pb-16">
       <div className="container-page">
-        <div className="mx-auto max-w-[1000px] rounded-[20px] border border-[#f0f0f0] bg-white p-6 shadow-[0_10px_40px_rgba(0,0,0,0.05)] sm:p-12">
+        <div
+          className="mx-auto max-w-[1000px] rounded-[20px] border border-[#f0f0f0] bg-white p-6 shadow-[0_10px_40px_rgba(0,0,0,0.05)] sm:p-12"
+          data-aos="fade-up"
+        >
           <div className="text-center">
             <h1 className="text-brand-ink text-[42px] font-bold">{title}</h1>
             <p className="mt-2 text-[15px] text-[#6b7280]">Last Updated: {updated}</p>

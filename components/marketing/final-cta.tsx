@@ -22,7 +22,10 @@ export function FinalCta() {
       />
 
       <div className="container-page relative grid gap-5 md:grid-cols-2">
-        <div className="relative overflow-hidden rounded-[20px] bg-[linear-gradient(120deg,#fdf2f4,#f3e8ff)] p-7">
+        <div
+          className="relative overflow-hidden rounded-[20px] bg-[linear-gradient(120deg,#fdf2f4,#f3e8ff)] p-7"
+          data-aos="fade-right"
+        >
           <div className="relative z-10 max-w-[70%]">
             <h4 className="text-brand-ink text-[24px] leading-tight font-bold">
               Ready to Transform Your Learning?
@@ -43,7 +46,11 @@ export function FinalCta() {
           />
         </div>
 
-        <div className="bg-brand-ink relative overflow-hidden rounded-[20px] p-7">
+        <div
+          className="bg-brand-ink relative overflow-hidden rounded-[20px] p-7"
+          data-aos="fade-left"
+          style={{ transitionDelay: "100ms" }}
+        >
           <div className="relative z-10 max-w-[70%]">
             <h4 className="text-[24px] leading-tight font-bold text-white">
               Questions? We&apos;re Here to Help

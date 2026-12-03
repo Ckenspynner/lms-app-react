@@ -73,14 +73,20 @@ export function FeatureGrid() {
   return (
     <section id="features" className="py-20">
       <div className="container-page">
-        <div className="text-center lg:text-left">
+        <div className="text-center lg:text-left" data-aos="fade-up">
           <span className="eyebrow text-brand-pink">Why Choose Us</span>
           <h2 className="section-title">Everything You Need</h2>
         </div>
 
         <div className="mt-8 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
-          {features.map((feature) => (
-            <Link key={feature.title} href={feature.href} className="block">
+          {features.map((feature, index) => (
+            <Link
+              key={feature.title}
+              href={feature.href}
+              className="group block"
+              data-aos="fade-up"
+              style={{ transitionDelay: `${(index % 3) * 90}ms` }}
+            >
               <div className="leaf-card">
                 <span className="leaf-card-icon">
                   <feature.icon className="h-8 w-8" />
@@ -92,7 +98,8 @@ export function FeatureGrid() {
                   {feature.body}
                 </p>
                 <span className="text-brand-pink mt-5 inline-flex items-center gap-2 text-[14px] font-semibold">
-                  Learn More <ArrowRight className="h-3.5 w-3.5" />
+                  Learn More{" "}
+                  <ArrowRight className="h-3.5 w-3.5 transition-transform duration-300 group-hover:translate-x-1" />
                 </span>
               </div>
             </Link>

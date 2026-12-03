@@ -4,6 +4,8 @@ import { Minus, Plus } from "lucide-react";
 import Link from "next/link";
 import { useState } from "react";
 
+import { cn } from "@/lib/utils";
+
 const faqs = [
   {
     question: "How quickly can I set up my organization?",
@@ -43,7 +45,7 @@ export function FaqSection() {
   return (
     <section id="faq" className="py-16">
       <div className="container-page">
-        <div className="text-center">
+        <div className="text-center" data-aos="fade-up">
           <h2 className="section-title">Frequently Asked Questions</h2>
           <p className="mt-2 text-[16px] text-[#6b7280]">
             Here are the most frequently asked questions about TvetSchooLms
@@ -56,7 +58,9 @@ export function FaqSection() {
             return (
               <div
                 key={faq.question}
-                className="h-fit rounded-[14px] border border-[#f0f0f0] bg-white px-5 py-4"
+                className="h-fit rounded-[14px] border border-[#f0f0f0] bg-white px-5 py-4 transition-shadow duration-300 hover:shadow-[0_8px_24px_rgba(0,0,0,0.05)]"
+                data-aos="fade-up"
+                style={{ transitionDelay: `${(index % 2) * 80}ms` }}
               >
                 <button
                   type="button"
@@ -67,7 +71,7 @@ export function FaqSection() {
                   <span className="text-brand-ink text-[16px] font-semibold">
                     {faq.question}
                   </span>
-                  <span className="text-brand-pink inline-flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-[#f8f9fa]">
+                  <span className="text-brand-pink inline-flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-[#f8f9fa] transition-colors duration-300">
                     {isOpen ? (
                       <Minus className="h-3.5 w-3.5" />
                     ) : (
@@ -75,17 +79,27 @@ export function FaqSection() {
                     )}
                   </span>
                 </button>
-                {isOpen ? (
-                  <p className="mt-3 text-[14px] leading-[1.7] text-[#6b7280]">
-                    {faq.answer}
-                  </p>
-                ) : null}
+                <div
+                  className={cn(
+                    "grid transition-[grid-template-rows] duration-300 ease-out",
+                    isOpen ? "grid-rows-[1fr]" : "grid-rows-[0fr]",
+                  )}
+                >
+                  <div className="overflow-hidden">
+                    <p className="pt-3 text-[14px] leading-[1.7] text-[#6b7280]">
+                      {faq.answer}
+                    </p>
+                  </div>
+                </div>
               </div>
             );
           })}
         </div>
 
-        <div className="mx-auto mt-10 max-w-[900px] rounded-[16px] border border-[#e7e7e7] bg-[#f8f9fa] p-6 text-center sm:p-9">
+        <div
+          className="mx-auto mt-10 max-w-[900px] rounded-[16px] border border-[#e7e7e7] bg-[#f8f9fa] p-6 text-center sm:p-9"
+          data-aos="fade-up"
+        >
           <h4 className="text-[22px] font-bold">Still have a question?</h4>
           <p className="mx-auto mt-2 max-w-[680px] text-[15px] leading-[1.6] text-[#6b7280]">
             We&apos;d be happy to help you with any questions you have! Please let us know

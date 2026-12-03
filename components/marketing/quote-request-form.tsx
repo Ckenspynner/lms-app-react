@@ -111,7 +111,13 @@ export function QuoteRequestForm() {
   }
 
   return (
-    <form onSubmit={handleSubmit(onSubmit)} noValidate className="mt-8">
+    <form
+      onSubmit={handleSubmit(onSubmit)}
+      noValidate
+      className="mt-8"
+      data-aos="fade-up"
+      style={{ transitionDelay: "100ms" }}
+    >
       {serverError ? (
         <div
           role="alert"

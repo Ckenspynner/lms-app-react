@@ -14,7 +14,7 @@ export function PricingSection() {
   return (
     <section id="pricing" className="relative overflow-hidden py-20">
       <div className="container-page">
-        <div className="mx-auto max-w-[600px] text-center">
+        <div className="mx-auto max-w-[600px] text-center" data-aos="fade-up">
           <span className="eyebrow text-brand-pink">Pricing Plans</span>
           <h2 className="section-title">Simple, Transparent Pricing</h2>
           <p className="mt-2 text-[16px] text-[#6b7280]">
@@ -23,7 +23,11 @@ export function PricingSection() {
         </div>
 
         <div className="mt-8 grid gap-6 lg:grid-cols-[1fr_2fr]">
-          <div className="pricing-card">
+          <div
+            className="pricing-card"
+            data-aos="fade-up"
+            style={{ transitionDelay: "80ms" }}
+          >
             <h4 className="text-[24px] font-bold">Free</h4>
             <div className="mt-5">
               <span className="text-brand-purple text-[48px] leading-none font-bold">
@@ -44,7 +48,11 @@ export function PricingSection() {
             </Link>
           </div>
 
-          <div className="pricing-card pricing-card-featured">
+          <div
+            className="pricing-card pricing-card-featured"
+            data-aos="fade-up"
+            style={{ transitionDelay: "160ms" }}
+          >
             <div className="flex flex-wrap items-start justify-between gap-3">
               <div>
                 <h4 className="text-[24px] font-bold">Custom Plan</h4>

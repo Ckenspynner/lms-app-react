@@ -61,14 +61,19 @@ export function TestimonialsSection() {
   return (
     <section id="testimonials" className="py-20">
       <div className="container-page">
-        <div className="text-center">
+        <div className="text-center" data-aos="fade-up">
           <span className="eyebrow text-brand-pink">Testimonials</span>
           <h2 className="section-title">What TVET Educators Say About Us</h2>
         </div>
 
         <div className="mt-8 grid gap-6 md:grid-cols-2 xl:grid-cols-3">
-          {testimonials.map((testimonial) => (
-            <article key={testimonial.name} className="testimonial-card">
+          {testimonials.map((testimonial, index) => (
+            <article
+              key={testimonial.name}
+              className="testimonial-card"
+              data-aos="fade-up"
+              style={{ transitionDelay: `${(index % 3) * 90}ms` }}
+            >
               <div className="flex items-start justify-between gap-3">
                 <h6 className="text-brand-ink text-[16px] leading-snug font-bold">
                   {testimonial.title}

@@ -6,15 +6,16 @@ import { footerNav, siteConfig } from "@/lib/site";
 export function SiteFooter() {
   return (
     <footer className="footer-purple mt-0">
-      <div className="container-page py-[60px]">
+      <div className="container-page py-[60px]" data-aos="fade-up">
         <div className="grid gap-10 lg:grid-cols-[1.1fr_1.9fr]">
           <div>
             <Image
               src="/brand/logo-white.png"
               alt={siteConfig.name}
-              width={150}
-              height={37}
+              width={1012}
+              height={246}
               className="h-[37px] w-auto"
+              sizes="150px"
             />
             <p className="mt-5 max-w-[320px] text-[15px] leading-[1.7] text-white/80">
               The modern LMS platform for schools, universities, and training centers.

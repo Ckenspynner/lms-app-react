@@ -55,7 +55,10 @@ export default function AboutPage() {
   return (
     <section className="bg-[linear-gradient(90deg,#FEE0DE_0%,#E4F5FD_51.39%,#DDEDFF_100%)] pt-[140px] pb-16">
       <div className="container-page">
-        <div className="mx-auto max-w-[1100px] rounded-[20px] border border-[#f0f0f0] bg-white p-6 shadow-[0_10px_40px_rgba(0,0,0,0.05)] sm:p-12">
+        <div
+          className="mx-auto max-w-[1100px] rounded-[20px] border border-[#f0f0f0] bg-white p-6 shadow-[0_10px_40px_rgba(0,0,0,0.05)] sm:p-12"
+          data-aos="fade-up"
+        >
           <div className="text-center">
             <h1 className="text-brand-ink text-[42px] font-bold">About TvetSchooLms</h1>
             <p className="text-brand-pink mt-2 text-[18px]">
@@ -89,10 +92,12 @@ export default function AboutPage() {
             <div>
               <h3 className="text-[24px] font-bold">What Makes Us Unique?</h3>
               <div className="mt-4 grid gap-4 md:grid-cols-2">
-                {features.map((feature) => (
+                {features.map((feature, index) => (
                   <div
                     key={feature.title}
                     className="rounded-[14px] border border-[#e9ecef] bg-white p-5"
+                    data-aos="fade-up"
+                    style={{ transitionDelay: `${(index % 2) * 80}ms` }}
                   >
                     <feature.icon className="text-brand-pink h-7 w-7" />
                     <h5 className="mt-3 text-[17px] font-bold">{feature.title}</h5>

@@ -64,7 +64,7 @@ export function SeoPage({
       <section className="relative overflow-hidden bg-[linear-gradient(135deg,#392C7D_0%,#1a1a2e_100%)] pt-24 pb-20 text-white sm:pt-[110px]">
         <div className="container-page relative z-10">
           <div className="grid items-center gap-10 lg:grid-cols-12">
-            <div className="lg:col-span-7">
+            <div className="lg:col-span-7" data-aos="fade-up">
               <h1 className="text-[38px] leading-[1.15] font-bold tracking-[-0.01em] text-white sm:text-[46px]">
                 {heroTitle}
               </h1>
@@ -85,7 +85,11 @@ export function SeoPage({
                 </a>
               </div>
             </div>
-            <div className="hidden text-center lg:col-span-5 lg:block">
+            <div
+              className="hidden text-center lg:col-span-5 lg:block"
+              data-aos="fade-up"
+              style={{ transitionDelay: "120ms" }}
+            >
               <Image
                 src={heroImage}
                 alt={heroImageAlt}
@@ -107,7 +111,7 @@ export function SeoPage({
       <section className="py-20">
         <div className="container-page">
           <div className="grid items-center gap-10 lg:grid-cols-2">
-            <div>
+            <div data-aos="fade-right">
               <span className="text-brand-pink text-[14px] font-bold tracking-[0.08em] uppercase">
                 {introEyebrow}
               </span>
@@ -127,7 +131,7 @@ export function SeoPage({
               </Link>
             </div>
 
-            <div className="text-center">
+            <div className="text-center" data-aos="fade-left">
               <Image
                 src={introImage}
                 alt={introImageAlt}
@@ -142,7 +146,7 @@ export function SeoPage({
 
       <section className="bg-[#f8f9fa] py-20">
         <div className="container-page">
-          <div className="mx-auto max-w-[720px] text-center">
+          <div className="mx-auto max-w-[720px] text-center" data-aos="fade-up">
             <h2 className="text-brand-ink text-[34px] font-bold sm:text-[38px]">
               {featuresTitle}
             </h2>
@@ -152,9 +156,11 @@ export function SeoPage({
           </div>
 
           <div className="mt-10 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
-            {features.map((feature) => (
+            {features.map((feature, index) => (
               <div
                 key={feature.title}
+                data-aos="fade-up"
+                style={{ transitionDelay: `${(index % 3) * 90}ms` }}
                 className="hover:border-brand-pink/20 rounded-[20px] border border-[#f0f0f0] bg-white px-[30px] py-10 shadow-[0_10px_30px_rgba(0,0,0,0.03)] transition-[transform,box-shadow,border-color] duration-300 hover:-translate-y-[5px] hover:shadow-[0_20px_40px_rgba(0,0,0,0.08)]"
               >
                 <span className="bg-brand-pink/10 text-brand-pink mb-[25px] flex h-[60px] w-[60px] items-center justify-center rounded-[15px]">
@@ -172,7 +178,7 @@ export function SeoPage({
 
       <section className="bg-[#f8f9fa] pb-20">
         <div className="container-page">
-          <div className="mx-auto max-w-[760px] text-center">
+          <div className="mx-auto max-w-[760px] text-center" data-aos="fade-up">
             <h2 className="text-brand-ink text-[34px] font-bold sm:text-[38px]">
               Frequently Asked Questions
             </h2>
@@ -185,6 +191,7 @@ export function SeoPage({
                 key={faq.question}
                 open={index === 0}
                 className="group rounded-[12px] border-none bg-white shadow-[0_4px_12px_rgba(0,0,0,0.03)]"
+                data-aos="fade-up"
               >
                 <summary className="text-brand-ink flex cursor-pointer list-none items-center justify-between gap-4 px-5 py-5 text-[16px] font-semibold">
                   {faq.question}
@@ -202,7 +209,7 @@ export function SeoPage({
       </section>
 
       <section className="bg-[linear-gradient(135deg,#392C7D_0%,#1a1a2e_100%)] py-20 text-center text-white">
-        <div className="container-page">
+        <div className="container-page" data-aos="fade-up">
           <h2 className="text-[34px] font-bold text-white sm:text-[38px]">{ctaTitle}</h2>
           <p className="mx-auto mt-3 max-w-[720px] text-[18px] leading-[1.6] text-white/75">
             {ctaDescription}

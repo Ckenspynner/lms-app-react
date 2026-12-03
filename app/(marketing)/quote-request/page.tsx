@@ -15,7 +15,7 @@ export default function QuoteRequestPage() {
     <section className="min-h-[calc(100vh-300px)] bg-[linear-gradient(90deg,#FEE0DE_0%,#E4F5FD_51.39%,#DDEDFF_100%)] pt-[140px] pb-20">
       <div className="container-page">
         <div className="mx-auto max-w-[840px]">
-          <div className="text-center">
+          <div className="text-center" data-aos="fade-up">
             <h1 className="text-brand-ink text-[32px] font-bold sm:text-[36px]">
               Request a Quote
             </h1>

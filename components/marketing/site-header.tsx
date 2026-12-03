@@ -59,10 +59,11 @@ export function SiteHeader() {
           <Image
             src={isDark ? "/brand/logo-white.png" : "/brand/logo.png"}
             alt="TvetSchooLms"
-            width={150}
-            height={37}
+            width={1000}
+            height={249}
             priority
             className="h-[37px] w-auto"
+            sizes="150px"
           />
         </Link>
 
@@ -72,7 +73,7 @@ export function SiteHeader() {
               key={link.label}
               href={link.href}
               className={cn(
-                "text-[15px] font-medium transition-colors",
+                "after:bg-brand-pink relative text-[15px] font-medium transition-colors after:absolute after:-bottom-1.5 after:left-0 after:h-[2px] after:w-0 after:transition-[width] after:duration-300 hover:after:w-full",
                 isDark
                   ? "text-white/90 hover:text-white"
                   : "hover:text-brand-pink text-[#5d5d5d]",
@@ -89,7 +90,7 @@ export function SiteHeader() {
             target="_blank"
             rel="noreferrer"
             className={cn(
-              "inline-flex h-[42px] items-center justify-center gap-2 rounded-full px-6 text-[14px] font-semibold transition-all",
+              "inline-flex h-[42px] items-center justify-center gap-2 rounded-full px-6 text-[14px] font-semibold transition-all duration-300 active:scale-[0.98]",
               isDark
                 ? "hover:text-brand-purple border border-white/40 text-white hover:bg-white"
                 : "btn-outline-pink",
@@ -107,9 +108,10 @@ export function SiteHeader() {
           type="button"
           aria-label={open ? "Close menu" : "Open menu"}
           aria-expanded={open}
+          aria-controls="marketing-mobile-nav"
           onClick={() => setOpen((value) => !value)}
           className={cn(
-            "inline-flex h-10 w-10 items-center justify-center rounded-full border lg:hidden",
+            "inline-flex h-10 w-10 items-center justify-center rounded-full border transition-transform duration-200 active:scale-95 lg:hidden",
             isDark ? "border-white/30 text-white" : "text-brand-purple border-[#e7e7e7]",
           )}
         >
@@ -118,7 +120,10 @@ export function SiteHeader() {
       </div>
 
       {open ? (
-        <div className="border-t border-[#f0f0f0] bg-white lg:hidden">
+        <div
+          id="marketing-mobile-nav"
+          className="menu-in border-t border-[#f0f0f0] bg-white lg:hidden"
+        >
           <nav aria-label="Mobile" className="container-page flex flex-col py-3">
             {marketingNav.map((link) => (
               <Link

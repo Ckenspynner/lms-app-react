@@ -52,9 +52,10 @@ export function ErrorScreen({
               <Image
                 src="/brand/logo.png"
                 alt="TvetSchooLms"
-                width={150}
-                height={37}
+                width={1000}
+                height={249}
                 className="mx-auto h-auto w-[150px]"
+                sizes="150px"
                 priority
               />
             </Link>

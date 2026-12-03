@@ -24,17 +24,21 @@ export function BenefitsSection() {
     <section className="py-20">
       <div className="container-page grid items-center gap-10 lg:grid-cols-2">
         <div>
-          <span className="eyebrow text-brand-pink">Platform Benefits</span>
-          <h2 className="section-title">Why Organizations Choose TvetSchooLms</h2>
-          <p className="mt-2 text-[16px] text-[#6b7280]">
-            Powerful features designed for modern education.
-          </p>
+          <div data-aos="fade-up">
+            <span className="eyebrow text-brand-pink">Platform Benefits</span>
+            <h2 className="section-title">Why Organizations Choose TvetSchooLms</h2>
+            <p className="mt-2 text-[16px] text-[#6b7280]">
+              Powerful features designed for modern education.
+            </p>
+          </div>
 
           <div className="mt-7 grid gap-4 sm:grid-cols-2">
-            {benefits.map((benefit) => (
+            {benefits.map((benefit, index) => (
               <div
                 key={benefit.text}
                 className="flex items-center gap-4 rounded-[16px] border border-[#f0f0f0] bg-white p-4"
+                data-aos="fade-up"
+                style={{ transitionDelay: `${index * 80}ms` }}
               >
                 <Image
                   src={benefit.icon}
@@ -49,7 +53,7 @@ export function BenefitsSection() {
           </div>
         </div>
 
-        <div className="relative flex items-center justify-center">
+        <div className="relative flex items-center justify-center" data-aos="fade-left">
           <Image
             src="/brand/bg/bg-2.png"
             alt=""

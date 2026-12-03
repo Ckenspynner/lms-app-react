@@ -19,10 +19,9 @@ export function AuthSplitLayout({
   children: ReactNode;
 }) {
   const [active, setActive] = useState(0);
-  const [paused, setPaused] = useState(false);
 
   useEffect(() => {
-    if (paused || slides.length < 2) return;
+    if (slides.length < 2) return;
 
     const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
     if (reducedMotion) return;
@@ -32,36 +31,37 @@ export function AuthSplitLayout({
     }, 6000);
 
     return () => window.clearInterval(timer);
-  }, [paused, slides.length]);
+  }, [slides.length]);
 
   return (
     <div className="min-h-dvh bg-white lg:grid lg:grid-cols-2">
       <aside
         aria-label="Product highlights"
-        onMouseEnter={() => setPaused(true)}
-        onMouseLeave={() => setPaused(false)}
         className="hidden min-h-dvh flex-col items-center justify-center bg-[#FEEEF0] px-8 py-14 lg:flex"
       >
-        <div className="flex w-full max-w-[560px] flex-col items-center">
+        <div className="auth-enter flex w-full max-w-[560px] flex-col items-center">
           <div className="flex w-full items-center justify-center">
             <Image
               src="/brand/auth/auth-1.svg"
               alt="TvetSchooLms platform illustration"
-              width={430}
-              height={360}
+              width={626}
+              height={552}
               priority
               className="h-auto w-full max-w-[430px]"
+              sizes="430px"
             />
           </div>
 
-          <div className="mt-8 min-h-[150px] max-w-[558px] text-center">
+          <div className="mt-8 grid min-h-[150px] max-w-[558px] text-center">
             {slides.map((slide, index) => (
               <div
                 key={index}
                 aria-hidden={index !== active}
                 className={cn(
-                  "transition-opacity duration-500",
-                  index === active ? "block opacity-100" : "hidden opacity-0",
+                  "col-start-1 row-start-1 transition-[opacity,transform] duration-500 ease-out",
+                  index === active
+                    ? "translate-y-0 opacity-100"
+                    : "pointer-events-none translate-y-2 opacity-0",
                 )}
               >
                 <h2 className="text-brand-ink text-[28px] leading-[1.25] font-bold">
@@ -87,29 +87,34 @@ export function AuthSplitLayout({
                 aria-selected={index === active}
                 aria-label={`Show slide ${index + 1}`}
                 onClick={() => setActive(index)}
-                className={cn(
-                  "h-[10px] rounded-full transition-all",
-                  index === active
-                    ? "bg-brand-pink w-[50px]"
-                    : "w-[10px] bg-[#f0d8dc] hover:bg-[#e7c2c8]",
-                )}
-              />
+                className="group flex h-8 items-center justify-center px-1"
+              >
+                <span
+                  className={cn(
+                    "block h-[10px] rounded-full transition-all duration-300",
+                    index === active
+                      ? "bg-brand-pink w-[50px]"
+                      : "w-[10px] bg-[#f0d8dc] group-hover:bg-[#e7c2c8]",
+                  )}
+                />
+              </button>
             ))}
           </div>
         </div>
       </aside>
 
       <div className="flex min-h-dvh items-center justify-center px-6 py-12 sm:px-14 lg:px-20">
-        <div className="w-full max-w-[560px]">
+        <div className="auth-enter auth-enter-delay w-full max-w-[560px]">
           <div className="flex flex-col items-center justify-between gap-3 sm:flex-row">
             <Link href="/" aria-label="TvetSchooLms home">
               <Image
                 src="/brand/logo.png"
                 alt="TvetSchooLms"
-                width={150}
-                height={37}
+                width={1000}
+                height={249}
                 priority
                 className="h-auto w-[150px]"
+                sizes="150px"
               />
             </Link>
             <Link
