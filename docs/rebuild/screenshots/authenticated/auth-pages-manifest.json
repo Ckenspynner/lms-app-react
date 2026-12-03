@@ -1,0 +1,678 @@
+{
+  "generatedAt": "2026-12-03T08:39:00.363Z",
+  "results": [
+    {
+      "role": "admin",
+      "name": "dashboard",
+      "route": "/dashboard/",
+      "finalUrl": "https://demo.tvetschoolms.co.ke/dashboard/",
+      "title": "Admin Dashboard - LMS",
+      "headings": [],
+      "bodyText": "Home\nCourses\nDashboard\nMarketplace\nMoses Kiprop\n\nAdministrator\n\nAdmin Panel\nMain Menu\nDashboard\nMy Profile\nStudents\nInstructors\nDept. Heads\nContent\nApprovals\nInvites\nAnnouncements\nNotifications\nSystem\nSite Settings\nAccount\nSettings\nLogout\nTotal Users\n10\nLive Online\n1\nActive Now\nTotal Courses\n3\nTotal Enrollments\n12\nInstructors\n2\nStudents\n6\nActive Courses\n3\nPlan Usage\nProfessional\nStudents\n6/50\n12.0% used\nInstructors\n2/5\n40.0% used\nCourses\n3/10\n30.0% used\nCurrently Active Users (Last 5 Mins)\n1 Online\nAll\nAdmins\nSub Admins\nInstructors\nStudents\nPlanners\nPortfolios\nUSER\tROLE\tLAST ACTIVE\tSTATUS\n\nMO\nMoses Kiprop\nadmin@demo.tvetschoolms.co.ke\n\tAdmin\tActive now\t\nOnline\nQuick Actions\nStudents\n\n6 registered\n\nInstructors\n\n2 registered\n\nDept. Heads\n\nView department heads\n\nSite Settings\n\nCustomize site\n\nRecent Activity\nNew Users\nView All\nDM\nDavid Mutua\ninstructor\n4 months, 3 weeks ago\nHI\nHassan Ibrahim\nstudent\n4 months, 3 weeks ago\nFM\nFaith Moraa\nstudent\n4 months, 3 weeks ago\nKK\nKevin Kipkemboi\nstudent\n4 months, 3 weeks ago\nSN\nSarah Nduta\nstudent\n4 months, 3 weeks ago\nRecent Courses\nView All\nDiploma in Cybersecurity & Data …\nby John Kamau\nPublished\nCertificate in Electrical Installation (CBET)\nb",
+      "errors": [
+        "console: Failed to load resource: the server responded with a status of 404 ()"
+      ]
+    },
+    {
+      "role": "admin",
+      "name": "profile",
+      "route": "/manage/profile/",
+      "finalUrl": "https://demo.tvetschoolms.co.ke/manage/profile/",
+      "title": "My Profile - Admin - LMS",
+      "headings": [],
+      "bodyText": "Home\nCourses\nDashboard\nMarketplace\nMoses Kiprop\n\nAdministrator\n\nAdmin Panel\nMain Menu\nDashboard\nMy Profile\nStudents\nInstructors\nDept. Heads\nContent\nApprovals\nInvites\nAnnouncements\nNotifications\nSystem\nSite Settings\nAccount\nSettings\nLogout\nMy Profile\nBasic Information\nFirst Name\nMoses\nLast Name\nKiprop\nRegistration Date\n05 Jul 2026, 10:32 PM\nUsername\nadmin\nEmail\nadmin@demo.tvetschoolms.co.ke\nRole\nAdmin\nSystem Statistics\nTotal Users\n10\nStudents\n6\nInstructors\n2\nSub-Admins\n1\nTotal Courses\n3\nPublished Courses\n3\nTotal Enrollments\n12\nDepartments\n3\nCohorts\n2\n\nEmpowering Technical & Vocational Excellence\n\nQuick Links\nHome\nCourses\nDashboard\nAccount\nCreate Course\nLogout\nContact\n\ninfo@lms.com\n\nCopyright © 2026 Kenya National TVET College. All rights reserved.\n\nTerms & Conditions\nPrivacy Policy",
+      "errors": [
+        "console: Failed to load resource: the server responded with a status of 404 ()"
+      ]
+    },
+    {
+      "role": "admin",
+      "name": "students",
+      "route": "/manage/students/",
+      "finalUrl": "https://demo.tvetschoolms.co.ke/manage/students/",
+      "title": "Students - Admin",
+      "headings": [],
+      "bodyText": "Home\nCourses\nDashboard\nMarketplace\nMoses Kiprop\n\nAdministrator\n\nAdmin Panel\nMain Menu\nDashboard\nMy Profile\nStudents\nInstructors\nDept. Heads\nContent\nApprovals\nInvites\nAnnouncements\nNotifications\nSystem\nSite Settings\nAccount\nSettings\nLogout\nStudents\n\n6 total students\n\n \nHI\nHassan Ibrahim\nTCL/2026/099\nDICT Jan 2026 - Level 6\n ICT & Computer Studies\n \nFM\nFaith Moraa\nTCL/2026/088\nDICT Jan 2026 - Level 6\n ICT & Computer Studies\n \nKK\nKevin Kipkemboi\nTCL/2026/054\nDICT Jan 2026 - Level 6\n ICT & Computer Studies\n \nSN\nSarah Nduta\nTCL/2026/019\nDICT Jan 2026 - Level 6\n ICT & Computer Studies\n \nPM\nPeter Mwangi\nTCL/2026/011\nDICT Jan 2026 - Level 6\n ICT & Computer Studies\n \nGrace Moraa \nTCL/2026/042\nDICT Jan 2026 - Level 6\n ICT & Computer Studies\n\nShowing 6 students\n\n1\n\nEmpowering Technical & Vocational Excellence\n\nQuick Links\nHome\nCourses\nDashboard\nAccount\nCreate Course\nLogout\nContact\n\ninfo@lms.com\n\nCopyright © 2026 Kenya National TVET College. All rights reserved.\n\nTerms & Conditions\nPrivacy Policy",
+      "errors": [
+        "console: Failed to load resource: the server responded with a status of 404 ()"
+      ]
+    },
+    {
+      "role": "admin",
+      "name": "instructors",
+      "route": "/manage/instructors/",
+      "finalUrl": "https://demo.tvetschoolms.co.ke/manage/instructors/",
+      "title": "Instructors - Admin",
+      "headings": [],
+      "bodyText": "Home\nCourses\nDashboard\nMarketplace\nMoses Kiprop\n\nAdministrator\n\nAdmin Panel\nMain Menu\nDashboard\nMy Profile\nStudents\nInstructors\nDept. Heads\nContent\nApprovals\nInvites\nAnnouncements\nNotifications\nSystem\nSite Settings\nAccount\nSettings\nLogout\nInstructors\n\n2 total instructors\n\n \nDM\nDavid Mutua\nElectrical & Electronic Engineering\n1 Course\nPower Section\nJoined 05 Jul 2026\n \nJohn Kamau\nICT & Computer Studies\n12 Courses\nICT Section\nJoined 05 Jul 2026\n\nShowing 2 instructors\n\n1\n\nEmpowering Technical & Vocational Excellence\n\nQuick Links\nHome\nCourses\nDashboard\nAccount\nCreate Course\nLogout\nContact\n\ninfo@lms.com\n\nCopyright © 2026 Kenya National TVET College. All rights reserved.\n\nTerms & Conditions\nPrivacy Policy",
+      "errors": [
+        "console: Failed to load resource: the server responded with a status of 404 ()"
+      ]
+    },
+    {
+      "role": "admin",
+      "name": "dept-heads",
+      "route": "/manage/dept-heads/",
+      "finalUrl": "https://demo.tvetschoolms.co.ke/manage/dept-heads/",
+      "title": "Department Heads - Admin",
+      "headings": [],
+      "bodyText": "Home\nCourses\nDashboard\nMarketplace\nMoses Kiprop\n\nAdministrator\n\nAdmin Panel\nMain Menu\nDashboard\nMy Profile\nStudents\nInstructors\nDept. Heads\nContent\nApprovals\nInvites\nAnnouncements\nNotifications\nSystem\nSite Settings\nAccount\nSettings\nLogout\nDepartment Heads\n\n1 total department head\n\n \nAlice Wanjiku\nNo Department\nDepartment Head\nActive\nJoined 05 Jul 2026\n\nShowing 1 department head\n\n1\n\nEmpowering Technical & Vocational Excellence\n\nQuick Links\nHome\nCourses\nDashboard\nAccount\nCreate Course\nLogout\nContact\n\ninfo@lms.com\n\nCopyright © 2026 Kenya National TVET College. All rights reserved.\n\nTerms & Conditions\nPrivacy Policy",
+      "errors": [
+        "console: Failed to load resource: the server responded with a status of 404 ()"
+      ]
+    },
+    {
+      "role": "admin",
+      "name": "courses",
+      "route": "/manage/courses/",
+      "finalUrl": "https://demo.tvetschoolms.co.ke/manage/courses/",
+      "title": "Course Management - Admin",
+      "headings": [],
+      "bodyText": "Home\nCourses\nDashboard\nMarketplace\nMoses Kiprop\n\nAdministrator\n\nAdmin Panel\nMain Menu\nDashboard\nMy Profile\nStudents\nInstructors\nDept. Heads\nContent\nApprovals\nInvites\nAnnouncements\nNotifications\nSystem\nSite Settings\nAccount\nSettings\nLogout\nCourse Approval Overview\nPending\n0\nApproved\n3\nRejected\n0\nTotal Courses\n3\nCourse Management\nPending Approval (0)\nApproved (3)\nRejected (0)\nAll (3)\nNo Pending Courses\n\nAll courses have been reviewed\n\nEmpowering Technical & Vocational Excellence\n\nQuick Links\nHome\nCourses\nDashboard\nAccount\nCreate Course\nLogout\nContact\n\ninfo@lms.com\n\nCopyright © 2026 Kenya National TVET College. All rights reserved.\n\nTerms & Conditions\nPrivacy Policy",
+      "errors": [
+        "console: Failed to load resource: the server responded with a status of 404 ()"
+      ]
+    },
+    {
+      "role": "admin",
+      "name": "cohorts",
+      "route": "/manage/cohorts/",
+      "finalUrl": "https://demo.tvetschoolms.co.ke/manage/cohorts/",
+      "title": "Cohort Management - Admin",
+      "headings": [
+        "Departments 3",
+        "Sections 2",
+        "Classes 2",
+        "Levels 2",
+        "Intakes 1",
+        "Electrical & Electronic Engineering 1 cohorts",
+        "ICT & Computer Studies 1 cohorts"
+      ],
+      "bodyText": "Home\nCourses\nDashboard\nMarketplace\nMoses Kiprop\n\nAdministrator\n\nAdmin Panel\nMain Menu\nDashboard\nMy Profile\nStudents\nInstructors\nDept. Heads\nContent\nApprovals\nInvites\nAnnouncements\nNotifications\nSystem\nSite Settings\nAccount\nSettings\nLogout\nEnrollment Management\nCohorts\nStudents\nInstructors\nManage Options\n\nAdd departments, sections, intakes, classes, and levels before creating cohorts.\n\ne.g., Computing and Informatics\nDept\nElectrical & Electronic Engineering\nICT & Computer Studies\nMechanical & Automotive Engineering\ne.g., ICT, Section A\nSection\nICT Section\nPower Section\ne.g., DICT, DBIT\nClass\nDEE\nDICT\ne.g., Level 4, Level 5, Level 6\nMonth\nJan\nFeb\nMar\nApr\nMay\nJun\nJul\nAug\nSep\nOct\nNov\nDec\nYear\n2021\n2022\n2023\n2024\n2025\n2026\n2027\n2028\n2029\n2030\ne.g., January 2025\n View Current Options (3 Depts, 2 Sections, 2 Classes, 2 Levels, 1 Intakes)\nCreate Cohort\nDepartment *\nSelect Department\nElectrical & Electronic Engineering\nICT & Computer Studies\nMechanical & Automotive Engineering\nSection *\nSelect Department first\nIntake *\nSelect Intake\nJan 2026\nClass *\nSelect Section first\nLevel *\nSelect Class first\nCreate Cohort\nBulk Upload Cohorts\n\nUpload a CSV or Excel file to create multiple cohorts at onc",
+      "errors": [
+        "console: Failed to load resource: the server responded with a status of 404 ()"
+      ]
+    },
+    {
+      "role": "admin",
+      "name": "announcements",
+      "route": "/manage/announcements/",
+      "finalUrl": "https://demo.tvetschoolms.co.ke/manage/announcements/",
+      "title": "Announcements - Admin",
+      "headings": [],
+      "bodyText": "Home\nCourses\nDashboard\nMarketplace\nMoses Kiprop\n\nAdministrator\n\nAdmin Panel\nMain Menu\nDashboard\nMy Profile\nStudents\nInstructors\nDept. Heads\nContent\nApprovals\nInvites\nAnnouncements\nNotifications\nSystem\nSite Settings\nAccount\nSettings\nLogout\nAnnouncements\nAdd Announcement\nStatus: All\nDate\tAnnouncements\tCreated By\tStatus\t\n\nNo announcements yet\n\nCreate announcements to communicate with users.\n\nAdd Announcement\n\nEmpowering Technical & Vocational Excellence\n\nQuick Links\nHome\nCourses\nDashboard\nAccount\nCreate Course\nLogout\nContact\n\ninfo@lms.com\n\nCopyright © 2026 Kenya National TVET College. All rights reserved.\n\nTerms & Conditions\nPrivacy Policy",
+      "errors": [
+        "console: Failed to load resource: the server responded with a status of 404 ()"
+      ]
+    },
+    {
+      "role": "admin",
+      "name": "notifications",
+      "route": "/manage/notifications/",
+      "finalUrl": "https://demo.tvetschoolms.co.ke/manage/notifications/",
+      "title": "Server Error (500)",
+      "headings": [
+        "Server Error (500)"
+      ],
+      "bodyText": "Server Error (500)",
+      "errors": [
+        "console: Failed to load resource: the server responded with a status of 500 ()",
+        "console: Failed to load resource: the server responded with a status of 404 ()"
+      ]
+    },
+    {
+      "role": "admin",
+      "name": "site-settings",
+      "route": "/manage/site-settings/",
+      "finalUrl": "https://demo.tvetschoolms.co.ke/manage/site-settings/",
+      "title": "Site Settings - Admin",
+      "headings": [],
+      "bodyText": "Home\nCourses\nDashboard\nMarketplace\nMoses Kiprop\n\nAdministrator\n\nAdmin Panel\nMain Menu\nDashboard\nMy Profile\nStudents\nInstructors\nDept. Heads\nContent\nApprovals\nInvites\nAnnouncements\nNotifications\nSystem\nSite Settings\nAccount\nSettings\nLogout\nSite Settings\n\nCustomize your site branding and appearance\n\nSite Branding\nSite Name\nThe name displayed in the browser tab and headers\nSite Tagline\nA short description of your site\nSite Logo (Dark)\nLogo for light backgrounds\nSite Logo (White)\nLogo for dark backgrounds\nFavicon\nSmall icon shown in browser tabs\nMobile App Version Control\nWhatsApp-Style Lock\nMinimum Required Version\nApps older than this version will be forced to update (e.g. 1.0.0)\nLatest App Version\nLatest version published on stores (e.g. 1.0.0)\nForce Update Enabled\nEnable Mandatory Lock Screen\nPlay Store / APK Download URL\nDirect link to Google Play Store or APK file download\nUpdate Announcement Message\nExplanation message shown on the full-screen update lock modal\nLock Screen\nOptional\nLock Screen Background\nBackground image shown on the lock screen\nDocument Settings\nOptional\nOfficial Letterhead\nUpload an image to be used as the header/background for generated PDF documents.\nRecomme",
+      "errors": [
+        "console: Failed to load resource: the server responded with a status of 404 ()"
+      ]
+    },
+    {
+      "role": "admin",
+      "name": "settings",
+      "route": "/manage/settings/",
+      "finalUrl": "https://demo.tvetschoolms.co.ke/manage/settings/",
+      "title": "Settings - Admin",
+      "headings": [],
+      "bodyText": "Home\nCourses\nDashboard\nMarketplace\nMoses Kiprop\n\nAdministrator\n\nAdmin Panel\nMain Menu\nDashboard\nMy Profile\nStudents\nInstructors\nDept. Heads\nContent\nApprovals\nInvites\nAnnouncements\nNotifications\nSystem\nSite Settings\nAccount\nSettings\nLogout\nSettings\nProfile\nSecurity\nNotifications\nYour Avatar\n\nPNG or JPG no bigger than 800px width and height\n\nChoose File\nDelete\nPersonal Details\n\nEdit your personal information\n\nFirst Name *\nLast Name *\nEmail *\nUsername\nUsername cannot be changed\nUpdate Profile Cancel\nAccount Information\nRole\nAdmin\nRegistration Date\n05 Jul 2026\nLast Login\n03 Dec 2026, 11:35 AM\n\nEmpowering Technical & Vocational Excellence\n\nQuick Links\nHome\nCourses\nDashboard\nAccount\nCreate Course\nLogout\nContact\n\ninfo@lms.com\n\nCopyright © 2026 Kenya National TVET College. All rights reserved.\n\nTerms & Conditions\nPrivacy Policy",
+      "errors": [
+        "console: Failed to load resource: the server responded with a status of 404 ()"
+      ]
+    },
+    {
+      "role": "student",
+      "name": "dashboard",
+      "route": "/dashboard/",
+      "finalUrl": "https://demo.tvetschoolms.co.ke/dashboard/",
+      "title": "Student Dashboard - LMS",
+      "headings": [],
+      "bodyText": "Home\nCourses\nDashboard\nPortfolio\nGrace Moraa\n\nStudent\n\nBrowse Courses\nMain Menu\nDashboard\nMy Profile\nContent\nEnrolled Courses\nMy Quiz Attempts\nAnnouncements\nePortfolio\nAccount\nSettings\nLogout\nEnrolled Courses\n2\nIn Progress\n2\nQuiz Attempts\n0\nYour Enrolled Courses\n33% Complete\nJohn Kamau\nDiploma in Web Development (CBET)\n1/3 lessons\nContinue\n0% Complete\nJohn Kamau\nDiploma in Cybersecurity & Data Protection\n0/2 lessons\nContinue\nRecommended Courses\nDiploma in Cybersecurity & Data Protection\n6 enrolled\nView\nDiploma in Web Development (CBET)\n6 enrolled\nView\n\nEmpowering Technical & Vocational Excellence\n\nQuick Links\nHome\nCourses\nDashboard\nAccount\nCreate Course\nLogout\nContact\n\ninfo@lms.com\n\nCopyright © 2026 Kenya National TVET College. All rights reserved.\n\nTerms & Conditions\nPrivacy Policy",
+      "errors": [
+        "console: Failed to load resource: the server responded with a status of 404 ()"
+      ]
+    },
+    {
+      "role": "student",
+      "name": "profile",
+      "route": "/student/profile/",
+      "finalUrl": "https://demo.tvetschoolms.co.ke/student/profile/",
+      "title": "My Profile - LMS",
+      "headings": [],
+      "bodyText": "Home\nCourses\nDashboard\nPortfolio\nGrace Moraa\n\nStudent\n\nBrowse Courses\nMain Menu\nDashboard\nMy Profile\nContent\nEnrolled Courses\nMy Quiz Attempts\nAnnouncements\nePortfolio\nAccount\nSettings\nLogout\nMy Profile\nBasic Information\nFirst Name\nGrace\nLast Name\nMoraa\nRegistration Date\n05 Jul 2026, 10:32 PM\nUsername\nstudent\nEmail\nstudent@demo.tvetschoolms.co.ke\nRole\nStudent\nAcademic Information\nDepartment\nICT & Computer Studies\nSection\nICT Section\nClass\nDICT\nIntake\nJan 2026\nLevel\nLevel 6\nCohort\nDICT Jan 2026 - Level 6\nAdmission Number\nTCL/2026/042\nLearning Statistics\nEnrolled Courses\n2\nActive Courses\n1\nCompleted Courses\n0\nQuick Actions\nMy Courses\nQuiz Attempts\nSettings\nBrowse Courses\nDashboard\n\nEmpowering Technical & Vocational Excellence\n\nQuick Links\nHome\nCourses\nDashboard\nAccount\nCreate Course\nLogout\nContact\n\ninfo@lms.com\n\nCopyright © 2026 Kenya National TVET College. All rights reserved.\n\nTerms & Conditions\nPrivacy Policy",
+      "errors": [
+        "console: Failed to load resource: the server responded with a status of 404 ()"
+      ]
+    },
+    {
+      "role": "student",
+      "name": "courses",
+      "route": "/student/courses/",
+      "finalUrl": "https://demo.tvetschoolms.co.ke/student/courses/",
+      "title": "Enrolled Courses - LMS",
+      "headings": [],
+      "bodyText": "Home\nCourses\nDashboard\nPortfolio\nGrace Moraa\n\nStudent\n\nBrowse Courses\nMain Menu\nDashboard\nMy Profile\nContent\nEnrolled Courses\nMy Quiz Attempts\nAnnouncements\nePortfolio\nAccount\nSettings\nLogout\nEnrolled Courses\nEnrolled (2)\nActive (1)\nCompleted (0)\n0% Complete\nJohn Kamau\nDiploma in Cybersecurity & Data Protection\n0/2 lessons\nContinue\n33% Complete\nJohn Kamau\nDiploma in Web Development (CBET)\n1/3 lessons\nContinue\n\nEmpowering Technical & Vocational Excellence\n\nQuick Links\nHome\nCourses\nDashboard\nAccount\nCreate Course\nLogout\nContact\n\ninfo@lms.com\n\nCopyright © 2026 Kenya National TVET College. All rights reserved.\n\nTerms & Conditions\nPrivacy Policy",
+      "errors": [
+        "console: Failed to load resource: the server responded with a status of 404 ()"
+      ]
+    },
+    {
+      "role": "student",
+      "name": "quiz-attempts",
+      "route": "/student/quiz-attempts/",
+      "finalUrl": "https://demo.tvetschoolms.co.ke/student/quiz-attempts/",
+      "title": "Quiz Attempts - LMS",
+      "headings": [],
+      "bodyText": "Home\nCourses\nDashboard\nPortfolio\nGrace Moraa\n\nStudent\n\nBrowse Courses\nMain Menu\nDashboard\nMy Profile\nContent\nEnrolled Courses\nMy Quiz Attempts\nAnnouncements\nePortfolio\nAccount\nSettings\nLogout\nMy Quiz Attempts\nNo Quiz Attempts Yet\n\nComplete quizzes in your enrolled courses to see your results here\n\nView Courses\n\nEmpowering Technical & Vocational Excellence\n\nQuick Links\nHome\nCourses\nDashboard\nAccount\nCreate Course\nLogout\nContact\n\ninfo@lms.com\n\nCopyright © 2026 Kenya National TVET College. All rights reserved.\n\nTerms & Conditions\nPrivacy Policy",
+      "errors": [
+        "console: Failed to load resource: the server responded with a status of 404 ()"
+      ]
+    },
+    {
+      "role": "student",
+      "name": "announcements",
+      "route": "/student/announcements/",
+      "finalUrl": "https://demo.tvetschoolms.co.ke/student/announcements/",
+      "title": "Announcements - LMS",
+      "headings": [],
+      "bodyText": "Home\nCourses\nDashboard\nPortfolio\nGrace Moraa\n\nStudent\n\nBrowse Courses\nMain Menu\nDashboard\nMy Profile\nContent\nEnrolled Courses\nMy Quiz Attempts\nAnnouncements\nePortfolio\nAccount\nSettings\nLogout\nAnnouncements\n\nStay updated with announcements from your enrolled courses\n\nNo Announcements Yet\n\nYou don't have any announcements from your enrolled courses.\n\nBrowse Courses\n\nEmpowering Technical & Vocational Excellence\n\nQuick Links\nHome\nCourses\nDashboard\nAccount\nCreate Course\nLogout\nContact\n\ninfo@lms.com\n\nCopyright © 2026 Kenya National TVET College. All rights reserved.\n\nTerms & Conditions\nPrivacy Policy",
+      "errors": [
+        "console: Failed to load resource: the server responded with a status of 404 ()"
+      ]
+    },
+    {
+      "role": "student",
+      "name": "settings",
+      "route": "/student/settings/",
+      "finalUrl": "https://demo.tvetschoolms.co.ke/student/settings/",
+      "title": "Settings - LMS",
+      "headings": [],
+      "bodyText": "Home\nCourses\nDashboard\nPortfolio\nGrace Moraa\n\nStudent\n\nBrowse Courses\nMain Menu\nDashboard\nMy Profile\nContent\nEnrolled Courses\nMy Quiz Attempts\nAnnouncements\nePortfolio\nAccount\nSettings\nLogout\nSettings\nProfile\nSecurity\nNotifications\nYour Avatar\n\nPNG or JPG no bigger than 800px width and height\n\nChoose File\nDelete\nPersonal Details\n\nEdit your personal information\n\nFirst Name *\nLast Name *\nEmail *\nEmail cannot be changed\nUsername\nUsername cannot be changed\nAdmission Number\nUpdate Profile Cancel\nAccount Information\nRole\nStudent\nRegistration Date\n05 Jul 2026\nLast Login\n03 Dec 2026, 11:36 AM\n\nEmpowering Technical & Vocational Excellence\n\nQuick Links\nHome\nCourses\nDashboard\nAccount\nCreate Course\nLogout\nContact\n\ninfo@lms.com\n\nCopyright © 2026 Kenya National TVET College. All rights reserved.\n\nTerms & Conditions\nPrivacy Policy",
+      "errors": [
+        "console: Failed to load resource: the server responded with a status of 404 ()"
+      ]
+    },
+    {
+      "role": "student",
+      "name": "security",
+      "route": "/student/security/",
+      "finalUrl": "https://demo.tvetschoolms.co.ke/student/security/",
+      "title": "Security Settings - LMS",
+      "headings": [],
+      "bodyText": "Home\nCourses\nDashboard\nPortfolio\nGrace Moraa\n\nStudent\n\nBrowse Courses\nMain Menu\nDashboard\nMy Profile\nContent\nEnrolled Courses\nMy Quiz Attempts\nAnnouncements\nePortfolio\nAccount\nSettings\nLogout\nSettings\nProfile\nSecurity\nNotifications\nChange Password\n\nUpdate your password to keep your account secure\n\nCurrent Password *\nNew Password *\nMinimum 8 characters\nConfirm New Password *\nUpdate Password Cancel\nSecurity Tips\nStrong Password\n\nUse a mix of letters, numbers, and special characters\n\nUnique Password\n\nDon't reuse passwords from other sites\n\nRegular Updates\n\nChange your password periodically\n\nKeep It Private\n\nNever share your password with anyone\n\nEmpowering Technical & Vocational Excellence\n\nQuick Links\nHome\nCourses\nDashboard\nAccount\nCreate Course\nLogout\nContact\n\ninfo@lms.com\n\nCopyright © 2026 Kenya National TVET College. All rights reserved.\n\nTerms & Conditions\nPrivacy Policy",
+      "errors": [
+        "console: Failed to load resource: the server responded with a status of 404 ()"
+      ]
+    },
+    {
+      "role": "student",
+      "name": "course-detail",
+      "route": "/courses/19/",
+      "finalUrl": "https://demo.tvetschoolms.co.ke/courses/19/",
+      "title": "Diploma in Web Development (CBET) - LMS",
+      "headings": [
+        "Diploma in Web Development (CBET)"
+      ],
+      "bodyText": "Home\nCourses\nDashboard\nPortfolio\nDiploma in Web Development (CBET)\n\nA standard, competency-based course detailing HTML5, CSS Grid/Flexbox, JavaScript, and responsive design guidelines in technical institutions.\n\n1 Learning Outcome\n\n3 Lessons\n\n6 students enrolled\n\n0 Announcements\nJohn Kamau\n\nInstructor\n\nPublished\nOverview\nCourse Description\n\nA standard, competency-based course detailing HTML5, CSS Grid/Flexbox, JavaScript, and responsive design guidelines in technical institutions.\n\nTarget Audience\nCohorts: DICT Jan 2026 - Level 6\nCourse Content\n1 Learning Outcome\nModule 1: Front-End Basics & CBET Standards\n1/3 completed\nAbout the Instructor\nJohn Kamau\n\nInstructor\n\ntrainer@demo.tvetschoolms.co.ke\n\nReviews\n0.0\n(0 reviews)\nLeave a Review\nYour Rating\n1★\n2★\n3★\n4★\n5★\nYour Comment (optional)\nSubmit Review\n\nNo reviews yet. Be the first to review this course!\n\nYou are enrolled in this course!\nContinue Learning\nCourse Features\n6 Students Enrolled\n1 Learning Outcome\nCreated: Jul 05, 2026\nUpdated: Jul 05, 2026\n\nEmpowering Technical & Vocational Excellence\n\nQuick Links\nHome\nCourses\nDashboard\nAccount\nCreate Course\nLogout\nContact\n\ninfo@lms.com\n\nCopyright © 2026 Kenya National TVET College. All ri",
+      "errors": [
+        "console: Failed to load resource: the server responded with a status of 404 ()"
+      ]
+    },
+    {
+      "role": "student",
+      "name": "portfolio",
+      "route": "/portfolio/",
+      "finalUrl": "https://demo.tvetschoolms.co.ke/portfolio/",
+      "title": "My Portfolio - LMS",
+      "headings": [],
+      "bodyText": "Home\nCourses\nDashboard\nPortfolio\nGrace Moraa\n\nStudent\n\nBrowse Courses\nMain Menu\nDashboard\nMy Profile\nContent\nEnrolled Courses\nMy Quiz Attempts\nAnnouncements\nePortfolio\nAccount\nSettings\nLogout\nMy Portfolio\nSettings\nView Public\nPublished\n\nhttps://demo.tvetschoolms.co.ke/portfolio/portfolio-96309e90/\n\nHTML\nPDF\nCustomize Portfolio\nHome / Hero Section\n\nMain profile area with title, subtitle & image\n\nUsing Default\nEdit\nPreview\nAbout Section\n\nTell your story with bio and image\n\nCustomized\nEdit\nPreview\nExperience Page\n\nEducation, skills & work experience\n\nUsing Default\nEdit\nPreview\nMedia Gallery\n\nImages, videos & external links\n\n6 items\nEdit\nPreview\nContact & Social Links\n\nEmail, phone, location & social media\n\nCustomized\nEdit\nPreview\nAcademics Page\n\nCourses & academic journey\n\nCustomized\nEdit\nPreview\nQuick Preview\nCurrent Hero Title\n\nHello, I'm [Your Name]\n\nHero Subtitle\n\nStudent / Professional\n\nProfile Image\n\nEmpowering Technical & Vocational Excellence\n\nQuick Links\nHome\nCourses\nDashboard\nAccount\nCreate Course\nLogout\nContact\n\ninfo@lms.com\n\nCopyright © 2026 Kenya National TVET College. All rights reserved.\n\nTerms & Conditions\nPrivacy Policy",
+      "errors": [
+        "console: Failed to load resource: the server responded with a status of 404 ()"
+      ]
+    },
+    {
+      "role": "trainer",
+      "name": "dashboard",
+      "route": "/dashboard/",
+      "finalUrl": "https://demo.tvetschoolms.co.ke/dashboard/",
+      "title": "Instructor Dashboard - LMS",
+      "headings": [],
+      "bodyText": "Home\nCourses\nDashboard\nPortfolio\nMarketplace\nJohn Kamau\n\nInstructor\n\nAdd New Course\nDashboard\nMain Menu\nDashboard\nMy Profile\nStudents\nContent\nCourses\nInvites\nQuizzes\nAnnouncements\nDocuments\nePortfolio\nAccount\nSettings\nLogout\nTotal Courses\n2\nPublished Courses\n2\nTotal Students\n6\nTotal Lessons\n5\nAvg Performance\n0%\nQuiz Count\n2\nYour Courses\nCourse\tEnrolled\tLessons\tStatus\tActions\n\n\nDiploma in Cybersecurity & Data Protection\n\n\t6\t2\tPublished\t\nView\nEdit\nModules\n\n\n\nDiploma in Web Development (CBET)\n\n\t6\t3\tPublished\t\nView\nEdit\nModules\n\nEmpowering Technical & Vocational Excellence\n\nQuick Links\nHome\nCourses\nDashboard\nAccount\nCreate Course\nLogout\nContact\n\ninfo@lms.com\n\nCopyright © 2026 Kenya National TVET College. All rights reserved.\n\nTerms & Conditions\nPrivacy Policy",
+      "errors": [
+        "console: Failed to load resource: the server responded with a status of 404 ()"
+      ]
+    },
+    {
+      "role": "trainer",
+      "name": "profile",
+      "route": "/instructor/profile/",
+      "finalUrl": "https://demo.tvetschoolms.co.ke/instructor/profile/",
+      "title": "My Profile - LMS",
+      "headings": [],
+      "bodyText": "Home\nCourses\nDashboard\nPortfolio\nMarketplace\nJohn Kamau\n\nInstructor\n\nAdd New Course\nDashboard\nMain Menu\nDashboard\nMy Profile\nStudents\nContent\nCourses\nInvites\nQuizzes\nAnnouncements\nDocuments\nePortfolio\nAccount\nSettings\nLogout\nMy Profile\nBasic Information\nFirst Name\nJohn\nLast Name\nKamau\nRegistration Date\n05 Jul 2026, 10:32 PM\nUsername\ntrainer\nEmail\ntrainer@demo.tvetschoolms.co.ke\nRole\nInstructor\nStatistics\nTotal Courses\n2\nPublished Courses\n2\nTotal Students\n6\nTotal Lessons\n5\nQuiz Count\n2\nMy Courses\nCourse\tStudents\tStatus\tActions\n\nDiploma in Web Development (CBET)\n\t6\tPublished\tView\n\nDiploma in Cybersecurity & Data …\n\t6\tPublished\tView\n\nEmpowering Technical & Vocational Excellence\n\nQuick Links\nHome\nCourses\nDashboard\nAccount\nCreate Course\nLogout\nContact\n\ninfo@lms.com\n\nCopyright © 2026 Kenya National TVET College. All rights reserved.\n\nTerms & Conditions\nPrivacy Policy",
+      "errors": [
+        "console: Failed to load resource: the server responded with a status of 404 ()"
+      ]
+    },
+    {
+      "role": "trainer",
+      "name": "students",
+      "route": "/instructor/students/",
+      "finalUrl": "https://demo.tvetschoolms.co.ke/instructor/students/",
+      "title": "Students - LMS",
+      "headings": [],
+      "bodyText": "Home\nCourses\nDashboard\nPortfolio\nMarketplace\nJohn Kamau\n\nInstructor\n\nAdd New Course\nDashboard\nMain Menu\nDashboard\nMy Profile\nStudents\nContent\nCourses\nInvites\nQuizzes\nAnnouncements\nDocuments\nePortfolio\nAccount\nSettings\nLogout\nStudents\nHI\nHassan Ibrahim\nTCL/2026/099\n05 Jul 2026\n2 Courses\nFM\nFaith Moraa\nTCL/2026/088\n05 Jul 2026\n2 Courses\nKK\nKevin Kipkemboi\nTCL/2026/054\n05 Jul 2026\n2 Courses\nSN\nSarah Nduta\nTCL/2026/019\n05 Jul 2026\n2 Courses\nPM\nPeter Mwangi\nTCL/2026/011\n05 Jul 2026\n2 Courses\nGrace Moraa \nTCL/2026/042\n05 Jul 2026\n2 Courses\n\nShowing 6 students\n\n1\n\nEmpowering Technical & Vocational Excellence\n\nQuick Links\nHome\nCourses\nDashboard\nAccount\nCreate Course\nLogout\nContact\n\ninfo@lms.com\n\nCopyright © 2026 Kenya National TVET College. All rights reserved.\n\nTerms & Conditions\nPrivacy Policy",
+      "errors": [
+        "console: Failed to load resource: the server responded with a status of 404 ()"
+      ]
+    },
+    {
+      "role": "trainer",
+      "name": "courses",
+      "route": "/my-courses/",
+      "finalUrl": "https://demo.tvetschoolms.co.ke/my-courses/",
+      "title": "My Courses - LMS",
+      "headings": [],
+      "bodyText": "Home\nCourses\nDashboard\nPortfolio\nMarketplace\nJohn Kamau\n\nInstructor\n\nAdd New Course\nDashboard\nMain Menu\nDashboard\nMy Profile\nStudents\nContent\nCourses\nInvites\nQuizzes\nAnnouncements\nDocuments\nePortfolio\nAccount\nSettings\nLogout\nCourse Status Overview\nTotal Courses\n2\nApproved\n2\nPending Review\n0\nRejected\n0\nPublished\n2\nDraft\n0\nMy Courses\nFilter: All\nCourse\tStudents\tLessons\tQuizzes\tStatus\tActions\n\nDiploma in Cybersecurity & Data Protection\n1 Modules\nJul 05, 2026\n\t6\t2\t1\t\nApproved\nPublished\n\t\n\n\nDiploma in Web Development (CBET)\n1 Modules\nJul 05, 2026\n\t6\t3\t1\t\nApproved\nPublished\n\t\n\nEmpowering Technical & Vocational Excellence\n\nQuick Links\nHome\nCourses\nDashboard\nAccount\nCreate Course\nLogout\nContact\n\ninfo@lms.com\n\nCopyright © 2026 Kenya National TVET College. All rights reserved.\n\nTerms & Conditions\nPrivacy Policy",
+      "errors": [
+        "console: Failed to load resource: the server responded with a status of 404 ()"
+      ]
+    },
+    {
+      "role": "trainer",
+      "name": "quizzes",
+      "route": "/my-quizzes/",
+      "finalUrl": "https://demo.tvetschoolms.co.ke/my-quizzes/",
+      "title": "Quizzes - LMS",
+      "headings": [],
+      "bodyText": "Home\nCourses\nDashboard\nPortfolio\nMarketplace\nJohn Kamau\n\nInstructor\n\nAdd New Course\nDashboard\nMain Menu\nDashboard\nMy Profile\nStudents\nContent\nCourses\nInvites\nQuizzes\nAnnouncements\nDocuments\nePortfolio\nAccount\nSettings\nLogout\nQuizzes\nAdd Quiz\n2\nQuiz Modules\n3\nTotal Questions\n0\nAttempts\n2\nCourses\nLesson 2: Cybersecurity Basics Quiz\n\n1 Questions\n\n3600s\n\nDiploma in Cybersecurity & Data …\n\nView Results\nLesson 3: Introduction to Web Design Quiz\n\n2 Questions\n\n3600s\n\nDiploma in Web Development (CBET)\n\nView Results\n\nEmpowering Technical & Vocational Excellence\n\nQuick Links\nHome\nCourses\nDashboard\nAccount\nCreate Course\nLogout\nContact\n\ninfo@lms.com\n\nCopyright © 2026 Kenya National TVET College. All rights reserved.\n\nTerms & Conditions\nPrivacy Policy",
+      "errors": [
+        "console: Failed to load resource: the server responded with a status of 404 ()"
+      ]
+    },
+    {
+      "role": "trainer",
+      "name": "cohorts",
+      "route": "/instructor/cohorts/",
+      "finalUrl": "https://demo.tvetschoolms.co.ke/instructor/cohorts/",
+      "title": "Cohort Management - LMS",
+      "headings": [
+        "ICT & Computer Studies 1 cohorts",
+        "Electrical & Electronic Engineering 1 cohorts"
+      ],
+      "bodyText": "Home\nCourses\nDashboard\nPortfolio\nMarketplace\nJohn Kamau\n\nInstructor\n\nAdd New Course\nDashboard\nMain Menu\nDashboard\nMy Profile\nStudents\nContent\nCourses\nInvites\nQuizzes\nAnnouncements\nDocuments\nePortfolio\nAccount\nSettings\nLogout\nEnrollment Management\nCohorts\nStudents\nMy Cohorts (1)\nICT & Computer Studies\n1 cohorts\nAvailable Cohorts (1)\nClick to Join\n\nThese cohorts were created by administrators and are available for you to join.\n\nElectrical & Electronic Engineering\n1 cohorts\n\nEmpowering Technical & Vocational Excellence\n\nQuick Links\nHome\nCourses\nDashboard\nAccount\nCreate Course\nLogout\nContact\n\ninfo@lms.com\n\nCopyright © 2026 Kenya National TVET College. All rights reserved.\n\nTerms & Conditions\nPrivacy Policy",
+      "errors": [
+        "console: Failed to load resource: the server responded with a status of 404 ()"
+      ]
+    },
+    {
+      "role": "trainer",
+      "name": "announcements",
+      "route": "/my-announcements/",
+      "finalUrl": "https://demo.tvetschoolms.co.ke/my-announcements/",
+      "title": "Announcements - LMS",
+      "headings": [],
+      "bodyText": "Home\nCourses\nDashboard\nPortfolio\nMarketplace\nJohn Kamau\n\nInstructor\n\nAdd New Course\nDashboard\nMain Menu\nDashboard\nMy Profile\nStudents\nContent\nCourses\nInvites\nQuizzes\nAnnouncements\nDocuments\nePortfolio\nAccount\nSettings\nLogout\nAnnouncements\nAdd Announcement\nStatus: All\nDate\tAnnouncements\tStatus\t\n\nNo announcements yet\n\nCreate announcements to communicate with your students.\n\nAdd Announcement\n\nEmpowering Technical & Vocational Excellence\n\nQuick Links\nHome\nCourses\nDashboard\nAccount\nCreate Course\nLogout\nContact\n\ninfo@lms.com\n\nCopyright © 2026 Kenya National TVET College. All rights reserved.\n\nTerms & Conditions\nPrivacy Policy",
+      "errors": [
+        "console: Failed to load resource: the server responded with a status of 404 ()"
+      ]
+    },
+    {
+      "role": "trainer",
+      "name": "documents",
+      "route": "/instructor/documents/",
+      "finalUrl": "https://demo.tvetschoolms.co.ke/instructor/documents/",
+      "title": "Professional Documents - Instructor",
+      "headings": [
+        "5.0"
+      ],
+      "bodyText": "Home\nCourses\nDashboard\nPortfolio\nMarketplace\nJohn Kamau\n\nInstructor\n\nAdd New Course\nDashboard\nMain Menu\nDashboard\nMy Profile\nStudents\nContent\nCourses\nInvites\nQuizzes\nAnnouncements\nDocuments\nLearning Plans\nSession Plans\nRecord of Work\nUnit Content\nTool Development\nPC Weighting\nePortfolio\nAccount\nSettings\nLogout\nProfessional Documents\nLearning Plan\nSession Plan\nRecord of Work\nUnit Content\nTool Development\nPC Weighting\nSelect Course to Plan:\nChoose a course...\nDiploma in Cybersecurity & Data Protection\nDiploma in Web Development (CBET)\n\nSelect a course above to generate or view its Learning Plan.\n\nEmpowering Technical & Vocational Excellence\n\nQuick Links\nHome\nCourses\nDashboard\nAccount\nCreate Course\nLogout\nContact\n\ninfo@lms.com\n\nCopyright © 2026 Kenya National TVET College. All rights reserved.\n\nTerms & Conditions\nPrivacy Policy",
+      "errors": [
+        "console: Failed to load resource: the server responded with a status of 404 ()"
+      ]
+    },
+    {
+      "role": "trainer",
+      "name": "settings",
+      "route": "/instructor/settings/",
+      "finalUrl": "https://demo.tvetschoolms.co.ke/instructor/settings/",
+      "title": "Settings - LMS",
+      "headings": [],
+      "bodyText": "Home\nCourses\nDashboard\nPortfolio\nMarketplace\nJohn Kamau\n\nInstructor\n\nAdd New Course\nDashboard\nMain Menu\nDashboard\nMy Profile\nStudents\nContent\nCourses\nInvites\nQuizzes\nAnnouncements\nDocuments\nePortfolio\nAccount\nSettings\nLogout\nSettings\nProfile\nSecurity\nNotifications\nYour Avatar\n\nPNG or JPG no bigger than 800px width and height\n\nChoose File\nDelete\nPersonal Details\n\nEdit your personal information\n\nFirst Name *\nLast Name *\nEmail *\nTeacher Number\nUsername\nUsername cannot be changed\nUpdate Profile Cancel\nAccount Information\nRole\nInstructor\nRegistration Date\n05 Jul 2026\nLast Login\n03 Dec 2026, 11:37 AM\n\nEmpowering Technical & Vocational Excellence\n\nQuick Links\nHome\nCourses\nDashboard\nAccount\nCreate Course\nLogout\nContact\n\ninfo@lms.com\n\nCopyright © 2026 Kenya National TVET College. All rights reserved.\n\nTerms & Conditions\nPrivacy Policy",
+      "errors": [
+        "console: Failed to load resource: the server responded with a status of 404 ()"
+      ]
+    },
+    {
+      "role": "trainer",
+      "name": "course-manage",
+      "route": "/courses/19/manage/",
+      "finalUrl": "https://demo.tvetschoolms.co.ke/courses/19/manage/",
+      "title": "Manage Learning Outcomes - Diploma in Web Development (CBET) - LMS",
+      "headings": [
+        "Diploma in Web Development (CBET)"
+      ],
+      "bodyText": "Home\nCourses\nDashboard\nPortfolio\nMarketplace\nDiploma in Web Development (CBET)\n\n1 Learning Outcome in this course\n\nAdd Learning Outcome\nModule 1: Front-End Basics …\n3 Lessons\nBack to Course\nDashboard\n\nEmpowering Technical & Vocational Excellence\n\nQuick Links\nHome\nCourses\nDashboard\nAccount\nCreate Course\nLogout\nContact\n\ninfo@lms.com\n\nCopyright © 2026 Kenya National TVET College. All rights reserved.\n\nTerms & Conditions\nPrivacy Policy",
+      "errors": []
+    },
+    {
+      "role": "trainer",
+      "name": "course-edit",
+      "route": "/courses/19/edit/",
+      "finalUrl": "https://demo.tvetschoolms.co.ke/courses/19/edit/",
+      "title": "Edit Course - LMS",
+      "headings": [
+        "Edit Course",
+        "Departments 0 selected",
+        "Sections 0 selected",
+        "Levels 0 selected",
+        "Classes 0 selected",
+        "Intakes 0 selected"
+      ],
+      "bodyText": "Home\nCourses\nDashboard\nPortfolio\nMarketplace\nEdit Course\n\nUpdate the course details below\n\nBack to Courses\n01\n\nBasic Information\n\n02\n\nCourse Thumbnail\n\n03\n\nCourse Targeting\n\n04\n\nPublish\n\nBasic Information\nCourse Title*\nCourse Description*\nNext\n\nEmpowering Technical & Vocational Excellence\n\nQuick Links\nHome\nCourses\nDashboard\nAccount\nCreate Course\nLogout\nContact\n\ninfo@lms.com\n\nCopyright © 2026 Kenya National TVET College. All rights reserved.\n\nTerms & Conditions\nPrivacy Policy",
+      "errors": [
+        "console: Failed to load resource: the server responded with a status of 404 ()"
+      ]
+    },
+    {
+      "role": "trainer",
+      "name": "planner",
+      "route": "/planner/myplans/",
+      "finalUrl": "https://demo.tvetschoolms.co.ke/planner/myplans/",
+      "title": "Professional Documents - Instructor",
+      "headings": [
+        "5.0"
+      ],
+      "bodyText": "Home\nCourses\nDashboard\nPortfolio\nMarketplace\nJohn Kamau\n\nInstructor\n\nAdd New Course\nDashboard\nMain Menu\nDashboard\nMy Profile\nStudents\nContent\nCourses\nInvites\nQuizzes\nAnnouncements\nDocuments\nLearning Plans\nSession Plans\nRecord of Work\nUnit Content\nTool Development\nPC Weighting\nePortfolio\nAccount\nSettings\nLogout\nProfessional Documents\nLearning Plan\nSession Plan\nRecord of Work\nUnit Content\nTool Development\nPC Weighting\nSelect Course to Plan:\nChoose a course...\nDiploma in Cybersecurity & Data Protection\nDiploma in Web Development (CBET)\n\nSelect a course above to generate or view its Learning Plan.\n\nEmpowering Technical & Vocational Excellence\n\nQuick Links\nHome\nCourses\nDashboard\nAccount\nCreate Course\nLogout\nContact\n\ninfo@lms.com\n\nCopyright © 2026 Kenya National TVET College. All rights reserved.\n\nTerms & Conditions\nPrivacy Policy",
+      "errors": [
+        "console: Failed to load resource: the server responded with a status of 404 ()"
+      ]
+    },
+    {
+      "role": "trainer",
+      "name": "marketplace",
+      "route": "/planning/marketplace/",
+      "finalUrl": "https://demo.tvetschoolms.co.ke/planning/marketplace/",
+      "title": "Learning Plan Marketplace - LMS",
+      "headings": [
+        "Curated Learni|",
+        "Search",
+        "Template Status",
+        "Course Type",
+        "Duration (Weeks)"
+      ],
+      "bodyText": "Home\nCourses\nDashboard\nPortfolio\nMarketplace\nCurated Learni|\n\nBrowse expert-curated TVET syllabi templates. Clone for free and pay only for downloads.\n\nFilters\nClear\nSearch\nTemplate Status\nAll Templates\nMy Library\nMy Favorites\nCourse Type\nAll Types\nRegular Term\nModularized\nDuration (Weeks)\n-- All Durations --\n6 Weeks\n12 Weeks\n14 Weeks\n15 Weeks\nShowing 0 course units\nNo learning plans found\n\nTry adjusting your filters or search query.\n\nReset Filters\n\nEmpowering Technical & Vocational Excellence\n\nQuick Links\nHome\nCourses\nDashboard\nAccount\nCreate Course\nLogout\nContact\n\ninfo@lms.com\n\nCopyright © 2026 Kenya National TVET College. All rights reserved.\n\nTerms & Conditions\nPrivacy Policy",
+      "errors": [
+        "console: Failed to load resource: the server responded with a status of 404 ()"
+      ]
+    },
+    {
+      "role": "champion",
+      "name": "dashboard",
+      "route": "/department/dashboard/",
+      "finalUrl": "https://demo.tvetschoolms.co.ke/department/dashboard/",
+      "title": "Dashboard - Sub-Admin",
+      "headings": [
+        "6",
+        "1",
+        "2",
+        "1"
+      ],
+      "bodyText": "Home\nCourses\nDashboard\nPortfolio\nMarketplace\nAlice Wanjiku\n\nSub-Administrator • ICT & Computer Studies\n\nICT & Computer Studies\nDepartment: ICT & Computer Studies\nDashboard\nMy Profile\nStudents\nInstructors\nContent\nApprovals\nCourses\nQuizzes\nInvites\nAnnouncements\nDocuments\nePortfolio\nAccount\nSettings\nLogout\nMy Teaching Stats\nMy Courses\n0\nPublished\n0\nMy Students\n0\nTotal Lessons\n0\nAvg Performance\n0%\nQuiz Count\n0\nICT & Computer Studies Overview\n6\n\nDept. Students\n\n1\n\nDept. Instructors\n\n2\n\nDept. Courses\n\n1\n\nDept. Cohorts\n\nMy Courses\nCourse\tEnrolled\tLessons\tStatus\tActions\n\n\nNo courses created yet\n\nCreate Your First Course\n\nEmpowering Technical & Vocational Excellence\n\nQuick Links\nHome\nCourses\nDashboard\nAccount\nCreate Course\nLogout\nContact\n\ninfo@lms.com\n\nCopyright © 2026 Kenya National TVET College. All rights reserved.\n\nTerms & Conditions\nPrivacy Policy",
+      "errors": [
+        "console: Failed to load resource: the server responded with a status of 404 ()"
+      ]
+    },
+    {
+      "role": "champion",
+      "name": "profile",
+      "route": "/department/profile/",
+      "finalUrl": "https://demo.tvetschoolms.co.ke/department/profile/",
+      "title": "My Profile - Sub-Admin - LMS",
+      "headings": [],
+      "bodyText": "Home\nCourses\nDashboard\nPortfolio\nMarketplace\nAlice Wanjiku\n\nSub-Administrator • ICT & Computer Studies\n\nICT & Computer Studies\nDepartment: ICT & Computer Studies\nDashboard\nMy Profile\nStudents\nInstructors\nContent\nApprovals\nCourses\nQuizzes\nInvites\nAnnouncements\nDocuments\nePortfolio\nAccount\nSettings\nLogout\nMy Profile\nBasic Information\nFirst Name\nAlice\nLast Name\nWanjiku\nRegistration Date\n05 Jul 2026, 10:32 PM\nUsername\nchampion\nEmail\nchampion@demo.tvetschoolms.co.ke\nRole\nSub Admin\nManaged Department\nICT & Computer Studies\nDepartment Statistics\nStudents\n6\nInstructors\n1\nCourses\n2\nCohorts\n1\nMy Courses\n\nNo courses created yet\n\nCreate Your First Course\n\nEmpowering Technical & Vocational Excellence\n\nQuick Links\nHome\nCourses\nDashboard\nAccount\nCreate Course\nLogout\nContact\n\ninfo@lms.com\n\nCopyright © 2026 Kenya National TVET College. All rights reserved.\n\nTerms & Conditions\nPrivacy Policy",
+      "errors": [
+        "console: Failed to load resource: the server responded with a status of 404 ()"
+      ]
+    },
+    {
+      "role": "champion",
+      "name": "students",
+      "route": "/department/students/",
+      "finalUrl": "https://demo.tvetschoolms.co.ke/department/students/",
+      "title": "Students - ICT & Computer Studies",
+      "headings": [],
+      "bodyText": "Home\nCourses\nDashboard\nPortfolio\nMarketplace\nAlice Wanjiku\n\nSub-Administrator • ICT & Computer Studies\n\nICT & Computer Studies\nDepartment: ICT & Computer Studies\nDashboard\nMy Profile\nStudents\nInstructors\nContent\nApprovals\nCourses\nQuizzes\nInvites\nAnnouncements\nDocuments\nePortfolio\nAccount\nSettings\nLogout\nICT & Computer Studies Students\n\n6 total students\n\n \nHI\nHassan Ibrahim\nTCL/2026/099\nDICT Jan 2026 - Level 6\n0/5\n \nFM\nFaith Moraa\nTCL/2026/088\nDICT Jan 2026 - Level 6\n0/5\n \nKK\nKevin Kipkemboi\nTCL/2026/054\nDICT Jan 2026 - Level 6\n0/5\n \nSN\nSarah Nduta\nTCL/2026/019\nDICT Jan 2026 - Level 6\n0/5\n \nPM\nPeter Mwangi\nTCL/2026/011\nDICT Jan 2026 - Level 6\n0/5\n \nGrace Moraa \nTCL/2026/042\nDICT Jan 2026 - Level 6\n1/5\n\nShowing 1-6 of 6 students\n\n1\n\nEmpowering Technical & Vocational Excellence\n\nQuick Links\nHome\nCourses\nDashboard\nAccount\nCreate Course\nLogout\nContact\n\ninfo@lms.com\n\nCopyright © 2026 Kenya National TVET College. All rights reserved.\n\nTerms & Conditions\nPrivacy Policy",
+      "errors": [
+        "console: Failed to load resource: the server responded with a status of 404 ()"
+      ]
+    },
+    {
+      "role": "champion",
+      "name": "instructors",
+      "route": "/department/instructors/",
+      "finalUrl": "https://demo.tvetschoolms.co.ke/department/instructors/",
+      "title": "Instructors - ICT & Computer Studies",
+      "headings": [],
+      "bodyText": "Home\nCourses\nDashboard\nPortfolio\nMarketplace\nAlice Wanjiku\n\nSub-Administrator • ICT & Computer Studies\n\nICT & Computer Studies\nDepartment: ICT & Computer Studies\nDashboard\nMy Profile\nStudents\nInstructors\nContent\nApprovals\nCourses\nQuizzes\nInvites\nAnnouncements\nDocuments\nePortfolio\nAccount\nSettings\nLogout\nICT & Computer Studies Instructors\n\n1 total instructor\n\n \nJohn Kamau\nICT & Computer Studies\n12 Courses\nICT Section\nJoined 05 Jul 2026\n\nShowing 1-1 of 1 instructor\n\n1\n\nEmpowering Technical & Vocational Excellence\n\nQuick Links\nHome\nCourses\nDashboard\nAccount\nCreate Course\nLogout\nContact\n\ninfo@lms.com\n\nCopyright © 2026 Kenya National TVET College. All rights reserved.\n\nTerms & Conditions\nPrivacy Policy",
+      "errors": [
+        "console: Failed to load resource: the server responded with a status of 404 ()"
+      ]
+    },
+    {
+      "role": "champion",
+      "name": "courses",
+      "route": "/department/courses/",
+      "finalUrl": "https://demo.tvetschoolms.co.ke/department/courses/",
+      "title": "Course Approvals - ICT & Computer Studies",
+      "headings": [],
+      "bodyText": "Home\nCourses\nDashboard\nPortfolio\nMarketplace\nAlice Wanjiku\n\nSub-Administrator • ICT & Computer Studies\n\nICT & Computer Studies\nDepartment: ICT & Computer Studies\nDashboard\nMy Profile\nStudents\nInstructors\nContent\nApprovals\nCourses\nQuizzes\nInvites\nAnnouncements\nDocuments\nePortfolio\nAccount\nSettings\nLogout\nCourse Approval Overview\nPending\n0\nApproved\n2\nRejected\n0\nTotal Courses\n2\nCourse Management\nPending Approval (0)\nApproved (2)\nRejected (0)\nAll (2)\nNo Pending Courses\n\nAll courses have been reviewed\n\nEmpowering Technical & Vocational Excellence\n\nQuick Links\nHome\nCourses\nDashboard\nAccount\nCreate Course\nLogout\nContact\n\ninfo@lms.com\n\nCopyright © 2026 Kenya National TVET College. All rights reserved.\n\nTerms & Conditions\nPrivacy Policy",
+      "errors": [
+        "console: Failed to load resource: the server responded with a status of 404 ()"
+      ]
+    },
+    {
+      "role": "champion",
+      "name": "cohorts",
+      "route": "/department/cohorts/",
+      "finalUrl": "https://demo.tvetschoolms.co.ke/department/cohorts/",
+      "title": "Cohorts - Sub-Admin",
+      "headings": [
+        "Electrical & Electronic Engineering 1 cohorts",
+        "ICT & Computer Studies 1 cohorts"
+      ],
+      "bodyText": "Home\nCourses\nDashboard\nPortfolio\nMarketplace\nAlice Wanjiku\n\nSub-Administrator • ICT & Computer Studies\n\nICT & Computer Studies\nDepartment: ICT & Computer Studies\nDashboard\nMy Profile\nStudents\nInstructors\nContent\nApprovals\nCourses\nQuizzes\nInvites\nAnnouncements\nDocuments\nePortfolio\nAccount\nSettings\nLogout\nEnrollment Management\nCohorts\nStudents\nInstructors\nCreate Cohort Class in ICT & Computer Studies\nIntake *\nSelect Intake\nJan 2026\nSection *\nSelect Section\nICT Section\nClass *\nSelect Section first\nLevel *\nSelect Class first\nCreate Cohort Class\nMy Cohorts (0)\nNo Cohorts Joined Yet\n\nJoin cohorts from the Available Cohorts section below\n\nAvailable Cohorts (2)\nClick to Join\n\nThese cohorts were created by administrators and are available for you to join.\n\nElectrical & Electronic Engineering\n1 cohorts\nICT & Computer Studies\n1 cohorts\n\nEmpowering Technical & Vocational Excellence\n\nQuick Links\nHome\nCourses\nDashboard\nAccount\nCreate Course\nLogout\nContact\n\ninfo@lms.com\n\nCopyright © 2026 Kenya National TVET College. All rights reserved.\n\nTerms & Conditions\nPrivacy Policy",
+      "errors": [
+        "console: Failed to load resource: the server responded with a status of 404 ()"
+      ]
+    },
+    {
+      "role": "champion",
+      "name": "settings",
+      "route": "/department/settings/",
+      "finalUrl": "https://demo.tvetschoolms.co.ke/department/settings/",
+      "title": "Settings - Sub-Admin",
+      "headings": [],
+      "bodyText": "Home\nCourses\nDashboard\nPortfolio\nMarketplace\nAlice Wanjiku\n\nSub-Administrator • ICT & Computer Studies\n\nICT & Computer Studies\nDepartment: ICT & Computer Studies\nDashboard\nMy Profile\nStudents\nInstructors\nContent\nApprovals\nCourses\nQuizzes\nInvites\nAnnouncements\nDocuments\nePortfolio\nAccount\nSettings\nLogout\nSettings\nProfile\nSecurity\nNotifications\nYour Avatar\n\nPNG or JPG no bigger than 800px width and height\n\nChoose File\nDelete\nPersonal Details\n\nEdit your personal information\n\nFirst Name *\nLast Name *\nEmail *\nManaged Department\nContact an administrator to change your department assignment.\nUsername\nUsername cannot be changed\nUpdate Profile Cancel\nAccount Information\nRole\nSub Admin\nRegistration Date\n05 Jul 2026\nLast Login\n03 Dec 2026, 11:38 AM\n\nEmpowering Technical & Vocational Excellence\n\nQuick Links\nHome\nCourses\nDashboard\nAccount\nCreate Course\nLogout\nContact\n\ninfo@lms.com\n\nCopyright © 2026 Kenya National TVET College. All rights reserved.\n\nTerms & Conditions\nPrivacy Policy",
+      "errors": [
+        "console: Failed to load resource: the server responded with a status of 404 ()"
+      ]
+    }
+  ],
+  "tokens": {
+    "body": {
+      "fontFamily": "Inter, sans-serif",
+      "fontSize": "15px",
+      "fontWeight": "400",
+      "lineHeight": "22.5px",
+      "color": "rgb(93, 93, 93)",
+      "backgroundColor": "rgb(255, 255, 255)",
+      "borderRadius": "0px",
+      "padding": "0px",
+      "margin": "0px",
+      "boxShadow": "none",
+      "height": "1323.89px",
+      "width": "1440px",
+      "border": "0px none rgb(93, 93, 93)"
+    },
+    "header": {
+      "fontFamily": "Inter, sans-serif",
+      "fontSize": "15px",
+      "fontWeight": "400",
+      "lineHeight": "22.5px",
+      "color": "rgb(93, 93, 93)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "padding": "0px",
+      "margin": "0px",
+      "boxShadow": "rgba(0, 0, 0, 0.1) 0px 2px 10px 0px",
+      "height": "84.5px",
+      "width": "1440px",
+      "border": "0px none rgb(93, 93, 93)"
+    },
+    "sidebar": {
+      "fontFamily": "Inter, sans-serif",
+      "fontSize": "15px",
+      "fontWeight": "400",
+      "lineHeight": "22.5px",
+      "color": "rgb(93, 93, 93)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "10px",
+      "padding": "20px",
+      "margin": "0px",
+      "boxShadow": "none",
+      "height": "587.391px",
+      "width": "306px",
+      "border": "1px solid rgb(231, 231, 231)"
+    },
+    "navLink": {
+      "fontFamily": "Inter, sans-serif",
+      "fontSize": "15px",
+      "fontWeight": "400",
+      "lineHeight": "22.5px",
+      "color": "rgb(13, 148, 232)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "padding": "0px",
+      "margin": "0px",
+      "boxShadow": "none",
+      "height": "22.5px",
+      "width": "100.031px",
+      "border": "0px none rgb(13, 148, 232)"
+    },
+    "card": {
+      "fontFamily": "Inter, sans-serif",
+      "fontSize": "15px",
+      "fontWeight": "400",
+      "lineHeight": "22.5px",
+      "color": "rgb(93, 93, 93)",
+      "backgroundColor": "rgb(255, 255, 255)",
+      "borderRadius": "10px",
+      "padding": "0px",
+      "margin": "0px 0px 24px",
+      "boxShadow": "none",
+      "height": "99.6875px",
+      "width": "306px",
+      "border": "1px solid rgb(231, 231, 231)"
+    },
+    "dashboardCard": {
+      "fontFamily": "Inter, sans-serif",
+      "fontSize": "15px",
+      "fontWeight": "400",
+      "lineHeight": "22.5px",
+      "color": "rgb(93, 93, 93)",
+      "backgroundColor": "rgb(255, 255, 255)",
+      "borderRadius": "10px",
+      "padding": "0px",
+      "margin": "0px 0px 24px",
+      "boxShadow": "none",
+      "height": "99.6875px",
+      "width": "306px",
+      "border": "1px solid rgb(231, 231, 231)"
+    },
+    "table": {
+      "fontFamily": "Inter, sans-serif",
+      "fontSize": "15px",
+      "fontWeight": "400",
+      "lineHeight": "22.5px",
+      "color": "rgb(109, 109, 109)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "padding": "0px",
+      "margin": "0px",
+      "boxShadow": "none",
+      "height": "210.188px",
+      "width": "964px",
+      "border": "0px none rgb(231, 231, 231)"
+    },
+    "buttonPrimary": {
+      "fontFamily": "Inter, sans-serif",
+      "fontSize": "14px",
+      "fontWeight": "500",
+      "lineHeight": "21px",
+      "color": "rgb(255, 255, 255)",
+      "backgroundColor": "rgb(116, 49, 23)",
+      "borderRadius": "24px",
+      "padding": "6.4px 13.6px",
+      "margin": "0px 0px 8px",
+      "boxShadow": "none",
+      "height": "auto",
+      "width": "100%",
+      "border": "1px solid rgb(116, 49, 23)"
+    },
+    "buttonSecondary": {
+      "fontFamily": "Inter, sans-serif",
+      "fontSize": "14px",
+      "fontWeight": "500",
+      "lineHeight": "21px",
+      "color": "rgb(255, 255, 255)",
+      "backgroundColor": "rgb(116, 49, 23)",
+      "borderRadius": "24px",
+      "padding": "6.4px 13.6px",
+      "margin": "0px",
+      "boxShadow": "none",
+      "height": "auto",
+      "width": "100%",
+      "border": "1px solid rgb(116, 49, 23)"
+    },
+    "footer": {
+      "fontFamily": "Inter, sans-serif",
+      "fontSize": "15px",
+      "fontWeight": "400",
+      "lineHeight": "22.5px",
+      "color": "rgb(93, 93, 93)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "padding": "0px",
+      "margin": "0px",
+      "boxShadow": "none",
+      "height": "309px",
+      "width": "1440px",
+      "border": ""
+    }
+  }
+}

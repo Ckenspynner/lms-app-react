@@ -32,11 +32,11 @@ Key findings:
   - marketplace pages.
 - **100+ authenticated routes** exist across LMS, planner, portfolio, coursebox,
   marketplace, instructor and admin areas.
-- The web app uses **Django sessions**, while the mobile API (`/api/v1`) uses **JWT**.
-- The original backend has **no `/api/v2`**. A pure React replacement cannot be fully
-  data-driven until missing read endpoints are defined.
-- The design is consistent but not a single layout: headers, container widths and page
-  shells change by module.
+- Authenticated reference capture is complete for **40 role pages** plus responsive
+  dashboards, using the supplied demo accounts. Credentials are not stored in the repo.
+- The demo tenant is branded independently from the marketing site: blue `#0D94E8`,
+  brown `#743117` and teal `#18CDD0` replace the marketing pink/purple in the
+  authenticated shell and tenant login.
 
 Recommendation: reconstruct the shared layouts and page shells first, then rebuild
 routes module by module. Do not reuse the previous magenta dashboard shell.
@@ -63,13 +63,19 @@ routes module by module. Do not reuse the previous magenta dashboard shell.
 
 ### Access limitations
 
-- No demo credentials were supplied. Authenticated pages were inspected from source
-  templates and route code, **not** browser-verified.
-- The live production tenant may differ from the local source copy. The local source is
-  assumed canonical unless confirmed otherwise.
-- Uploads, exports, payments and Google OAuth need real accounts/configuration and have
-  not been exercised.
-- Some public pages are tenant-branded; screenshots are from the public schema.
+- Demo credentials were supplied for **admin, sub-admin, instructor and student**.
+  Authenticated pages were captured at 1440×900, with dashboards also captured at
+  1366×768, 768×1024 and 390×844. Credentials are intentionally not stored in this
+  repository.
+- The demo tenant is branded independently from the marketing site. Its blue/brown/teal
+  theme must be treated as tenant data, not as a hardcoded replacement for the public
+  pink/purple theme.
+- Uploads, exports, payments and Google OAuth still need real files/test
+  configuration and have not been exercised end to end.
+- The public pages were captured from the public schema; tenant pages were captured from
+  the demo tenant.
+- Some multi-step flows (quiz taking, plan generation, payment polling, export
+  downloads) are not fully captured as single screenshots.
 
 ---
 
@@ -347,9 +353,19 @@ Mounted under `/planning/` on tenant hosts:
    - Marketplace-specific header with Home / Marketplace and Log In / Sign Up.
    - Gradient background, filter sidebar, plan cards.
 5. **Authenticated LMS layout** (`lms_app/base_lms.html`)
-   - `header-two` top navigation, profile dropdown, announcement bell.
-   - Main content sections per role.
-   - Public footer variant.
+   - White top header, 84.5px high, logo left, centered nav
+     (Home / Courses / Dashboard / Portfolio, plus Marketplace for instructor/admin),
+     theme toggle, notification bell and avatar dropdown on the right.
+   - Content shell: max width approximately 1296px, 24px gaps.
+   - Blue tenant hero card with avatar, name, role and page actions.
+   - Left sidebar card, **306px** wide, `10px` radius, `20px` padding,
+     `1px solid #E7E7E7`, grouped as Main Menu / Content / System / Account.
+   - Stat cards: white, 10px radius, 1px border, pastel icon squares, large values.
+   - Tables: light grey header row, brown status badges, outlined action buttons.
+   - Footer: white/light-blue panel with logo, Quick Links, Account and Contact,
+     followed by a solid blue copyright bar.
+   - Mobile: header collapses to logo + hamburger; sidebar stacks above the stats and
+     tables; cards and course tiles become full width.
 
 ### Reusable components observed
 
@@ -446,6 +462,33 @@ Other observed sizes:
 
 The `:root` custom properties include the full gray scale, light scales, white, dark,
 black and `--secondary-color: #FF4667`. The deep purple is hardcoded in many rules.
+
+### Tenant theme (demo)
+
+The demo tenant overrides the marketing palette:
+
+| Token | Value |
+| --- | --- |
+| `--tenant-primary` | `#0D94E8` blue |
+| `--tenant-secondary` | `#743117` brown |
+| `--tenant-primary-dark` | `#0D94E8` |
+| `--tenant-accent` | `#18CDD0` teal |
+
+Measured on the authenticated instructor dashboard:
+
+| Element | Value |
+| --- | --- |
+| Header | 84.5px, white, shadow `0 2px 10px rgba(0,0,0,.1)` |
+| Sidebar | 306px wide, 10px radius, 20px padding, `1px solid #E7E7E7` |
+| Cards | 10px radius, white, `1px solid #E7E7E7` |
+| Active nav link | `#0D94E8` |
+| Primary button | brown `#743117`, white, 24px radius |
+| Table text | `#6D6D6D` |
+| Footer | white/light-blue with a solid blue copyright bar |
+
+Tenant theming is data-driven in the original (`--tenant-primary`, etc.). The React
+reconstruction must read the tenant colours from the backend and inject the same CSS
+variables. Do not hardcode the demo tenant’s brown/blue into the public marketing pages.
 
 ### Design-system recommendation
 
@@ -694,11 +737,12 @@ flows, then management surfaces.
 
 ## 11. Screenshot index
 
-All screenshots are in `docs/rebuild/screenshots/public/`.
-The manifest with status, title and console errors is
-`docs/rebuild/screenshots/manifest.json`.
+Public screenshots: `docs/rebuild/screenshots/public/`  
+Authenticated screenshots: `docs/rebuild/screenshots/authenticated/`  
+Public manifest: `docs/rebuild/screenshots/manifest.json`  
+Authenticated manifest: `docs/rebuild/screenshots/authenticated/auth-pages-manifest.json`
 
-Captured at 1440×900 (full page):
+### Public — 1440×900 (full page)
 
 - `landing-1440.png`
 - `about-1440.png`
@@ -717,7 +761,7 @@ Captured at 1440×900 (full page):
 - `student-eportfolio-1440.png`
 - `ai-planner-1440.png`
 
-Captured at 1366×768, 768×1024 and 390×844:
+### Public — 1366×768, 768×1024 and 390×844
 
 - `landing-*.png`
 - `marketplace-*.png`
@@ -725,25 +769,64 @@ Captured at 1366×768, 768×1024 and 390×844:
 - `try-portfolio-*.png`
 - `login-*.png`
 
+### Authenticated — 1440×900 (full page)
+
+Admin: `admin-dashboard-1440.png`, `admin-profile-1440.png`,
+`admin-students-1440.png`, `admin-instructors-1440.png`,
+`admin-dept-heads-1440.png`, `admin-courses-1440.png`, `admin-cohorts-1440.png`,
+`admin-announcements-1440.png`, `admin-notifications-1440.png`,
+`admin-site-settings-1440.png`, `admin-settings-1440.png`.
+
+Student: `student-dashboard-1440.png`, `student-profile-1440.png`,
+`student-courses-1440.png`, `student-quiz-attempts-1440.png`,
+`student-announcements-1440.png`, `student-settings-1440.png`,
+`student-security-1440.png`, `student-course-detail-1440.png`,
+`student-portfolio-1440.png`.
+
+Instructor: `trainer-dashboard-1440.png`, `trainer-profile-1440.png`,
+`trainer-students-1440.png`, `trainer-courses-1440.png`, `trainer-quizzes-1440.png`,
+`trainer-cohorts-1440.png`, `trainer-announcements-1440.png`,
+`trainer-documents-1440.png`, `trainer-settings-1440.png`,
+`trainer-course-manage-1440.png`, `trainer-course-edit-1440.png`,
+`trainer-planner-1440.png`, `trainer-marketplace-1440.png`.
+
+Sub-admin: `champion-dashboard-1440.png`, `champion-profile-1440.png`,
+`champion-students-1440.png`, `champion-instructors-1440.png`,
+`champion-courses-1440.png`, `champion-cohorts-1440.png`,
+`champion-settings-1440.png`.
+
+### Authenticated dashboards — 1366×768, 768×1024 and 390×844
+
+- `admin-dashboard-*.png`
+- `student-dashboard-*.png`
+- `trainer-dashboard-*.png`
+- `champion-dashboard-*.png`
+
 Capture method: AOS animations and the preloader are disabled before capture so the
 full page is visible. The live site currently logs `AOS is not defined` on
 `/try-planner/` and `Cannot read properties of null (reading 'classList')` on several
-pages; these are existing bugs and should not be copied.
+pages; these are existing bugs and should not be copied. The demo tenant login page
+also contains credentials in the DOM; those credentials are not stored in this repo.
 
 ---
 
 ## 12. Access limitations
 
-1. **No authenticated browser references.** Demo credentials are required for student,
-   instructor, admin and sub-admin screens.
-2. **No payment or upload references.** These need test accounts and tenant data.
-3. **Public pages may be tenant-branded.** The audit uses the public schema; tenant
-   branding must be handled dynamically.
-4. **The live site may differ from the local source.** Confirm which is canonical.
-5. **Some routes are multi-step or AJAX-only** and cannot be captured as a single page
-   without interaction (quiz, generation, exports, payment).
-6. **Google OAuth** depends on provider configuration and cannot be exercised without
-   credentials.
+1. **Authenticated captures are complete for the four demo roles**, but only for the
+   pages captured. Deep flows such as quiz taking, generation, exports and payments
+   still need interactive verification.
+2. **No payment or upload references.** These need test files and payment
+   configuration; they have not been exercised end to end.
+3. **Tenant branding is dynamic.** The demo tenant uses blue/brown/teal, while the
+   public marketing site uses pink/purple. Both must be supported from data.
+4. **The live site may differ from the local source.** The local source is assumed
+   canonical unless confirmed otherwise.
+5. **Some routes are AJAX-only or multi-step** and cannot be captured as a single page.
+6. **Google OAuth** depends on provider configuration and has not been exercised.
+7. **Existing demo bugs:** `/manage/notifications/` currently returns HTTP 500 on the
+   demo tenant, and several pages log a 404 for a missing static resource. These are
+   existing defects; the reconstruction should use the source template for the intended
+   design and must not copy the errors.
 
 ---
 
@@ -767,10 +850,12 @@ pages; these are existing bugs and should not be copied.
 ## 14. Recommended next step
 
 1. Review this audit and confirm the backend data strategy.
-2. Provide demo credentials for one account per role.
-3. Approve Phase A (public marketing shell) and Phase B (product intros/auth) as the
-   first implementation phase.
-4. Then create the design tokens and shared layouts, and reconstruct pages against the
-   captured references.
+2. Approve Phase A (public marketing shell) as the first implementation phase.
+3. Then Phase B (product intros/auth), followed by the student LMS.
+4. Use the captured authenticated references as the visual baseline for dashboards.
 
-No implementation code was written. This audit is the only deliverable in this commit.
+Demo credentials were supplied privately and are not stored in this repo. The
+authenticated screenshots are in `docs/rebuild/screenshots/authenticated/`.
+
+No implementation code was written. This audit and its reference screenshots are the
+only deliverables in this commit.
