@@ -18,15 +18,7 @@ const nextConfig: NextConfig = {
     formats: ["image/avif", "image/webp"],
   },
   async redirects() {
-    // Temporary bridges for Phase B product pages. Remove each entry when the
-    // local page ships; all other public routes are now served by this app.
-    return [
-      {
-        source: "/try-planner",
-        destination: "https://tvetschoolms.co.ke/try-planner/",
-        permanent: false,
-      },
-    ];
+    return [];
   },
   async headers() {
     return [

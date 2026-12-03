@@ -1,6 +1,6 @@
 "use client";
 
-import { LogIn, Menu, UserPlus, X } from "lucide-react";
+import { LogIn, Menu, Sparkles, UserPlus, X } from "lucide-react";
 import Image from "next/image";
 import Link from "next/link";
 import { useEffect, useState } from "react";
@@ -17,9 +17,9 @@ export type ProductNavItem = {
 export type ProductAction = {
   label: string;
   href: string;
-  variant?: "outline" | "primary" | "purple" | "ghost";
+  variant?: "outline" | "outline-pink" | "primary" | "purple" | "ghost";
   external?: boolean;
-  icon?: "login" | "user";
+  icon?: "login" | "user" | "sparkles";
 };
 
 export function ProductHeader({
@@ -176,9 +176,11 @@ function ProductHeaderAction({
       ? "bg-brand-pink hover:bg-brand-pink-dark text-white"
       : action.variant === "purple"
         ? "bg-brand-purple hover:bg-[#2f2469] text-white"
-        : action.variant === "ghost"
-          ? "text-brand-pink hover:bg-brand-pink/5"
-          : "border border-brand-purple/40 text-brand-purple hover:bg-brand-purple hover:text-white",
+        : action.variant === "outline-pink"
+          ? "border border-brand-pink/40 text-brand-pink hover:bg-brand-pink hover:text-white"
+          : action.variant === "ghost"
+            ? "text-brand-pink hover:bg-brand-pink/5"
+            : "border border-brand-purple/40 text-brand-purple hover:bg-brand-purple hover:text-white",
   );
 
   if (action.external) {
@@ -192,6 +194,7 @@ function ProductHeaderAction({
       >
         {action.icon === "login" ? <LogIn className="h-4 w-4" /> : null}
         {action.icon === "user" ? <UserPlus className="h-4 w-4" /> : null}
+        {action.icon === "sparkles" ? <Sparkles className="h-4 w-4" /> : null}
         {action.label}
       </a>
     );
@@ -201,6 +204,7 @@ function ProductHeaderAction({
     <Link href={action.href} className={classes} onClick={onClick}>
       {action.icon === "login" ? <LogIn className="h-4 w-4" /> : null}
       {action.icon === "user" ? <UserPlus className="h-4 w-4" /> : null}
+      {action.icon === "sparkles" ? <Sparkles className="h-4 w-4" /> : null}
       {action.label}
     </Link>
   );

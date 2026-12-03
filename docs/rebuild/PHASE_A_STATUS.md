@@ -23,6 +23,7 @@ App Router application.
 | `/ai-learning-plan-generator` | Static | SEO page |
 | `/try-portfolio` | Static | Portfolio introduction and capabilities |
 | `/marketplace` | Static | Marketplace shell, filters and empty state |
+| `/try-planner` | Static | Learning plan generator form |
 | `/api/health` | Dynamic | Deployment health probe |
 | `/api/public/signup` | Dynamic | Validation and integration seam |
 | `/api/public/quote-request` | Dynamic | Validation and integration seam |
@@ -41,8 +42,7 @@ canonical metadata, noindex on transactional success pages.
 - Interactive components are isolated client islands.
 - Fonts are self-hosted through `next/font`.
 - Brand assets and design tokens live in `public/brand` and `app/globals.css`.
-- Temporary redirects only remain for `/try-planner` until its generation API
-  contract is approved.
+- No temporary redirects remain; all public routes are served locally.
 
 ## Demo mode
 
