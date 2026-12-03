@@ -16,14 +16,21 @@ const documentStyles = `
     }
     h6 { color: #191919; }
     .table { margin-bottom: 0; }
-    .table > :not(caption) > * > * { padding: .5rem; }
+    .table > :not(caption) > * > * { padding: 20px 15px; }
     .table thead th {
       background: #f8f9fa;
       color: #191919;
-      font-size: 12px;
+      font-size: 14px;
+      line-height: 21px;
       vertical-align: middle;
+      padding: 20px 15px;
     }
-    .table td { font-size: 12px; vertical-align: top; }
+    .table td {
+      font-size: 14px;
+      line-height: 21px;
+      vertical-align: top;
+      padding: 20px 15px;
+    }
     a { color: #392c7d; }
     .btn-secondary { background-color: #392c7d; border-color: #392c7d; }
     .btn-secondary:hover { background-color: #ff4667; border-color: #ff4667; }
