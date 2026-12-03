@@ -18,6 +18,7 @@ import {
 } from "lucide-react";
 import { useState, type FormEvent } from "react";
 
+import { PlanDocument } from "@/components/planner/plan-document";
 import { cn } from "@/lib/utils";
 
 const inputClass =
@@ -47,11 +48,6 @@ const departments = [
 
 const levels = ["Select level", "Level 3", "Level 4", "Level 5", "Level 6"];
 
-type PlanTable = {
-  headers: string[];
-  rows: string[][];
-};
-
 function Label({
   htmlFor,
   icon: Icon,
@@ -75,38 +71,12 @@ function Label({
   );
 }
 
-function parsePlanTable(html: string): PlanTable | null {
-  const doc = new DOMParser().parseFromString(html, "text/html");
-  const table = doc.querySelector("table");
-  if (!table) return null;
-
-  const headerCells = Array.from(
-    doc.querySelectorAll("table thead th, table tr:first-child th"),
-  );
-  const headers =
-    headerCells.length > 0
-      ? headerCells.map((cell) => cell.textContent?.trim() ?? "")
-      : Array.from(table.querySelectorAll("tbody tr:first-child td")).map(
-          (cell) => cell.textContent?.trim() ?? "",
-        );
-
-  const bodyRows = Array.from(table.querySelectorAll("tbody tr"));
-  const rows = bodyRows.map((row) =>
-    Array.from(row.querySelectorAll("td")).map(
-      (cell) => cell.textContent?.replace(/\s+/g, " ").trim() ?? "",
-    ),
-  );
-
-  if (headers.length === 0 || rows.length === 0) return null;
-  return { headers, rows };
-}
-
 export function PlannerForm() {
   const [mode, setMode] = useState<"generate" | "import">("generate");
   const [busy, setBusy] = useState(false);
   const [status, setStatus] = useState<string | null>(null);
   const [error, setError] = useState<string | null>(null);
-  const [table, setTable] = useState<PlanTable | null>(null);
+  const [planHtml, setPlanHtml] = useState<string | null>(null);
   const [planId, setPlanId] = useState<number | null>(null);
 
   async function pollStatus(taskId: string): Promise<void> {
@@ -129,8 +99,7 @@ export function PlannerForm() {
       }
 
       if (payload.status === "success" && payload.html) {
-        const parsed = parsePlanTable(payload.html);
-        setTable(parsed);
+        setPlanHtml(payload.html);
         setPlanId(payload.plan_id ?? null);
         setStatus(null);
         return;
@@ -146,7 +115,7 @@ export function PlannerForm() {
     event.preventDefault();
     setBusy(true);
     setError(null);
-    setTable(null);
+    setPlanHtml(null);
     setPlanId(null);
     setStatus("Uploading your curriculum…");
 
@@ -172,7 +141,7 @@ export function PlannerForm() {
       }
 
       if (payload.status === "success" && payload.html) {
-        setTable(parsePlanTable(payload.html));
+        setPlanHtml(payload.html);
         setPlanId(payload.plan_id ?? null);
         setStatus(null);
         return;
@@ -468,7 +437,7 @@ export function PlannerForm() {
         </form>
       </div>
 
-      {table ? (
+      {planHtml ? (
         <div className="rounded-[16px] border border-[rgba(57,44,125,0.08)] bg-white p-6 shadow-[0_4px_24px_rgba(0,0,0,0.06)]">
           <div className="mb-4 flex flex-wrap items-center justify-between gap-3">
             <div>
@@ -483,7 +452,7 @@ export function PlannerForm() {
               <button
                 type="button"
                 onClick={() => {
-                  setTable(null);
+                  setPlanHtml(null);
                   setPlanId(null);
                 }}
                 className="btn-outline-purple h-[42px] px-5 text-[14px]"
@@ -503,39 +472,7 @@ export function PlannerForm() {
             </div>
           </div>
 
-          <div className="overflow-x-auto rounded-lg border border-[#e9ecef]">
-            <table className="min-w-full border-collapse text-left text-[13px]">
-              <thead className="bg-[#342777] text-white">
-                <tr>
-                  {table.headers.map((header, index) => (
-                    <th
-                      key={`${header}-${index}`}
-                      className="border-r border-white/10 px-3 py-2 font-semibold last:border-r-0"
-                    >
-                      {header}
-                    </th>
-                  ))}
-                </tr>
-              </thead>
-              <tbody>
-                {table.rows.map((row, rowIndex) => (
-                  <tr
-                    key={rowIndex}
-                    className="border-b border-[#e9ecef] last:border-b-0 odd:bg-white even:bg-[#f8f9fa]"
-                  >
-                    {row.map((cell, cellIndex) => (
-                      <td
-                        key={cellIndex}
-                        className="border-r border-[#e9ecef] px-3 py-2 align-top text-[#4f4f4f] last:border-r-0"
-                      >
-                        {cell}
-                      </td>
-                    ))}
-                  </tr>
-                ))}
-              </tbody>
-            </table>
-          </div>
+          <PlanDocument html={planHtml} title={`Learning plan ${planId ?? ""}`} />
         </div>
       ) : null}
     </div>
