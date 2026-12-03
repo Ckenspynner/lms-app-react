@@ -1,6 +1,7 @@
 "use client";
 
 import { ErrorScreen } from "@/components/marketing/error-screen";
+import "./globals.css";
 
 export default function GlobalError() {
   return (
