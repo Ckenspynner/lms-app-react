@@ -8,6 +8,7 @@ import {
   FileText,
   LayoutGrid,
   Lock,
+  LockOpen,
   LogOut,
   PlusCircle,
   Store,
@@ -17,7 +18,7 @@ import {
 import type { Metadata } from "next";
 import type { ComponentType } from "react";
 
-import { ProductHeader } from "@/components/layout/product-header";
+import { PlannerHeader } from "@/components/planner/planner-header";
 import { WorkspaceFooter } from "@/components/layout/workspace-footer";
 import { parsePlannerDashboard } from "@/lib/public-site/planner-dashboard";
 import {
@@ -81,21 +82,7 @@ export default async function PlannerMyPlansPage({
 
   return (
     <>
-      <ProductHeader
-        nav={[
-          { label: "My Plans", href: "/planner/myplans", active: true },
-          { label: "Plan Generator", href: "/try-planner" },
-          { label: "Marketplace", href: "/marketplace" },
-        ]}
-        actions={[
-          {
-            label: "Logout",
-            href: `${publicBase}/try-planner/logout/`,
-            variant: "outline-pink",
-            external: true,
-          },
-        ]}
-      />
+      <PlannerHeader name={dashboard.name} initials={dashboard.initials} />
 
       <div className="bg-[#f8f9fa] pt-[105px] pb-20">
         <div className="container-page">
@@ -134,7 +121,7 @@ export default async function PlannerMyPlansPage({
           </div>
 
           <div className="mt-6 grid gap-6 lg:grid-cols-[306px_1fr]">
-            <aside className="h-fit rounded-[12px] border border-[#e9ecef] bg-white p-5">
+            <aside className="h-fit rounded-[12px] border border-[#e9ecef] bg-white p-5 lg:sticky lg:top-[105px]">
               <h6 className="text-brand-ink text-[16px] font-bold">Planner Menu</h6>
               <div className="mt-3">
                 <a
@@ -322,6 +309,15 @@ export default async function PlannerMyPlansPage({
                                   >
                                     <Eye className="h-4 w-4" />
                                   </a>
+                                  {!/locked/i.test(plan.status) ? (
+                                    <button
+                                      type="button"
+                                      aria-label={`Unlock ${plan.title}`}
+                                      className="flex h-8 w-8 items-center justify-center rounded-full border border-[#dee2e6] text-[#10b981]"
+                                    >
+                                      <LockOpen className="h-4 w-4" />
+                                    </button>
+                                  ) : null}
                                   <span className="flex h-8 w-8 items-center justify-center rounded-full border border-[#dee2e6] text-[#ff4667]">
                                     <Trash2 className="h-4 w-4" />
                                   </span>
@@ -333,6 +329,28 @@ export default async function PlannerMyPlansPage({
                       </table>
                     </div>
                   )}
+
+                  {dashboard.plans.length > 0 ? (
+                    <div className="mt-4 flex flex-wrap items-center justify-between gap-3 text-[13px] text-[#6b7280]">
+                      <span>
+                        Showing 1–{dashboard.plans.length} of {dashboard.plans.length}{" "}
+                        plans
+                      </span>
+                      {dashboard.plans.length > 10 ? (
+                        <div className="flex items-center gap-1">
+                          <button className="flex h-8 w-8 items-center justify-center rounded border border-[#dee2e6]">
+                            ‹
+                          </button>
+                          <span className="bg-brand-pink flex h-8 w-8 items-center justify-center rounded-full text-white">
+                            1
+                          </span>
+                          <button className="flex h-8 w-8 items-center justify-center rounded border border-[#dee2e6]">
+                            ›
+                          </button>
+                        </div>
+                      ) : null}
+                    </div>
+                  ) : null}
                 </div>
               </div>
             </div>
