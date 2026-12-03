@@ -366,6 +366,14 @@ Mounted under `/planning/` on tenant hosts:
      followed by a solid blue copyright bar.
    - Mobile: header collapses to logo + hamburger; sidebar stacks above the stats and
      tables; cards and course tiles become full width.
+6. **Tenant auth layout** (`lms_app/auth/login.html`)
+   - 50/50 split: coloured tenant panel on the left, white form panel on the right.
+   - Left: auth illustration, welcome heading, supporting copy and carousel dots.
+   - Right: tenant logo, Back to Home, large “Sign into Your Account” heading,
+     username/password fields with icons, Remember Me, Forgot Password and a full-width
+     tenant-coloured Login button.
+   - The demo tenant uses brown `#743117` for the Login button and blue `#0D94E8` for
+     the left panel.
 
 ### Reusable components observed
 
@@ -794,6 +802,10 @@ Sub-admin: `champion-dashboard-1440.png`, `champion-profile-1440.png`,
 `champion-students-1440.png`, `champion-instructors-1440.png`,
 `champion-courses-1440.png`, `champion-cohorts-1440.png`,
 `champion-settings-1440.png`.
+
+Tenant auth: `tenant-login-1440.png`, `tenant-login-1366.png`,
+`tenant-login-768.png`, `tenant-login-390.png` — credentials and the demo quick-access
+panel are removed before capture.
 
 ### Authenticated dashboards — 1366×768, 768×1024 and 390×844
 
