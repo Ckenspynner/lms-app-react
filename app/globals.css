@@ -1,0 +1,257 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-pink: #ff4667;
+  --color-brand-pink-dark: #e63f5d;
+  --color-brand-purple: #392c7d;
+  --color-brand-ink: #1a1a2e;
+  --color-brand-body: #5d5d5d;
+  --color-brand-muted: #6b7280;
+  --color-brand-line: #f0f0f0;
+  --color-brand-soft: #f8f9fa;
+  --color-brand-mint: #10b981;
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, -apple-system, sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background: #ffffff;
+    color: var(--color-brand-body);
+    font-family: var(--font-sans);
+    font-size: 15px;
+    line-height: 1.5;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    color: var(--color-brand-ink);
+    font-weight: 700;
+  }
+
+  a {
+    color: inherit;
+    text-decoration: none;
+  }
+
+  button,
+  input,
+  textarea,
+  select {
+    font: inherit;
+  }
+}
+
+@layer components {
+  .container-page {
+    width: 100%;
+    max-width: 1320px;
+    margin-inline: auto;
+    padding-inline: 12px;
+  }
+
+  .section-pad {
+    padding-block: 80px;
+  }
+
+  .eyebrow {
+    display: inline-block;
+    font-size: 18px;
+    font-weight: 700;
+    line-height: 1.4;
+    margin-bottom: 8px;
+  }
+
+  .section-title {
+    font-size: 36px;
+    line-height: 1.3;
+    font-weight: 700;
+    color: var(--color-brand-ink);
+  }
+
+  .btn-pink,
+  .btn-purple,
+  .btn-outline-purple,
+  .btn-outline-pink,
+  .btn-pink-soft {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    border-radius: 50px;
+    font-weight: 500;
+    transition:
+      background-color 0.25s ease,
+      border-color 0.25s ease,
+      color 0.25s ease,
+      transform 0.25s ease;
+    white-space: nowrap;
+  }
+
+  .btn-pink {
+    background: var(--color-brand-pink);
+    border: 1px solid var(--color-brand-pink);
+    color: #fff;
+  }
+
+  .btn-pink:hover {
+    background: var(--color-brand-pink-dark);
+    border-color: var(--color-brand-pink-dark);
+  }
+
+  .btn-purple {
+    background: var(--color-brand-purple);
+    border: 1px solid var(--color-brand-purple);
+    color: #fff;
+  }
+
+  .btn-purple:hover {
+    filter: brightness(0.92);
+  }
+
+  .btn-outline-purple {
+    background: transparent;
+    border: 1px solid var(--color-brand-purple);
+    color: var(--color-brand-purple);
+  }
+
+  .btn-outline-purple:hover {
+    background: var(--color-brand-purple);
+    color: #fff;
+  }
+
+  .btn-outline-pink {
+    background: rgba(255, 70, 103, 0.05);
+    border: 1px solid rgba(255, 70, 103, 0.35);
+    color: var(--color-brand-pink);
+  }
+
+  .btn-outline-pink:hover {
+    background: rgba(255, 70, 103, 0.12);
+    border-color: var(--color-brand-pink);
+    box-shadow: 0 0 10px rgba(255, 70, 103, 0.15);
+    transform: translateY(-2px);
+  }
+
+  .btn-pink-soft {
+    background: rgba(255, 70, 103, 0.1);
+    border: 1px solid transparent;
+    color: var(--color-brand-pink);
+  }
+
+  .leaf-card {
+    background: #fff;
+    border: 1px solid #f0f0f0;
+    border-radius: 20px 80px 20px 20px;
+    padding: 40px 30px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.05);
+    transition:
+      transform 0.3s ease,
+      box-shadow 0.3s ease,
+      border-color 0.3s ease;
+    height: 100%;
+  }
+
+  .leaf-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.1);
+    border-color: rgba(255, 70, 103, 0.2);
+  }
+
+  .leaf-card-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 70px;
+    height: 70px;
+    margin-bottom: 25px;
+    border-radius: 20px 20px 20px 5px;
+    background: rgba(255, 70, 103, 0.1);
+    color: var(--color-brand-pink);
+    transition:
+      background-color 0.3s ease,
+      color 0.3s ease;
+  }
+
+  .leaf-card:hover .leaf-card-icon {
+    background: var(--color-brand-pink);
+    color: #fff;
+  }
+
+  .pricing-card {
+    background: #fff;
+    border-radius: 20px;
+    padding: 40px 30px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.08);
+    transition:
+      transform 0.3s ease,
+      box-shadow 0.3s ease;
+    height: 100%;
+  }
+
+  .pricing-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.15);
+  }
+
+  .pricing-card-featured {
+    border: 2px solid var(--color-brand-pink);
+    position: relative;
+  }
+
+  .pricing-card-featured::before {
+    content: "MOST POPULAR";
+    position: absolute;
+    top: -12px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: var(--color-brand-pink);
+    color: #fff;
+    padding: 6px 20px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 600;
+    white-space: nowrap;
+  }
+
+  .testimonial-card {
+    background: #fff;
+    border-radius: 16px;
+    padding: 30px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+    height: 100%;
+  }
+
+  .footer-purple {
+    background: var(--color-brand-purple);
+    color: #fff;
+  }
+
+  .footer-purple a {
+    color: rgba(255, 255, 255, 0.85);
+  }
+
+  .footer-purple a:hover {
+    color: #fff;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .leaf-card,
+  .pricing-card,
+  .btn-outline-pink {
+    transition: none;
+  }
+}

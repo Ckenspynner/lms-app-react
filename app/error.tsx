@@ -1,0 +1,16 @@
+"use client";
+
+import { ErrorScreen } from "@/components/marketing/error-screen";
+
+export default function ErrorPage() {
+  return (
+    <ErrorScreen
+      code="500"
+      title="Oops! Internal Server Error"
+      description="We apologise and are fixing the problem. Please try again at a later stage."
+      illustration="/brand/error/error-02.svg"
+      actionLabel="Try Again"
+      action="reload"
+    />
+  );
+}
