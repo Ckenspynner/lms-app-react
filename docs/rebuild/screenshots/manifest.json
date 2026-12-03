@@ -1,0 +1,502 @@
+{
+  "generatedAt": "2026-12-03T08:04:53.758Z",
+  "manifest": [
+    {
+      "name": "landing",
+      "route": "/",
+      "suffix": "1440",
+      "status": 200,
+      "title": "TVET Learning Management System (LMS) & ePOE Platform | TvetSchoolLMS",
+      "finalUrl": "https://tvetschoolms.co.ke/",
+      "errors": [
+        "pageerror: Cannot read properties of null (reading 'classList')"
+      ]
+    },
+    {
+      "name": "about",
+      "route": "/about/",
+      "suffix": "1440",
+      "status": 200,
+      "title": "About TvetSchoolLMS | Competency-Based Education (CBET) & ePOE Software",
+      "finalUrl": "https://tvetschoolms.co.ke/about/",
+      "errors": [
+        "pageerror: Cannot read properties of null (reading 'classList')"
+      ]
+    },
+    {
+      "name": "contact",
+      "route": "/contact/",
+      "suffix": "1440",
+      "status": 200,
+      "title": "Contact Support - TvetSchooLms",
+      "finalUrl": "https://tvetschoolms.co.ke/contact/",
+      "errors": [
+        "pageerror: Cannot read properties of null (reading 'classList')"
+      ]
+    },
+    {
+      "name": "try-portfolio",
+      "route": "/try-portfolio/",
+      "suffix": "1440",
+      "status": 200,
+      "title": "E-Portfolio - Show-off Your Skills | TvetSchooLms",
+      "finalUrl": "https://tvetschoolms.co.ke/try-portfolio/",
+      "errors": []
+    },
+    {
+      "name": "try-planner",
+      "route": "/try-planner/",
+      "suffix": "1440",
+      "status": 200,
+      "title": "Try Learning Plan Generator - TvetSchooLms",
+      "finalUrl": "https://tvetschoolms.co.ke/try-planner/",
+      "errors": [
+        "pageerror: AOS is not defined"
+      ]
+    },
+    {
+      "name": "marketplace",
+      "route": "/marketplace/",
+      "suffix": "1440",
+      "status": 200,
+      "title": "Learning Plan Marketplace - LMS",
+      "finalUrl": "https://tvetschoolms.co.ke/marketplace/",
+      "errors": []
+    },
+    {
+      "name": "signup",
+      "route": "/signup/",
+      "suffix": "1440",
+      "status": 200,
+      "title": "Create Your Platform - TvetSchooLms",
+      "finalUrl": "https://tvetschoolms.co.ke/signup/",
+      "errors": []
+    },
+    {
+      "name": "login",
+      "route": "/login/",
+      "suffix": "1440",
+      "status": 200,
+      "title": "Log In - Learning Plan Generator",
+      "finalUrl": "https://tvetschoolms.co.ke/login/",
+      "errors": []
+    },
+    {
+      "name": "terms",
+      "route": "/terms/",
+      "suffix": "1440",
+      "status": 200,
+      "title": "Terms & Conditions - TvetSchooLms",
+      "finalUrl": "https://tvetschoolms.co.ke/terms/",
+      "errors": [
+        "pageerror: Cannot read properties of null (reading 'classList')"
+      ]
+    },
+    {
+      "name": "privacy",
+      "route": "/privacy/",
+      "suffix": "1440",
+      "status": 200,
+      "title": "Privacy Policy - TvetSchooLms",
+      "finalUrl": "https://tvetschoolms.co.ke/privacy/",
+      "errors": [
+        "pageerror: Cannot read properties of null (reading 'classList')"
+      ]
+    },
+    {
+      "name": "quote-request",
+      "route": "/quote-request/",
+      "suffix": "1440",
+      "status": 200,
+      "title": "Request Custom Quote - TvetSchooLms",
+      "finalUrl": "https://tvetschoolms.co.ke/quote-request/",
+      "errors": [
+        "pageerror: Cannot read properties of null (reading 'classList')"
+      ]
+    },
+    {
+      "name": "tvet-lms-kenya",
+      "route": "/tvet-lms-kenya/",
+      "suffix": "1440",
+      "status": 200,
+      "title": "TVET LMS Kenya | Learning Management System for Technical Colleges",
+      "finalUrl": "https://tvetschoolms.co.ke/tvet-lms-kenya/",
+      "errors": [
+        "pageerror: Cannot read properties of null (reading 'classList')"
+      ]
+    },
+    {
+      "name": "cbet-lms",
+      "route": "/cbet-learning-management-system/",
+      "suffix": "1440",
+      "status": 200,
+      "title": "CBET Learning Management System | Competency Based Education Software",
+      "finalUrl": "https://tvetschoolms.co.ke/cbet-learning-management-system/",
+      "errors": [
+        "pageerror: Cannot read properties of null (reading 'classList')"
+      ]
+    },
+    {
+      "name": "online-exams",
+      "route": "/online-examination-system/",
+      "suffix": "1440",
+      "status": 200,
+      "title": "Online Examination System for Colleges | TvetSchooLMS",
+      "finalUrl": "https://tvetschoolms.co.ke/online-examination-system/",
+      "errors": [
+        "pageerror: Cannot read properties of null (reading 'classList')"
+      ]
+    },
+    {
+      "name": "student-eportfolio",
+      "route": "/student-eportfolio-system/",
+      "suffix": "1440",
+      "status": 200,
+      "title": "Student E-Portfolio of Evidence (ePOE) System | TvetSchooLMS",
+      "finalUrl": "https://tvetschoolms.co.ke/student-eportfolio-system/",
+      "errors": [
+        "pageerror: Cannot read properties of null (reading 'classList')"
+      ]
+    },
+    {
+      "name": "ai-planner",
+      "route": "/ai-learning-plan-generator/",
+      "suffix": "1440",
+      "status": 200,
+      "title": "AI Learning Plan Generator | CBET Lesson Planner Software",
+      "finalUrl": "https://tvetschoolms.co.ke/ai-learning-plan-generator/",
+      "errors": [
+        "pageerror: Cannot read properties of null (reading 'classList')"
+      ]
+    },
+    {
+      "name": "landing",
+      "route": "/",
+      "suffix": "1366",
+      "status": 200,
+      "title": "TVET Learning Management System (LMS) & ePOE Platform | TvetSchoolLMS",
+      "finalUrl": "https://tvetschoolms.co.ke/",
+      "errors": [
+        "pageerror: Cannot read properties of null (reading 'classList')"
+      ]
+    },
+    {
+      "name": "landing",
+      "route": "/",
+      "suffix": "768",
+      "status": 200,
+      "title": "TVET Learning Management System (LMS) & ePOE Platform | TvetSchoolLMS",
+      "finalUrl": "https://tvetschoolms.co.ke/",
+      "errors": [
+        "pageerror: Cannot read properties of null (reading 'classList')"
+      ]
+    },
+    {
+      "name": "landing",
+      "route": "/",
+      "suffix": "390",
+      "status": 200,
+      "title": "TVET Learning Management System (LMS) & ePOE Platform | TvetSchoolLMS",
+      "finalUrl": "https://tvetschoolms.co.ke/",
+      "errors": [
+        "pageerror: Cannot read properties of null (reading 'classList')"
+      ]
+    },
+    {
+      "name": "marketplace",
+      "route": "/marketplace/",
+      "suffix": "1366",
+      "status": 200,
+      "title": "Learning Plan Marketplace - LMS",
+      "finalUrl": "https://tvetschoolms.co.ke/marketplace/",
+      "errors": []
+    },
+    {
+      "name": "marketplace",
+      "route": "/marketplace/",
+      "suffix": "768",
+      "status": 200,
+      "title": "Learning Plan Marketplace - LMS",
+      "finalUrl": "https://tvetschoolms.co.ke/marketplace/",
+      "errors": []
+    },
+    {
+      "name": "marketplace",
+      "route": "/marketplace/",
+      "suffix": "390",
+      "status": 200,
+      "title": "Learning Plan Marketplace - LMS",
+      "finalUrl": "https://tvetschoolms.co.ke/marketplace/",
+      "errors": []
+    },
+    {
+      "name": "try-planner",
+      "route": "/try-planner/",
+      "suffix": "1366",
+      "status": 200,
+      "title": "Try Learning Plan Generator - TvetSchooLms",
+      "finalUrl": "https://tvetschoolms.co.ke/try-planner/",
+      "errors": [
+        "pageerror: AOS is not defined"
+      ]
+    },
+    {
+      "name": "try-planner",
+      "route": "/try-planner/",
+      "suffix": "768",
+      "status": 200,
+      "title": "Try Learning Plan Generator - TvetSchooLms",
+      "finalUrl": "https://tvetschoolms.co.ke/try-planner/",
+      "errors": [
+        "pageerror: AOS is not defined"
+      ]
+    },
+    {
+      "name": "try-planner",
+      "route": "/try-planner/",
+      "suffix": "390",
+      "status": 200,
+      "title": "Try Learning Plan Generator - TvetSchooLms",
+      "finalUrl": "https://tvetschoolms.co.ke/try-planner/",
+      "errors": [
+        "pageerror: AOS is not defined"
+      ]
+    },
+    {
+      "name": "try-portfolio",
+      "route": "/try-portfolio/",
+      "suffix": "1366",
+      "status": 200,
+      "title": "E-Portfolio - Show-off Your Skills | TvetSchooLms",
+      "finalUrl": "https://tvetschoolms.co.ke/try-portfolio/",
+      "errors": []
+    },
+    {
+      "name": "try-portfolio",
+      "route": "/try-portfolio/",
+      "suffix": "768",
+      "status": 200,
+      "title": "E-Portfolio - Show-off Your Skills | TvetSchooLms",
+      "finalUrl": "https://tvetschoolms.co.ke/try-portfolio/",
+      "errors": []
+    },
+    {
+      "name": "try-portfolio",
+      "route": "/try-portfolio/",
+      "suffix": "390",
+      "status": 200,
+      "title": "E-Portfolio - Show-off Your Skills | TvetSchooLms",
+      "finalUrl": "https://tvetschoolms.co.ke/try-portfolio/",
+      "errors": []
+    },
+    {
+      "name": "login",
+      "route": "/login/",
+      "suffix": "1366",
+      "status": 200,
+      "title": "Log In - Learning Plan Generator",
+      "finalUrl": "https://tvetschoolms.co.ke/login/",
+      "errors": []
+    },
+    {
+      "name": "login",
+      "route": "/login/",
+      "suffix": "768",
+      "status": 200,
+      "title": "Log In - Learning Plan Generator",
+      "finalUrl": "https://tvetschoolms.co.ke/login/",
+      "errors": []
+    },
+    {
+      "name": "login",
+      "route": "/login/",
+      "suffix": "390",
+      "status": 200,
+      "title": "Log In - Learning Plan Generator",
+      "finalUrl": "https://tvetschoolms.co.ke/login/",
+      "errors": []
+    }
+  ],
+  "tokens": {
+    "body": {
+      "fontFamily": "Inter, sans-serif",
+      "fontSize": "15px",
+      "fontWeight": "400",
+      "lineHeight": "22.5px",
+      "color": "rgb(93, 93, 93)",
+      "backgroundColor": "rgb(255, 255, 255)",
+      "borderRadius": "0px",
+      "padding": "0px",
+      "margin": "0px",
+      "boxShadow": "none",
+      "height": "8159.28px",
+      "width": "1440px",
+      "border": "0px none rgb(93, 93, 93)"
+    },
+    "header": {
+      "fontFamily": "Inter, sans-serif",
+      "fontSize": "15px",
+      "fontWeight": "400",
+      "lineHeight": "22.5px",
+      "color": "rgb(93, 93, 93)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "padding": "0px",
+      "margin": "0px",
+      "boxShadow": "none",
+      "height": "84.5px",
+      "width": "1440px",
+      "border": "0px none rgb(93, 93, 93)"
+    },
+    "headerNav": {
+      "fontFamily": "Inter, sans-serif",
+      "fontSize": "15px",
+      "fontWeight": "400",
+      "lineHeight": "22.5px",
+      "color": "rgb(93, 93, 93)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "padding": "0px",
+      "margin": "0px",
+      "boxShadow": "none",
+      "height": "84.5px",
+      "width": "1296px",
+      "border": "0px none rgb(93, 93, 93)"
+    },
+    "navLink": {
+      "fontFamily": "Inter, sans-serif",
+      "fontSize": "15px",
+      "fontWeight": "500",
+      "lineHeight": "22.5px",
+      "color": "rgb(255, 70, 103)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "padding": "0px",
+      "margin": "0px",
+      "boxShadow": "none",
+      "height": "auto",
+      "width": "auto",
+      "border": "0px none rgb(255, 70, 103)"
+    },
+    "secondaryButton": {
+      "fontFamily": "Inter, sans-serif",
+      "fontSize": "14px",
+      "fontWeight": "500",
+      "lineHeight": "21px",
+      "color": "rgb(255, 255, 255)",
+      "backgroundColor": "rgb(255, 70, 103)",
+      "borderRadius": "24px",
+      "padding": "6.4px 13.6px",
+      "margin": "0px",
+      "boxShadow": "none",
+      "height": "auto",
+      "width": "100%",
+      "border": "1px solid rgb(255, 70, 103)"
+    },
+    "outlineButton": {
+      "fontFamily": "Inter, sans-serif",
+      "fontSize": "16px",
+      "fontWeight": "500",
+      "lineHeight": "24px",
+      "color": "rgb(57, 44, 125)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "24px",
+      "padding": "9px 16px",
+      "margin": "0px",
+      "boxShadow": "none",
+      "height": "44px",
+      "width": "140.609px",
+      "border": "1px solid rgb(57, 44, 125)"
+    },
+    "leafCard": {
+      "fontFamily": "Inter, sans-serif",
+      "fontSize": "15px",
+      "fontWeight": "400",
+      "lineHeight": "22.5px",
+      "color": "rgb(25, 25, 25)",
+      "backgroundColor": "rgb(255, 255, 255)",
+      "borderRadius": "20px 80px 20px 20px",
+      "padding": "40px 30px",
+      "margin": "0px",
+      "boxShadow": "rgba(0, 0, 0, 0.05) 0px 10px 40px 0px",
+      "height": "308.5px",
+      "width": "416px",
+      "border": "1px solid rgb(240, 240, 240)"
+    },
+    "leafCardIcon": {
+      "fontFamily": "Inter, sans-serif",
+      "fontSize": "15px",
+      "fontWeight": "400",
+      "lineHeight": "22.5px",
+      "color": "rgb(255, 70, 103)",
+      "backgroundColor": "rgba(255, 70, 103, 0.1)",
+      "borderRadius": "20px 20px 20px 5px",
+      "padding": "0px",
+      "margin": "0px 0px 25px",
+      "boxShadow": "none",
+      "height": "70px",
+      "width": "70px",
+      "border": "0px none rgb(255, 70, 103)"
+    },
+    "pricingCard": {
+      "fontFamily": "Inter, sans-serif",
+      "fontSize": "15px",
+      "fontWeight": "400",
+      "lineHeight": "22.5px",
+      "color": "rgb(93, 93, 93)",
+      "backgroundColor": "rgb(255, 255, 255)",
+      "borderRadius": "20px",
+      "padding": "40px 30px",
+      "margin": "0px",
+      "boxShadow": "rgba(0, 0, 0, 0.08) 0px 10px 40px 0px",
+      "height": "578.969px",
+      "width": "416px",
+      "border": "0px none rgb(93, 93, 93)"
+    },
+    "sectionHeading": {
+      "fontFamily": "Inter, sans-serif",
+      "fontSize": "36px",
+      "fontWeight": "700",
+      "lineHeight": "46.8px",
+      "color": "rgb(25, 25, 25)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "padding": "0px",
+      "margin": "0px",
+      "boxShadow": "none",
+      "height": "46.7969px",
+      "width": "1296px",
+      "border": "0px none rgb(25, 25, 25)"
+    },
+    "container": {
+      "fontFamily": "Inter, sans-serif",
+      "fontSize": "15px",
+      "fontWeight": "400",
+      "lineHeight": "22.5px",
+      "color": "rgb(93, 93, 93)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderRadius": "0px",
+      "padding": "0px 12px",
+      "margin": "0px 60px",
+      "boxShadow": "none",
+      "height": "84.5px",
+      "width": "1320px",
+      "border": "0px none rgb(93, 93, 93)"
+    },
+    "footer": {
+      "fontFamily": "Inter, sans-serif",
+      "fontSize": "15px",
+      "fontWeight": "400",
+      "lineHeight": "22.5px",
+      "color": "rgb(93, 93, 93)",
+      "backgroundColor": "rgb(57, 44, 125)",
+      "borderRadius": "0px",
+      "padding": "0px",
+      "margin": "0px",
+      "boxShadow": "none",
+      "height": "334.5px",
+      "width": "1440px",
+      "border": ""
+    }
+  }
+}
