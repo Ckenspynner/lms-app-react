@@ -21,6 +21,8 @@ App Router application.
 | `/online-examination-system` | Static | SEO page |
 | `/student-eportfolio-system` | Static | SEO page |
 | `/ai-learning-plan-generator` | Static | SEO page |
+| `/try-portfolio` | Static | Portfolio introduction and capabilities |
+| `/marketplace` | Static | Marketplace shell, filters and empty state |
 | `/api/health` | Dynamic | Deployment health probe |
 | `/api/public/signup` | Dynamic | Validation and integration seam |
 | `/api/public/quote-request` | Dynamic | Validation and integration seam |
@@ -39,8 +41,8 @@ canonical metadata, noindex on transactional success pages.
 - Interactive components are isolated client islands.
 - Fonts are self-hosted through `next/font`.
 - Brand assets and design tokens live in `public/brand` and `app/globals.css`.
-- Temporary redirects only remain for planner, portfolio and marketplace until
-  Phase B ships their product layouts.
+- Temporary redirects only remain for `/try-planner` until its generation API
+  contract is approved.
 
 ## Demo mode
 
@@ -66,6 +68,6 @@ Before Phase B, the following must be agreed:
 1. Tenant-aware auth: login, logout, session refresh and protected layout.
 2. Authenticated shell: 84.5px header, tenant sidebar, breadcrumbs, footer.
 3. Role dashboards using the captured authenticated screenshots.
-4. Planner, portfolio and marketplace product pages.
+4. Planner generation, portfolio dashboard and marketplace data integration.
 5. Student LMS: courses, player, assessments and e-portfolio.
 6. Instructor and admin modules.

@@ -26,16 +26,6 @@ const nextConfig: NextConfig = {
         destination: "https://tvetschoolms.co.ke/try-planner/",
         permanent: false,
       },
-      {
-        source: "/try-portfolio",
-        destination: "https://tvetschoolms.co.ke/try-portfolio/",
-        permanent: false,
-      },
-      {
-        source: "/marketplace",
-        destination: "https://tvetschoolms.co.ke/marketplace/",
-        permanent: false,
-      },
     ];
   },
   async headers() {

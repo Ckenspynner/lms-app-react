@@ -67,9 +67,10 @@ docs/rebuild/        Reconstruction audit and visual references
 ## Status
 
 Phase A public shell is implemented: landing page, about, contact, legal pages, quote
-request, organisation signup, five SEO landing pages, error pages, sitemap and robots.
+request, organisation signup, portfolio introduction, marketplace shell, five SEO
+landing pages, error pages, sitemap and robots.
 
-Planner, portfolio and marketplace routes currently bridge to the live product while
-Phase B is built. Authenticated LMS screens are next.
+The planner route currently bridges to the live generator while its API contract is
+approved. Authenticated LMS screens are next.
 
 See `docs/rebuild/RECONSTRUCTION_AUDIT.md` for the full route inventory and phased plan.
