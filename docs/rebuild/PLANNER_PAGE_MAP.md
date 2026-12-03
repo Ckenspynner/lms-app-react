@@ -12,8 +12,8 @@
 | Unit Content tab | `/planner/myplans?tab=unitContentTab` | Links into the plan table |
 | Tool Development tab | `/planner/myplans?tab=toolDevelopmentTab` | Links into the plan table |
 | PC Weighting tab | `/planner/myplans?tab=pcWeightingTab` | Links into the plan table |
-| Create new plan | `/planner/new` | Redirects to `/try-planner` |
-| Assessments | `/planner/assessments` | Redirects to the Tool Development tab until the assessment workspace is rebuilt |
+| Create new plan | `/planner/new` | Dashboard shell with the setup form |
+| Assessments | `/planner/assessments` | Assessment statistics, search, actions and empty state |
 | Planner profile | `/planner/profile` | Redirects to My Plans until the profile screen is rebuilt |
 
 ## Public-domain screens used through the BFF

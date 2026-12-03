@@ -73,7 +73,14 @@ function Label({
   );
 }
 
-export function PlannerForm() {
+export function PlannerForm(props: {
+  chrome?: boolean;
+  showPreviewNotice?: boolean;
+  defaultWeeks?: number;
+}) {
+  const chrome = props.chrome ?? true;
+  const showPreviewNotice = props.showPreviewNotice ?? true;
+  const defaultWeeks = props.defaultWeeks ?? 6;
   const [mode, setMode] = useState<"generate" | "import">("generate");
   const [busy, setBusy] = useState(false);
   const [status, setStatus] = useState<string | null>(null);
@@ -196,21 +203,33 @@ export function PlannerForm() {
   return (
     <div className="space-y-6">
       {!planHtml ? (
-        <div className="rounded-[16px] border border-[rgba(57,44,125,0.08)] bg-white p-8 shadow-[0_4px_24px_rgba(0,0,0,0.06)]">
-          <h5 className="text-brand-ink text-[20.8px] leading-[27px] font-bold">
-            Create New Learning Plan
-          </h5>
-          <p className="mt-1 mb-6 text-[15px] leading-[22.5px] text-[#6b7280]">
-            Fill in your course details and upload your curriculum to generate a plan.
-          </p>
+        <div
+          className={
+            chrome
+              ? "rounded-[16px] border border-[rgba(57,44,125,0.08)] bg-white p-8 shadow-[0_4px_24px_rgba(0,0,0,0.06)]"
+              : ""
+          }
+        >
+          {chrome ? (
+            <>
+              <h5 className="text-brand-ink text-[20.8px] leading-[27px] font-bold">
+                Create New Learning Plan
+              </h5>
+              <p className="mt-1 mb-6 text-[15px] leading-[22.5px] text-[#6b7280]">
+                Fill in your course details and upload your curriculum to generate a plan.
+              </p>
+            </>
+          ) : null}
 
-          <div className="mb-6 flex items-start gap-2.5 rounded-[10px] border border-[#f59e0b] bg-[linear-gradient(135deg,#FEF3C7,#FDE68A)] px-[18px] py-3.5">
-            <Info className="mt-0.5 h-5 w-5 shrink-0 text-[#d97706]" />
-            <span className="text-[14px] leading-[21px] font-medium text-[#92400e]">
-              Free preview is limited to <strong>6 weeks</strong>. Sign up for full plans
-              with unlimited weeks.
-            </span>
-          </div>
+          {showPreviewNotice ? (
+            <div className="mb-6 flex items-start gap-2.5 rounded-[10px] border border-[#f59e0b] bg-[linear-gradient(135deg,#FEF3C7,#FDE68A)] px-[18px] py-3.5">
+              <Info className="mt-0.5 h-5 w-5 shrink-0 text-[#d97706]" />
+              <span className="text-[14px] leading-[21px] font-medium text-[#92400e]">
+                Free preview is limited to <strong>6 weeks</strong>. Sign up for full
+                plans with unlimited weeks.
+              </span>
+            </div>
+          ) : null}
 
           <form onSubmit={handleSubmit}>
             <input type="hidden" name="creation_mode" value={mode} />
@@ -305,7 +324,7 @@ export function PlannerForm() {
                       type="number"
                       min={4}
                       max={15}
-                      defaultValue={6}
+                      defaultValue={defaultWeeks}
                       required
                       className={inputClass}
                     />
