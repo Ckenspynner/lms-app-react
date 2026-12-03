@@ -70,7 +70,9 @@ Phase A public shell is implemented: landing page, about, contact, legal pages, 
 request, organisation signup, portfolio introduction, planner form, marketplace shell,
 five SEO landing pages, error pages, sitemap and robots.
 
-Planner generation currently validates the local form but does not submit to a backend.
-The generation API contract is the remaining blocker before the authenticated LMS.
+Planner generation is connected through a server-side public-domain BFF using
+server-only test credentials. The generated plan table is parsed and rendered in React.
+Portfolio summary data is exposed through a server-side BFF; full portfolio editing is
+next.
 
 See `docs/rebuild/RECONSTRUCTION_AUDIT.md` for the full route inventory and phased plan.

@@ -28,6 +28,9 @@ App Router application.
 | `/api/public/signup` | Dynamic | Validation and integration seam |
 | `/api/public/quote-request` | Dynamic | Validation and integration seam |
 | `/api/public/contact` | Dynamic | Validation and integration seam |
+| `/api/public/planner/generate` | Dynamic | Server-side BFF to the public planner |
+| `/api/public/planner/status/[taskId]` | Dynamic | Planner task polling |
+| `/api/public/portfolio/summary` | Dynamic | Parsed portfolio dashboard summary |
 | `404` and `500` | Static | Original error artwork and recovery actions |
 
 Also included: `sitemap.xml`, `robots.txt`, JSON-LD, Open Graph image, security headers,
@@ -43,6 +46,9 @@ canonical metadata, noindex on transactional success pages.
 - Fonts are self-hosted through `next/font`.
 - Brand assets and design tokens live in `public/brand` and `app/globals.css`.
 - No temporary redirects remain; all public routes are served locally.
+- Planner generation is proxied through a server-side BFF using server-only test
+  credentials. The BFF does not expose credentials to the browser.
+- Portfolio dashboard data is available through `/api/public/portfolio/summary`.
 
 ## Demo mode
 
@@ -52,6 +58,15 @@ approved. It must be `false` in production.
 
 When demo mode is off, handlers return HTTP 503 instead of pretending to save data.
 That is deliberate: the frontend must not silently discard a user's submission.
+
+## Known backend blocker
+
+Public planner/portfolio accounts created through OTP signup currently cannot log in
+with a password: the verification view passes an already-hashed password into
+`User.objects.create_user`, which hashes it a second time. The BFF therefore supports a
+server-only bootstrap session cookie in development. A one-line backend fix — assigning
+the stored hash directly to `user.password` and saving — will make password-based BFF
+login durable.
 
 ## Next backend decisions
 
