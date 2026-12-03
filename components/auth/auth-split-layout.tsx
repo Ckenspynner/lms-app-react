@@ -103,9 +103,9 @@ export function AuthSplitLayout({
         </div>
       </aside>
 
-      <div className="flex min-h-dvh items-center justify-center px-6 py-12 sm:px-14 lg:px-20">
-        <div className="auth-enter auth-enter-delay w-full max-w-[560px]">
-          <div className="flex flex-col items-center justify-between gap-3 sm:flex-row">
+      <div className="flex min-h-dvh items-start justify-center px-6 py-12 sm:px-14 lg:px-[100px] lg:pt-11">
+        <div className="auth-enter auth-enter-delay w-full max-w-[520px]">
+          <div className="mb-6 flex flex-col items-center justify-between gap-3 pt-12 sm:flex-row">
             <Link href="/" aria-label="TvetSchooLms home">
               <Image
                 src="/brand/logo.png"
@@ -113,13 +113,13 @@ export function AuthSplitLayout({
                 width={1000}
                 height={249}
                 priority
-                className="h-auto w-[150px]"
-                sizes="150px"
+                className="h-[50px] w-auto"
+                sizes="201px"
               />
             </Link>
             <Link
               href="/"
-              className="text-brand-pink text-[14px] font-medium underline underline-offset-2 hover:text-[#e63f5d]"
+              className="text-brand-pink text-[14px] font-normal underline underline-offset-2 hover:text-[#e63f5d]"
             >
               Back to Home
             </Link>

@@ -5,6 +5,7 @@ import {
   Palette,
   Sparkles,
   UsersRound,
+  Zap,
 } from "lucide-react";
 import type { Metadata } from "next";
 import Link from "next/link";
@@ -53,22 +54,24 @@ const features = [
 
 export default function AboutPage() {
   return (
-    <section className="bg-[linear-gradient(90deg,#FEE0DE_0%,#E4F5FD_51.39%,#DDEDFF_100%)] pt-[140px] pb-16">
+    <section className="bg-[linear-gradient(90deg,#FEE0DE_0%,#E4F5FD_51.39%,#DDEDFF_100%)] pt-[120px] pb-20">
       <div className="container-page">
         <div
-          className="mx-auto max-w-[1100px] rounded-[20px] border border-[#f0f0f0] bg-white p-6 shadow-[0_10px_40px_rgba(0,0,0,0.05)] sm:p-12"
+          className="mx-auto mb-6 max-w-[1076px] rounded-[16px] border border-[#f0f0f0] bg-white/95 p-6 shadow-[0_10px_40px_rgba(0,0,0,0.05)] sm:p-12"
           data-aos="fade-up"
         >
           <div className="text-center">
-            <h1 className="text-brand-ink text-[42px] font-bold">About TvetSchooLms</h1>
-            <p className="text-brand-pink mt-2 text-[18px]">
+            <h1 className="text-[50px] leading-[65px] font-bold text-black">
+              About TvetSchooLms
+            </h1>
+            <p className="text-brand-pink mt-2 text-[18px] leading-[27px]">
               AI-Powered Learning Management for Technical &amp; Vocational Education
             </p>
-            <hr className="mx-auto mt-6 max-w-[860px] border-[#e9ecef]" />
+            <hr className="mt-6 border-[#e9ecef]" />
           </div>
 
-          <div className="mt-8 space-y-6 text-[16px] leading-[1.8] text-[#4f4f4f]">
-            <p>
+          <div className="mt-[30px] text-[15px] leading-[25.5px] text-[#5d5d5d]">
+            <p className="mb-6 text-black">
               <strong>TvetSchooLms</strong> is a state-of-the-art multi-tenant
               Software-as-a-Service (SaaS) platform built specifically to support TVET
               institutions, vocational training centers, polytechnics, and schools. We
@@ -77,8 +80,10 @@ export default function AboutPage() {
             </p>
 
             <div>
-              <h3 className="text-[24px] font-bold">Our Mission</h3>
-              <p className="mt-2">
+              <h3 className="text-brand-purple mt-8 mb-4 text-[22px] leading-[28.6px] font-bold">
+                Our Mission
+              </h3>
+              <p>
                 Our mission is to democratize digital learning management for technical
                 and vocational schools. Traditionally, LMS software is either too generic
                 (lacking support for practical, hands-on, or modular TVET training
@@ -90,18 +95,22 @@ export default function AboutPage() {
             </div>
 
             <div>
-              <h3 className="text-[24px] font-bold">What Makes Us Unique?</h3>
-              <div className="mt-4 grid gap-4 md:grid-cols-2">
+              <h3 className="text-brand-purple mt-8 mb-4 text-[22px] leading-[28.6px] font-bold">
+                What Makes Us Unique?
+              </h3>
+              <div className="mt-[39px] grid gap-x-6 gap-y-[82px] pb-[49px] md:grid-cols-2">
                 {features.map((feature, index) => (
                   <div
                     key={feature.title}
-                    className="rounded-[14px] border border-[#e9ecef] bg-white p-5"
+                    className="min-h-[240px] rounded-[10px] border border-[#e9ecef] bg-white p-6"
                     data-aos="fade-up"
                     style={{ transitionDelay: `${(index % 2) * 80}ms` }}
                   >
                     <feature.icon className="text-brand-pink h-7 w-7" />
-                    <h5 className="mt-3 text-[17px] font-bold">{feature.title}</h5>
-                    <p className="mt-2 text-[14px] leading-[1.7] text-[#6b7280]">
+                    <h5 className="text-brand-purple mt-3 text-[17px] leading-[1.4] font-bold">
+                      {feature.title}
+                    </h5>
+                    <p className="mt-2 max-w-[354px] text-[15px] leading-[22.5px] text-[#6b7280]">
                       {feature.body}
                     </p>
                   </div>
@@ -110,8 +119,10 @@ export default function AboutPage() {
             </div>
 
             <div>
-              <h3 className="text-[24px] font-bold">Data Segregation &amp; Security</h3>
-              <p className="mt-2">
+              <h3 className="text-brand-purple mt-8 mb-4 text-[22px] leading-[28.6px] font-bold">
+                Data Segregation &amp; Security
+              </h3>
+              <p>
                 As a multi-tenant platform, security is at the heart of our operations. We
                 use schema-based database separation to guarantee that student records,
                 instructor details, and grades of one school are completely isolated and
@@ -126,7 +137,11 @@ export default function AboutPage() {
             <h5 className="text-brand-purple text-[18px] font-bold">
               Ready to launch your own TVET portal?
             </h5>
-            <Link href="/signup" className="btn-pink mt-4 h-[48px] px-7">
+            <Link
+              href="/signup"
+              className="btn-pink mt-4 h-[46px] rounded-[24px] px-4 text-[15px]"
+            >
+              <Zap className="h-4 w-4" />
               Start Your 14-Day Free Trial
             </Link>
           </div>

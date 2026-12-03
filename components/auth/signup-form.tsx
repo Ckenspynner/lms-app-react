@@ -26,7 +26,10 @@ type ApiResponse = {
 };
 
 const inputClass =
-  "h-12 w-full rounded-lg border border-[#dee2e6] bg-white px-4 text-[15px] text-brand-ink outline-none transition placeholder:text-[#adb5bd] focus:border-brand-pink focus:ring-2 focus:ring-brand-pink/10";
+  "h-10 w-full rounded-md border border-[#dee2e6] bg-white px-4 text-[14px] text-brand-ink outline-none transition placeholder:text-[#adb5bd] focus:border-brand-pink focus:ring-2 focus:ring-brand-pink/10";
+
+const inputLarge =
+  "h-[47px] w-full rounded-lg border border-[#dee2e6] bg-white px-4 text-[16px] text-brand-ink outline-none transition placeholder:text-[#adb5bd] focus:border-brand-pink focus:ring-2 focus:ring-brand-pink/10";
 
 function FieldError({ message }: { message?: string }) {
   if (!message) return null;
@@ -106,15 +109,15 @@ export function SignupForm() {
   }
 
   return (
-    <div className="mt-6">
-      <span className="bg-brand-pink/10 text-brand-pink inline-flex items-center gap-2 rounded-lg px-4 py-2.5 text-[14px] font-semibold">
+    <div className="mt-0">
+      <span className="bg-brand-pink/10 text-brand-pink mb-2.5 inline-flex items-center gap-2 rounded-lg px-4 py-2.5 text-[14px] font-semibold">
         <Zap className="h-4 w-4" /> 14-Day Free Trial
       </span>
 
-      <h1 className="text-brand-ink mt-5 text-[32px] leading-tight font-bold">
+      <h1 className="text-brand-ink mb-10 text-[32px] leading-[41.6px] font-bold">
         Create Your Platform
       </h1>
-      <p className="mt-3 text-[15px] text-[#6b7280]">
+      <p className="mb-6 text-[15px] leading-[22.5px] font-semibold text-[#677788]">
         Fill in the details to get started
       </p>
 
@@ -128,11 +131,11 @@ export function SignupForm() {
         </div>
       ) : null}
 
-      <form onSubmit={handleSubmit(onSubmit)} noValidate className="mt-5 pb-6">
+      <form onSubmit={handleSubmit(onSubmit)} noValidate className="mt-0 pb-4">
         <div className="mb-4">
           <label
             htmlFor="organization_name"
-            className="mb-1.5 block text-[15px] font-semibold"
+            className="text-brand-ink mb-[5px] block text-[14px] font-medium"
           >
             Platform Name <Required />
           </label>
@@ -143,7 +146,7 @@ export function SignupForm() {
               placeholder="Your School or Company Name"
               aria-invalid={Boolean(errors.organization_name)}
               className={cn(
-                inputClass,
+                inputLarge,
                 "pr-11",
                 errors.organization_name && "border-[#dc3545]",
               )}
@@ -155,7 +158,10 @@ export function SignupForm() {
         </div>
 
         <div className="mb-4">
-          <label htmlFor="subdomain" className="mb-1.5 block text-[15px] font-semibold">
+          <label
+            htmlFor="subdomain"
+            className="text-brand-ink mb-[5px] block text-[14px] font-medium"
+          >
             Subdomain <Required />
           </label>
           <div className="relative">
@@ -166,7 +172,7 @@ export function SignupForm() {
               autoCorrect="off"
               spellCheck={false}
               aria-invalid={Boolean(errors.subdomain)}
-              className={cn(inputClass, "pr-11", errors.subdomain && "border-[#dc3545]")}
+              className={cn(inputLarge, "pr-11", errors.subdomain && "border-[#dc3545]")}
               {...register("subdomain")}
             />
             <Globe2 className="pointer-events-none absolute top-1/2 right-3 h-4 w-4 -translate-y-1/2 text-[#adb5bd]" />
@@ -186,11 +192,11 @@ export function SignupForm() {
           <span className="h-px flex-1 bg-[#e5e7eb]" />
         </div>
 
-        <div className="grid gap-4 sm:grid-cols-2">
+        <div className="grid gap-x-6 sm:grid-cols-2">
           <div>
             <label
               htmlFor="first_name"
-              className="mb-1.5 block text-[15px] font-semibold"
+              className="text-brand-ink mb-[5px] block text-[14px] font-medium"
             >
               First Name <Required />
             </label>
@@ -204,7 +210,10 @@ export function SignupForm() {
             <FieldError message={errors.first_name?.message} />
           </div>
           <div>
-            <label htmlFor="last_name" className="mb-1.5 block text-[15px] font-semibold">
+            <label
+              htmlFor="last_name"
+              className="text-brand-ink mb-[5px] block text-[14px] font-medium"
+            >
               Last Name <Required />
             </label>
             <input
@@ -219,7 +228,10 @@ export function SignupForm() {
         </div>
 
         <div className="mt-4">
-          <label htmlFor="email" className="mb-1.5 block text-[15px] font-semibold">
+          <label
+            htmlFor="email"
+            className="text-brand-ink mb-[5px] block text-[14px] font-medium"
+          >
             Admin Email <Required />
           </label>
           <div className="relative">
@@ -237,9 +249,12 @@ export function SignupForm() {
           <FieldError message={errors.email?.message} />
         </div>
 
-        <div className="mt-4 grid gap-4 sm:grid-cols-2">
+        <div className="mt-4 grid gap-x-6 sm:grid-cols-2">
           <div>
-            <label htmlFor="password" className="mb-1.5 block text-[15px] font-semibold">
+            <label
+              htmlFor="password"
+              className="text-brand-ink mb-[5px] block text-[14px] font-medium"
+            >
               Password <Required />
             </label>
             <div className="relative">
@@ -270,7 +285,7 @@ export function SignupForm() {
           <div>
             <label
               htmlFor="password_confirm"
-              className="mb-1.5 block text-[15px] font-semibold"
+              className="text-brand-ink mb-[5px] block text-[14px] font-medium"
             >
               Confirm Password <Required />
             </label>
@@ -341,7 +356,7 @@ export function SignupForm() {
         <button
           type="submit"
           disabled={isSubmitting}
-          className="bg-brand-purple mt-6 flex h-[52px] w-full items-center justify-center gap-2 rounded-full text-[16px] font-semibold text-white transition hover:bg-[#2f2469] disabled:cursor-not-allowed disabled:opacity-70"
+          className="mt-[35px] flex h-[46px] w-full items-center justify-center gap-2 rounded-[24px] bg-[#342777] text-[15px] font-medium text-white transition hover:bg-[#2f2469] disabled:cursor-not-allowed disabled:opacity-70"
         >
           {isSubmitting ? "Creating platform…" : "Create Platform"}
           <ArrowRight className="h-4 w-4" />

@@ -9,7 +9,7 @@ import { cn } from "@/lib/utils";
 import { contactSchema, type ContactValues } from "@/lib/validation/public-forms";
 
 const inputClass =
-  "h-12 w-full rounded-xl border border-[#e7e7e7] bg-white px-4 text-[15px] text-brand-ink outline-none transition placeholder:text-[#adb5bd] focus:border-brand-pink focus:ring-2 focus:ring-brand-pink/10";
+  "h-10 w-full rounded-md border border-[#dee2e6] bg-white px-4 text-[14px] text-brand-ink outline-none transition placeholder:text-[#adb5bd] focus:border-brand-pink focus:ring-2 focus:ring-brand-pink/10";
 
 function FieldError({ message }: { message?: string }) {
   if (!message) return null;
@@ -94,7 +94,7 @@ export function ContactForm() {
   }
 
   return (
-    <form onSubmit={handleSubmit(onSubmit)} noValidate className="mt-6 space-y-4">
+    <form onSubmit={handleSubmit(onSubmit)} noValidate className="mt-0 space-y-4">
       {serverError ? (
         <div
           role="alert"
@@ -105,9 +105,12 @@ export function ContactForm() {
         </div>
       ) : null}
 
-      <div className="grid gap-4 sm:grid-cols-2">
+      <div className="grid gap-x-6 md:grid-cols-2">
         <div>
-          <label htmlFor="contact-name" className="text-[14px] font-bold">
+          <label
+            htmlFor="contact-name"
+            className="text-brand-ink mb-[5px] block text-[14px] font-bold"
+          >
             Name
           </label>
           <input
@@ -115,13 +118,16 @@ export function ContactForm() {
             autoComplete="name"
             placeholder="Your Name"
             aria-invalid={Boolean(errors.name)}
-            className={cn("mt-1.5", inputClass, errors.name && "border-[#dc3545]")}
+            className={cn(inputClass, errors.name && "border-[#dc3545]")}
             {...register("name")}
           />
           <FieldError message={errors.name?.message} />
         </div>
         <div>
-          <label htmlFor="contact-email" className="text-[14px] font-bold">
+          <label
+            htmlFor="contact-email"
+            className="text-brand-ink mb-[5px] block text-[14px] font-bold"
+          >
             Email
           </label>
           <input
@@ -130,7 +136,7 @@ export function ContactForm() {
             autoComplete="email"
             placeholder="you@example.com"
             aria-invalid={Boolean(errors.email)}
-            className={cn("mt-1.5", inputClass, errors.email && "border-[#dc3545]")}
+            className={cn(inputClass, errors.email && "border-[#dc3545]")}
             {...register("email")}
           />
           <FieldError message={errors.email?.message} />
@@ -138,21 +144,27 @@ export function ContactForm() {
       </div>
 
       <div>
-        <label htmlFor="contact-subject" className="text-[14px] font-bold">
+        <label
+          htmlFor="contact-subject"
+          className="text-brand-ink mb-[5px] block text-[14px] font-bold"
+        >
           Subject
         </label>
         <input
           id="contact-subject"
           placeholder="How can we help?"
           aria-invalid={Boolean(errors.subject)}
-          className={cn("mt-1.5", inputClass, errors.subject && "border-[#dc3545]")}
+          className={cn(inputClass, errors.subject && "border-[#dc3545]")}
           {...register("subject")}
         />
         <FieldError message={errors.subject?.message} />
       </div>
 
       <div>
-        <label htmlFor="contact-message" className="text-[14px] font-bold">
+        <label
+          htmlFor="contact-message"
+          className="text-brand-ink mb-[5px] block text-[14px] font-bold"
+        >
           Message
         </label>
         <textarea
@@ -160,7 +172,7 @@ export function ContactForm() {
           placeholder="Tell us what you need help with..."
           aria-invalid={Boolean(errors.message)}
           className={cn(
-            "text-brand-ink focus:border-brand-pink focus:ring-brand-pink/10 mt-1.5 min-h-[140px] w-full rounded-xl border border-[#e7e7e7] bg-white px-4 py-3 text-[15px] transition outline-none placeholder:text-[#adb5bd] focus:ring-2",
+            "text-brand-ink focus:border-brand-pink focus:ring-brand-pink/10 min-h-[123px] w-full rounded-md border border-[#dee2e6] bg-white px-4 py-2 text-[14px] transition outline-none placeholder:text-[#adb5bd] focus:ring-2",
             errors.message && "border-[#dc3545]",
           )}
           {...register("message")}
@@ -171,7 +183,7 @@ export function ContactForm() {
       <button
         type="submit"
         disabled={isSubmitting}
-        className="btn-purple h-[48px] w-full disabled:cursor-not-allowed disabled:opacity-70"
+        className="flex h-[46px] w-full items-center justify-center gap-2 rounded-[24px] bg-[#342777] text-[15px] font-medium text-white transition hover:brightness-95 disabled:cursor-not-allowed disabled:opacity-70"
       >
         <Send className="h-4 w-4" />
         {isSubmitting ? "Sending…" : "Send Message"}

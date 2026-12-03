@@ -23,7 +23,7 @@ const limits = [
 ] as const;
 
 const fieldClass =
-  "h-10 w-full rounded-md border border-[#dee2e6] bg-white px-3 text-[15px] text-brand-ink outline-none transition placeholder:text-[#adb5bd] focus:border-brand-pink focus:ring-2 focus:ring-brand-pink/10";
+  "h-10 w-full rounded-md border border-[#dee2e6] bg-white px-4 text-[14px] text-brand-ink outline-none transition placeholder:text-[#adb5bd] focus:border-brand-pink focus:ring-2 focus:ring-brand-pink/10";
 
 function Divider({ children }: { children: React.ReactNode }) {
   return (
@@ -114,7 +114,7 @@ export function QuoteRequestForm() {
     <form
       onSubmit={handleSubmit(onSubmit)}
       noValidate
-      className="mt-8"
+      className="mt-0"
       data-aos="fade-up"
       style={{ transitionDelay: "100ms" }}
     >
@@ -128,13 +128,16 @@ export function QuoteRequestForm() {
         </div>
       ) : null}
 
-      <h2 className="text-brand-purple mb-3 flex items-center gap-2 text-[16px] font-semibold">
+      <h2 className="text-brand-purple mb-4 flex items-center gap-2 text-[16px] leading-[20.8px] font-semibold">
         <Building2 className="h-[18px] w-[18px]" />
         Institution Information
       </h2>
 
       <div className="mb-3">
-        <label htmlFor="institution_name" className="mb-1.5 block text-[15px] font-bold">
+        <label
+          htmlFor="institution_name"
+          className="text-brand-ink mb-[5px] block text-[14px] font-medium"
+        >
           Institution Name <Required />
         </label>
         <input
@@ -151,7 +154,10 @@ export function QuoteRequestForm() {
 
       <div className="grid gap-x-6 sm:grid-cols-2">
         <div className="mb-3">
-          <label htmlFor="contact_name" className="mb-1.5 block text-[15px] font-bold">
+          <label
+            htmlFor="contact_name"
+            className="text-brand-ink mb-[5px] block text-[14px] font-medium"
+          >
             Contact Person <Required />
           </label>
           <input
@@ -164,7 +170,10 @@ export function QuoteRequestForm() {
           <FieldError message={errors.contact_name?.message} />
         </div>
         <div className="mb-3">
-          <label htmlFor="email" className="mb-1.5 block text-[15px] font-bold">
+          <label
+            htmlFor="email"
+            className="text-brand-ink mb-[5px] block text-[14px] font-medium"
+          >
             Email Address <Required />
           </label>
           <input
@@ -181,7 +190,10 @@ export function QuoteRequestForm() {
       </div>
 
       <div className="mb-3">
-        <label htmlFor="phone" className="mb-1.5 block text-[15px] font-bold">
+        <label
+          htmlFor="phone"
+          className="text-brand-ink mb-[5px] block text-[14px] font-medium"
+        >
           Phone Number <Required />
         </label>
         <input
@@ -200,12 +212,15 @@ export function QuoteRequestForm() {
 
       <div className="grid gap-x-6 sm:grid-cols-3">
         <div className="mb-3">
-          <label htmlFor="students_needed" className="mb-1.5 block text-[15px] font-bold">
+          <label
+            htmlFor="students_needed"
+            className="text-brand-ink mb-[5px] block text-[14px] font-medium"
+          >
             How many students do you need?
           </label>
           <select
             id="students_needed"
-            className={fieldClass}
+            className={cn(fieldClass, "h-[42px] px-3 text-[#6d6d6d]")}
             {...register("students_needed")}
           >
             {limits.map((limit) => (
@@ -218,13 +233,13 @@ export function QuoteRequestForm() {
         <div className="mb-3">
           <label
             htmlFor="instructors_needed"
-            className="mb-1.5 block text-[15px] font-bold"
+            className="text-brand-ink mb-[5px] block text-[14px] font-medium"
           >
             How many instructors do you need?
           </label>
           <select
             id="instructors_needed"
-            className={fieldClass}
+            className={cn(fieldClass, "h-[42px] px-3 text-[#6d6d6d]")}
             {...register("instructors_needed")}
           >
             {limits.map((limit) => (
@@ -235,12 +250,15 @@ export function QuoteRequestForm() {
           </select>
         </div>
         <div className="mb-3">
-          <label htmlFor="courses_needed" className="mb-1.5 block text-[15px] font-bold">
+          <label
+            htmlFor="courses_needed"
+            className="text-brand-ink mb-[5px] block text-[14px] font-medium"
+          >
             How many courses do you need?
           </label>
           <select
             id="courses_needed"
-            className={fieldClass}
+            className={cn(fieldClass, "h-[42px] px-3 text-[#6d6d6d]")}
             {...register("courses_needed")}
           >
             {limits.map((limit) => (
@@ -253,7 +271,10 @@ export function QuoteRequestForm() {
       </div>
 
       <div className="mb-6">
-        <label htmlFor="message" className="mb-1.5 block text-[15px] font-bold">
+        <label
+          htmlFor="message"
+          className="text-brand-ink mb-[5px] block text-[14px] font-medium"
+        >
           Additional Information (Optional)
         </label>
         <textarea
@@ -262,7 +283,7 @@ export function QuoteRequestForm() {
           placeholder="Tell us about your specific needs, timeline, or any questions..."
           aria-invalid={Boolean(errors.message)}
           className={cn(
-            "text-brand-ink focus:border-brand-pink focus:ring-brand-pink/10 w-full rounded-md border border-[#dee2e6] bg-white px-3 py-2 text-[15px] transition outline-none placeholder:text-[#adb5bd] focus:ring-2",
+            "text-brand-ink focus:border-brand-pink focus:ring-brand-pink/10 h-[102px] w-full rounded-md border border-[#dee2e6] bg-white px-4 py-2 text-[14px] transition outline-none placeholder:text-[#adb5bd] focus:ring-2",
             errors.message && "border-[#dc3545]",
           )}
           {...register("message")}
@@ -273,7 +294,7 @@ export function QuoteRequestForm() {
       <button
         type="submit"
         disabled={isSubmitting}
-        className="bg-brand-purple flex h-[50px] w-full items-center justify-center gap-2 rounded-full text-[16px] font-semibold text-white transition hover:brightness-95 disabled:cursor-not-allowed disabled:opacity-70"
+        className="flex h-[46px] w-full items-center justify-center gap-2 rounded-[24px] bg-[#342777] text-[15px] font-medium text-white transition hover:brightness-95 disabled:cursor-not-allowed disabled:opacity-70"
       >
         <Send className="h-4 w-4" />
         {isSubmitting ? "Sending…" : "Request Quote"}

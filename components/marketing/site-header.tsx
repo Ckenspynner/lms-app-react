@@ -47,7 +47,9 @@ export function SiteHeader() {
       className={cn(
         "fixed inset-x-0 top-0 z-50 border-b transition-colors",
         isDark
-          ? "border-white/10 bg-[#392c7d]"
+          ? scrolled
+            ? "border-white/10 bg-[#1a1a2e]"
+            : "border-transparent bg-transparent"
           : isTransparent
             ? scrolled
               ? "border-black/5 bg-white/95 shadow-[0_2px_10px_rgba(0,0,0,0.06)] backdrop-blur"

@@ -12,14 +12,14 @@ export const metadata: Metadata = buildMetadata({
 
 export default function QuoteRequestPage() {
   return (
-    <section className="min-h-[calc(100vh-300px)] bg-[linear-gradient(90deg,#FEE0DE_0%,#E4F5FD_51.39%,#DDEDFF_100%)] pt-[140px] pb-20">
+    <section className="min-h-[calc(100vh-300px)] bg-[linear-gradient(90deg,#FEE0DE_0%,#E4F5FD_51.39%,#DDEDFF_100%)] pt-[120px] pb-20">
       <div className="container-page">
-        <div className="mx-auto max-w-[840px]">
-          <div className="text-center" data-aos="fade-up">
-            <h1 className="text-brand-ink text-[32px] font-bold sm:text-[36px]">
+        <div className="mx-auto max-w-[856px]">
+          <div className="mb-6 text-center" data-aos="fade-up">
+            <h1 className="text-brand-ink text-[36px] leading-[46.8px] font-bold">
               Request a Quote
             </h1>
-            <p className="mt-2 text-[16px] text-[#6b7280]">
+            <p className="mt-0 text-[15px] leading-[22.5px] text-[#677788]">
               Let us know about your needs and we&apos;ll create a custom plan for you.
             </p>
           </div>
