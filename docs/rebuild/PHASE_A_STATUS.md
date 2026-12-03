@@ -24,6 +24,7 @@ App Router application.
 | `/try-portfolio` | Static | Portfolio introduction and capabilities |
 | `/marketplace` | Static | Marketplace shell, filters and empty state |
 | `/try-planner` | Static | Learning plan generator form |
+| `/portfolio` | Dynamic | Authenticated portfolio dashboard preview, noindex |
 | `/api/health` | Dynamic | Deployment health probe |
 | `/api/public/signup` | Dynamic | Validation and integration seam |
 | `/api/public/quote-request` | Dynamic | Validation and integration seam |
@@ -49,6 +50,9 @@ canonical metadata, noindex on transactional success pages.
 - Planner generation is proxied through a server-side BFF using server-only test
   credentials. The BFF does not expose credentials to the browser.
 - Portfolio dashboard data is available through `/api/public/portfolio/summary`.
+- The portfolio dashboard is rebuilt at `/portfolio` using the BFF summary. It is
+  noindex and disabled in production unless explicitly enabled because it uses the
+  shared test account.
 
 ## Demo mode
 

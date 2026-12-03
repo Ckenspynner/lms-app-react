@@ -1,10 +1,18 @@
 import { NextResponse } from "next/server";
 
 import { generatePublicPlan, plannerConfigured } from "@/lib/public-site/planner-session";
+import { plannerBffEnabled } from "@/lib/public-site/preview";
 
 export const runtime = "nodejs";
 
 export async function POST(request: Request) {
+  if (!plannerBffEnabled()) {
+    return NextResponse.json(
+      { error: "The public planner BFF is disabled in this environment." },
+      { status: 503 },
+    );
+  }
+
   if (!plannerConfigured()) {
     return NextResponse.json(
       {
