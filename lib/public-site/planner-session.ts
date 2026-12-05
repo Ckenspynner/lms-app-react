@@ -183,6 +183,19 @@ export function plannerConfigured() {
   return Boolean(DEMO_SESSION_COOKIE || (EMAIL && PASSWORD));
 }
 
+export function plannerBaseUrl() {
+  return BASE_URL;
+}
+
+export async function getPlannerUpstreamContext() {
+  const jar = await getSession();
+  return {
+    baseUrl: BASE_URL,
+    cookie: cookieHeader(jar),
+    csrf: csrfFrom(jar),
+  };
+}
+
 export async function fetchPlannerDashboard() {
   const jar = await getSession();
   const response = await fetch(`${BASE_URL}/planner/myplans/`, {
