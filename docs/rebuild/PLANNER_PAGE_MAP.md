@@ -46,24 +46,50 @@ the proxy:
 - PC Weighting (plan selector, OS upload, weighted criteria editor, exports)
 - Plan view/edit (regenerate, downloads, editable plan table)
 
+## Authentication and sessions
+
+- `/planner/login` renders the original login screen and injects a native
+  email/password form plus an "connect existing session" option.
+- On success the server encrypts the upstream Django cookie jar with AES-256-GCM
+  (`PLANNER_SESSION_SECRET`) and stores it in an HttpOnly `planner_session`
+  cookie. The proxy uses that per-user jar for every planner request, so each
+  visitor sees their own plans.
+- The shared BFF account is only a fallback preview. A small "Preview account"
+  badge links to `/planner/login`; it disappears once a real session is
+  connected.
+- Logout calls `DELETE /api/public/planner/session`, clears the local cookie and
+  returns to `/planner/login` without invalidating the shared preview session.
+- When an account was created before the backend fix, password login can fail.
+  The login screen links to the public password reset and offers session import:
+  copy the live `sessionid` cookie from an already signed-in
+  `tvetschoolms.co.ke` tab to connect that exact account (including its existing
+  plans).
+
 ## Runtime behaviour
 
 - The upstream page's own header, sidebar, footer, CSS and JavaScript run
   unchanged.
 - `fetch`, `XMLHttpRequest` and `sendBeacon` are rewritten to the same-origin
-  proxy, so AJAX works with the server-only BFF session.
+  proxy, so AJAX works with the active per-user session.
 - Links, form actions and asset URLs are rewritten server-side; dynamically
   inserted nodes are rewritten by a `MutationObserver`.
-- Logout is intercepted by the proxy and shows a preview-session notice so the
-  shared BFF session is not invalidated.
+- The iframe posts its current path to the parent. Tabs update the parent URL
+  (`/planner/myplans?tab=sessionPlanTab`), and plan/session workspaces map to
+  `/planner/plan/[id]` and `/planner/session/[id]`.
+- The proxy is available in production for signed-in users. The shared preview
+  still requires `PUBLIC_PLANNER_BFF_ENABLED=true`.
+
+## Backend fix
+
+`lms_app/views.py` (`signup_verify_otp`) now uses `User.objects.create(...)`
+instead of `create_user(...)` because `EmailVerificationOTP.password_hash` is
+already hashed. This prevents new OTP-created planner accounts from receiving a
+double-hashed password. Existing affected accounts can use the public password
+reset or the session-import option.
 
 ## Known limitations
 
-- Authentication is still the shared BFF planner account (`branolspin+planner`),
-  so the dashboard shows that account's plans rather than the individual user's.
-- The public planner login remains Google-only and OTP-created accounts have
-  double-hashed passwords in the backend. Fixing per-user auth requires a
-  backend change and approval.
-- Iframe navigation stays inside the surface; the parent URL does not update
-  when the user moves between tabs/workspaces. Direct links remain available
-  through the routes above.
+- Existing accounts created before the backend fix still need a password reset
+  (or session import) before email/password login works.
+- Cross-device session storage requires `PLANNER_SESSION_SECRET` to be set in
+  the production environment; the cookie is encrypted and HttpOnly.

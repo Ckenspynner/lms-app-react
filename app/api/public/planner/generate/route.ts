@@ -1,25 +1,26 @@
+import type { NextRequest } from "next/server";
 import { NextResponse } from "next/server";
 
-import { generatePublicPlan, plannerConfigured } from "@/lib/public-site/planner-session";
+import { PLANNER_SESSION_COOKIE, openPlannerSession } from "@/lib/public-site/planner-auth";
 import { plannerBffEnabled } from "@/lib/public-site/preview";
+import {
+  generatePublicPlan,
+  plannerConfigured,
+  recordToJar,
+} from "@/lib/public-site/planner-session";
 
 export const runtime = "nodejs";
 
-export async function POST(request: Request) {
-  if (!plannerBffEnabled()) {
-    return NextResponse.json(
-      { error: "The public planner BFF is disabled in this environment." },
-      { status: 503 },
-    );
-  }
+export async function POST(request: NextRequest) {
+  const session = openPlannerSession(
+    request.cookies.get(PLANNER_SESSION_COOKIE)?.value,
+  );
+  const shared = plannerBffEnabled() && plannerConfigured();
 
-  if (!plannerConfigured()) {
+  if (!session && !shared) {
     return NextResponse.json(
-      {
-        error:
-          "The public planner is not configured. Set PUBLIC_PLANNER_EMAIL and PUBLIC_PLANNER_PASSWORD.",
-      },
-      { status: 503 },
+      { error: "Sign in to Planner before generating a plan." },
+      { status: 401 },
     );
   }
 
@@ -41,7 +42,8 @@ export async function POST(request: Request) {
       );
     }
 
-    const result = await generatePublicPlan(incoming);
+    const jar = session ? recordToJar(session.jar) : undefined;
+    const result = await generatePublicPlan(incoming, jar);
 
     return NextResponse.json(result.payload ?? { error: "Unexpected planner response." }, {
       status: result.status,

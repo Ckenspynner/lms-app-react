@@ -2,13 +2,20 @@ import type { NextRequest } from "next/server";
 
 import {
   getPlannerUpstreamContext,
+  plannerBaseUrl,
   plannerConfigured,
+  recordToJar,
 } from "@/lib/public-site/planner-session";
+import {
+  PLANNER_SESSION_COOKIE,
+  openPlannerSession,
+} from "@/lib/public-site/planner-auth";
 import { plannerBffEnabled } from "@/lib/public-site/preview";
 import {
   isAllowedPlannerPath,
   isLogoutPath,
   logoutPreviewHtml,
+  logoutSuccessHtml,
   rewritePlannerHtml,
   toFrameLocation,
 } from "@/lib/public-site/planner-frame";
@@ -34,33 +41,64 @@ function upstreamPath(path: string) {
 }
 
 async function handle(request: NextRequest, context: RouteParams) {
-  if (!plannerBffEnabled() || !plannerConfigured()) {
-    return new Response("Not found", { status: 404 });
-  }
-
   const { path: segments } = await context.params;
   const path = (segments ?? []).join("/");
   if (!isAllowedPlannerPath(path)) {
     return new Response("Not found", { status: 404 });
   }
 
-  const session = await getPlannerUpstreamContext();
+  const isPublicAsset = path.startsWith("static/") || path.startsWith("media/");
+  const isLoginPage = path === "planner/login" || path === "planner/login/";
+  const userSession = openPlannerSession(
+    request.cookies.get(PLANNER_SESSION_COOKIE)?.value,
+  );
+  const sharedEnabled = plannerBffEnabled() && plannerConfigured();
+
+  if (!isPublicAsset && !isLoginPage && !userSession && !sharedEnabled) {
+    return new Response("Planner sign-in required", { status: 401 });
+  }
 
   if (isLogoutPath(path)) {
-    return new Response(logoutPreviewHtml(session.baseUrl), {
+    if (!userSession) {
+      return new Response(logoutPreviewHtml(plannerBaseUrl()), {
+        status: 200,
+        headers: {
+          "content-type": "text/html; charset=utf-8",
+          "cache-control": "no-store",
+        },
+      });
+    }
+    const response = new Response(logoutSuccessHtml(), {
       status: 200,
       headers: {
         "content-type": "text/html; charset=utf-8",
         "cache-control": "no-store",
       },
     });
+    response.headers.append(
+      "set-cookie",
+      `${PLANNER_SESSION_COOKIE}=; Path=/; Max-Age=0; HttpOnly; SameSite=Lax`,
+    );
+    return response;
   }
+
+  const session =
+    isLoginPage || isPublicAsset
+      ? {
+          baseUrl: plannerBaseUrl(),
+          cookie: "",
+          csrf: "",
+          jar: new Map<string, string>(),
+        }
+      : userSession
+        ? await getPlannerUpstreamContext(recordToJar(userSession.jar))
+        : await getPlannerUpstreamContext();
 
   const method = request.method.toUpperCase();
   const target = `${session.baseUrl}/${upstreamPath(path)}${request.nextUrl.search}`;
 
   const headers = new Headers();
-  headers.set("cookie", session.cookie);
+  if (session.cookie) headers.set("cookie", session.cookie);
   headers.set(
     "user-agent",
     request.headers.get("user-agent") ?? "TvetSchooLms-React-BFF/1.0",
@@ -117,7 +155,7 @@ async function handle(request: NextRequest, context: RouteParams) {
   if (upstreamType.includes("text/html")) {
     const html = await upstream.text();
     responseHeaders.set("content-type", "text/html; charset=utf-8");
-    return new Response(rewritePlannerHtml(html), {
+    return new Response(rewritePlannerHtml(html, { login: isLoginPage }), {
       status: upstream.status,
       headers: responseHeaders,
     });
